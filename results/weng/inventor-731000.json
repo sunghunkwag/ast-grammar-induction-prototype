@@ -1,0 +1,4336 @@
+{
+  "upstream": "bbf62bc062c414a93d293769867ca0a9adfae2ae",
+  "settings": {
+    "seed": 731000,
+    "visits": 8,
+    "teacher": 48,
+    "stride": 5,
+    "games": 24,
+    "pairs": 32,
+    "generations": 12,
+    "width": 24,
+    "inventor_rounds": 12,
+    "panels": 32,
+    "workers": 6
+  },
+  "games": {
+    "train": [
+      {
+        "seed": 731000,
+        "side": 0,
+        "plies": 284,
+        "black_margin": -44.5,
+        "search_visits": 2272,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731001,
+        "side": 0,
+        "plies": 277,
+        "black_margin": 10.5,
+        "search_visits": 2216,
+        "teacher_visits": 1296,
+        "moves_changed": 0,
+        "positions": 27
+      },
+      {
+        "seed": 731002,
+        "side": 0,
+        "plies": 304,
+        "black_margin": 10.5,
+        "search_visits": 2432,
+        "teacher_visits": 1344,
+        "moves_changed": 0,
+        "positions": 28
+      },
+      {
+        "seed": 731003,
+        "side": 0,
+        "plies": 305,
+        "black_margin": -88.5,
+        "search_visits": 2440,
+        "teacher_visits": 1344,
+        "moves_changed": 0,
+        "positions": 28
+      },
+      {
+        "seed": 731004,
+        "side": 0,
+        "plies": 291,
+        "black_margin": 9.5,
+        "search_visits": 2328,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731005,
+        "side": 0,
+        "plies": 317,
+        "black_margin": 9.5,
+        "search_visits": 2536,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731006,
+        "side": 0,
+        "plies": 318,
+        "black_margin": -12.5,
+        "search_visits": 2544,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 731007,
+        "side": 0,
+        "plies": 305,
+        "black_margin": 16.5,
+        "search_visits": 2440,
+        "teacher_visits": 864,
+        "moves_changed": 0,
+        "positions": 18
+      },
+      {
+        "seed": 731008,
+        "side": 0,
+        "plies": 305,
+        "black_margin": 1.5,
+        "search_visits": 2440,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731009,
+        "side": 0,
+        "plies": 311,
+        "black_margin": -13.5,
+        "search_visits": 2488,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731010,
+        "side": 0,
+        "plies": 293,
+        "black_margin": -22.5,
+        "search_visits": 2344,
+        "teacher_visits": 1392,
+        "moves_changed": 0,
+        "positions": 29
+      },
+      {
+        "seed": 731011,
+        "side": 0,
+        "plies": 303,
+        "black_margin": 9.5,
+        "search_visits": 2424,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731012,
+        "side": 0,
+        "plies": 284,
+        "black_margin": -8.5,
+        "search_visits": 2272,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 731013,
+        "side": 0,
+        "plies": 301,
+        "black_margin": 5.5,
+        "search_visits": 2408,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731014,
+        "side": 0,
+        "plies": 290,
+        "black_margin": -46.5,
+        "search_visits": 2320,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 731015,
+        "side": 0,
+        "plies": 300,
+        "black_margin": -84.5,
+        "search_visits": 2400,
+        "teacher_visits": 864,
+        "moves_changed": 0,
+        "positions": 18
+      },
+      {
+        "seed": 731016,
+        "side": 0,
+        "plies": 298,
+        "black_margin": 33.5,
+        "search_visits": 2384,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 731017,
+        "side": 0,
+        "plies": 291,
+        "black_margin": 6.5,
+        "search_visits": 2328,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 731018,
+        "side": 0,
+        "plies": 312,
+        "black_margin": -16.5,
+        "search_visits": 2496,
+        "teacher_visits": 1056,
+        "moves_changed": 0,
+        "positions": 22
+      },
+      {
+        "seed": 731019,
+        "side": 0,
+        "plies": 313,
+        "black_margin": -3.5,
+        "search_visits": 2504,
+        "teacher_visits": 1392,
+        "moves_changed": 0,
+        "positions": 29
+      },
+      {
+        "seed": 731020,
+        "side": 0,
+        "plies": 326,
+        "black_margin": 52.5,
+        "search_visits": 2608,
+        "teacher_visits": 1344,
+        "moves_changed": 0,
+        "positions": 28
+      },
+      {
+        "seed": 731021,
+        "side": 0,
+        "plies": 302,
+        "black_margin": 40.5,
+        "search_visits": 2416,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 731022,
+        "side": 0,
+        "plies": 292,
+        "black_margin": -17.5,
+        "search_visits": 2336,
+        "teacher_visits": 912,
+        "moves_changed": 0,
+        "positions": 19
+      },
+      {
+        "seed": 731023,
+        "side": 0,
+        "plies": 310,
+        "black_margin": 23.5,
+        "search_visits": 2480,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      }
+    ],
+    "dev": [
+      {
+        "seed": 731024,
+        "side": 0,
+        "plies": 293,
+        "black_margin": -1.5,
+        "search_visits": 2344,
+        "teacher_visits": 1536,
+        "moves_changed": 0,
+        "positions": 32
+      },
+      {
+        "seed": 731025,
+        "side": 0,
+        "plies": 298,
+        "black_margin": -3.5,
+        "search_visits": 2384,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 731026,
+        "side": 0,
+        "plies": 301,
+        "black_margin": 3.5,
+        "search_visits": 2408,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 731027,
+        "side": 0,
+        "plies": 301,
+        "black_margin": -45.5,
+        "search_visits": 2408,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731028,
+        "side": 0,
+        "plies": 304,
+        "black_margin": 35.5,
+        "search_visits": 2432,
+        "teacher_visits": 912,
+        "moves_changed": 0,
+        "positions": 19
+      },
+      {
+        "seed": 731029,
+        "side": 0,
+        "plies": 309,
+        "black_margin": 3.5,
+        "search_visits": 2472,
+        "teacher_visits": 912,
+        "moves_changed": 0,
+        "positions": 19
+      },
+      {
+        "seed": 731030,
+        "side": 0,
+        "plies": 313,
+        "black_margin": -18.5,
+        "search_visits": 2504,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731031,
+        "side": 0,
+        "plies": 305,
+        "black_margin": 48.5,
+        "search_visits": 2440,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731032,
+        "side": 0,
+        "plies": 313,
+        "black_margin": -26.5,
+        "search_visits": 2504,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731033,
+        "side": 0,
+        "plies": 320,
+        "black_margin": -2.5,
+        "search_visits": 2560,
+        "teacher_visits": 1296,
+        "moves_changed": 0,
+        "positions": 27
+      },
+      {
+        "seed": 731034,
+        "side": 0,
+        "plies": 316,
+        "black_margin": -26.5,
+        "search_visits": 2528,
+        "teacher_visits": 1344,
+        "moves_changed": 0,
+        "positions": 28
+      },
+      {
+        "seed": 731035,
+        "side": 0,
+        "plies": 317,
+        "black_margin": -16.5,
+        "search_visits": 2536,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731036,
+        "side": 0,
+        "plies": 311,
+        "black_margin": -45.5,
+        "search_visits": 2488,
+        "teacher_visits": 1392,
+        "moves_changed": 0,
+        "positions": 29
+      },
+      {
+        "seed": 731037,
+        "side": 0,
+        "plies": 283,
+        "black_margin": -7.5,
+        "search_visits": 2264,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731038,
+        "side": 0,
+        "plies": 300,
+        "black_margin": -34.5,
+        "search_visits": 2400,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731039,
+        "side": 0,
+        "plies": 320,
+        "black_margin": -0.5,
+        "search_visits": 2560,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 731040,
+        "side": 0,
+        "plies": 322,
+        "black_margin": -0.5,
+        "search_visits": 2576,
+        "teacher_visits": 1632,
+        "moves_changed": 0,
+        "positions": 34
+      },
+      {
+        "seed": 731041,
+        "side": 0,
+        "plies": 313,
+        "black_margin": -16.5,
+        "search_visits": 2504,
+        "teacher_visits": 1344,
+        "moves_changed": 0,
+        "positions": 28
+      },
+      {
+        "seed": 731042,
+        "side": 0,
+        "plies": 298,
+        "black_margin": -39.5,
+        "search_visits": 2384,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 731043,
+        "side": 0,
+        "plies": 293,
+        "black_margin": -23.5,
+        "search_visits": 2344,
+        "teacher_visits": 1296,
+        "moves_changed": 0,
+        "positions": 27
+      },
+      {
+        "seed": 731044,
+        "side": 0,
+        "plies": 322,
+        "black_margin": -21.5,
+        "search_visits": 2576,
+        "teacher_visits": 1296,
+        "moves_changed": 0,
+        "positions": 27
+      },
+      {
+        "seed": 731045,
+        "side": 0,
+        "plies": 299,
+        "black_margin": -18.5,
+        "search_visits": 2392,
+        "teacher_visits": 1056,
+        "moves_changed": 0,
+        "positions": 22
+      },
+      {
+        "seed": 731046,
+        "side": 0,
+        "plies": 250,
+        "black_margin": -14.5,
+        "search_visits": 2000,
+        "teacher_visits": 816,
+        "moves_changed": 0,
+        "positions": 17
+      },
+      {
+        "seed": 731047,
+        "side": 0,
+        "plies": 302,
+        "black_margin": 6.5,
+        "search_visits": 2416,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      }
+    ],
+    "test": [
+      {
+        "seed": 731048,
+        "side": 0,
+        "plies": 310,
+        "black_margin": -3.5,
+        "search_visits": 2480,
+        "teacher_visits": 912,
+        "moves_changed": 0,
+        "positions": 19
+      },
+      {
+        "seed": 731049,
+        "side": 0,
+        "plies": 305,
+        "black_margin": -53.5,
+        "search_visits": 2440,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 731050,
+        "side": 0,
+        "plies": 315,
+        "black_margin": -52.5,
+        "search_visits": 2520,
+        "teacher_visits": 1344,
+        "moves_changed": 0,
+        "positions": 28
+      },
+      {
+        "seed": 731051,
+        "side": 0,
+        "plies": 302,
+        "black_margin": -9.5,
+        "search_visits": 2416,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731052,
+        "side": 0,
+        "plies": 294,
+        "black_margin": -24.5,
+        "search_visits": 2352,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731053,
+        "side": 0,
+        "plies": 298,
+        "black_margin": -6.5,
+        "search_visits": 2384,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 731054,
+        "side": 0,
+        "plies": 285,
+        "black_margin": 10.5,
+        "search_visits": 2280,
+        "teacher_visits": 720,
+        "moves_changed": 0,
+        "positions": 15
+      },
+      {
+        "seed": 731055,
+        "side": 0,
+        "plies": 294,
+        "black_margin": -4.5,
+        "search_visits": 2352,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 731056,
+        "side": 0,
+        "plies": 343,
+        "black_margin": -34.5,
+        "search_visits": 2744,
+        "teacher_visits": 1392,
+        "moves_changed": 0,
+        "positions": 29
+      },
+      {
+        "seed": 731057,
+        "side": 0,
+        "plies": 311,
+        "black_margin": -18.5,
+        "search_visits": 2488,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 731058,
+        "side": 0,
+        "plies": 271,
+        "black_margin": 0.5,
+        "search_visits": 2168,
+        "teacher_visits": 816,
+        "moves_changed": 0,
+        "positions": 17
+      },
+      {
+        "seed": 731059,
+        "side": 0,
+        "plies": 284,
+        "black_margin": -40.5,
+        "search_visits": 2272,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731060,
+        "side": 0,
+        "plies": 279,
+        "black_margin": 31.5,
+        "search_visits": 2232,
+        "teacher_visits": 1488,
+        "moves_changed": 0,
+        "positions": 31
+      },
+      {
+        "seed": 731061,
+        "side": 0,
+        "plies": 300,
+        "black_margin": 3.5,
+        "search_visits": 2400,
+        "teacher_visits": 1344,
+        "moves_changed": 0,
+        "positions": 28
+      },
+      {
+        "seed": 731062,
+        "side": 0,
+        "plies": 306,
+        "black_margin": 29.5,
+        "search_visits": 2448,
+        "teacher_visits": 1296,
+        "moves_changed": 0,
+        "positions": 27
+      },
+      {
+        "seed": 731063,
+        "side": 0,
+        "plies": 301,
+        "black_margin": -18.5,
+        "search_visits": 2408,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731064,
+        "side": 0,
+        "plies": 285,
+        "black_margin": 57.5,
+        "search_visits": 2280,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731065,
+        "side": 0,
+        "plies": 285,
+        "black_margin": -14.5,
+        "search_visits": 2280,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 731066,
+        "side": 0,
+        "plies": 297,
+        "black_margin": 5.5,
+        "search_visits": 2376,
+        "teacher_visits": 1296,
+        "moves_changed": 0,
+        "positions": 27
+      },
+      {
+        "seed": 731067,
+        "side": 0,
+        "plies": 308,
+        "black_margin": -3.5,
+        "search_visits": 2464,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 731068,
+        "side": 0,
+        "plies": 314,
+        "black_margin": -48.5,
+        "search_visits": 2512,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 731069,
+        "side": 0,
+        "plies": 321,
+        "black_margin": 83.5,
+        "search_visits": 2568,
+        "teacher_visits": 1392,
+        "moves_changed": 0,
+        "positions": 29
+      },
+      {
+        "seed": 731070,
+        "side": 0,
+        "plies": 308,
+        "black_margin": -13.5,
+        "search_visits": 2464,
+        "teacher_visits": 1344,
+        "moves_changed": 0,
+        "positions": 28
+      },
+      {
+        "seed": 731071,
+        "side": 0,
+        "plies": 320,
+        "black_margin": -13.5,
+        "search_visits": 2560,
+        "teacher_visits": 1296,
+        "moves_changed": 0,
+        "positions": 27
+      }
+    ],
+    "audit": [
+      {
+        "seed": 731104,
+        "side": 0,
+        "plies": 288,
+        "black_margin": -10.5,
+        "search_visits": 2304,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 731105,
+        "side": 0,
+        "plies": 323,
+        "black_margin": 22.5,
+        "search_visits": 2584,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 731106,
+        "side": 0,
+        "plies": 306,
+        "black_margin": -6.5,
+        "search_visits": 2448,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731107,
+        "side": 0,
+        "plies": 295,
+        "black_margin": -18.5,
+        "search_visits": 2360,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731108,
+        "side": 0,
+        "plies": 302,
+        "black_margin": -22.5,
+        "search_visits": 2416,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731109,
+        "side": 0,
+        "plies": 306,
+        "black_margin": 3.5,
+        "search_visits": 2448,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731110,
+        "side": 0,
+        "plies": 304,
+        "black_margin": 12.5,
+        "search_visits": 2432,
+        "teacher_visits": 1488,
+        "moves_changed": 0,
+        "positions": 31
+      },
+      {
+        "seed": 731111,
+        "side": 0,
+        "plies": 302,
+        "black_margin": 1.5,
+        "search_visits": 2416,
+        "teacher_visits": 1056,
+        "moves_changed": 0,
+        "positions": 22
+      },
+      {
+        "seed": 731112,
+        "side": 0,
+        "plies": 301,
+        "black_margin": -0.5,
+        "search_visits": 2408,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 731113,
+        "side": 0,
+        "plies": 258,
+        "black_margin": -2.5,
+        "search_visits": 2064,
+        "teacher_visits": 816,
+        "moves_changed": 0,
+        "positions": 17
+      },
+      {
+        "seed": 731114,
+        "side": 0,
+        "plies": 300,
+        "black_margin": -3.5,
+        "search_visits": 2400,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731115,
+        "side": 0,
+        "plies": 294,
+        "black_margin": -4.5,
+        "search_visits": 2352,
+        "teacher_visits": 1440,
+        "moves_changed": 0,
+        "positions": 30
+      },
+      {
+        "seed": 731116,
+        "side": 0,
+        "plies": 297,
+        "black_margin": -41.5,
+        "search_visits": 2376,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 731117,
+        "side": 0,
+        "plies": 308,
+        "black_margin": -28.5,
+        "search_visits": 2464,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 731118,
+        "side": 0,
+        "plies": 296,
+        "black_margin": -5.5,
+        "search_visits": 2368,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731119,
+        "side": 0,
+        "plies": 284,
+        "black_margin": -7.5,
+        "search_visits": 2272,
+        "teacher_visits": 1056,
+        "moves_changed": 0,
+        "positions": 22
+      },
+      {
+        "seed": 731120,
+        "side": 0,
+        "plies": 293,
+        "black_margin": 9.5,
+        "search_visits": 2344,
+        "teacher_visits": 1440,
+        "moves_changed": 0,
+        "positions": 30
+      },
+      {
+        "seed": 731121,
+        "side": 0,
+        "plies": 301,
+        "black_margin": 4.5,
+        "search_visits": 2408,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 731122,
+        "side": 0,
+        "plies": 317,
+        "black_margin": 11.5,
+        "search_visits": 2536,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731123,
+        "side": 0,
+        "plies": 285,
+        "black_margin": 5.5,
+        "search_visits": 2280,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731124,
+        "side": 0,
+        "plies": 307,
+        "black_margin": 32.5,
+        "search_visits": 2456,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 731125,
+        "side": 0,
+        "plies": 284,
+        "black_margin": -11.5,
+        "search_visits": 2272,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731126,
+        "side": 0,
+        "plies": 304,
+        "black_margin": -26.5,
+        "search_visits": 2432,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731127,
+        "side": 0,
+        "plies": 303,
+        "black_margin": -41.5,
+        "search_visits": 2424,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 731128,
+        "side": 0,
+        "plies": 300,
+        "black_margin": 1.5,
+        "search_visits": 2400,
+        "teacher_visits": 1392,
+        "moves_changed": 0,
+        "positions": 29
+      },
+      {
+        "seed": 731129,
+        "side": 0,
+        "plies": 291,
+        "black_margin": 33.5,
+        "search_visits": 2328,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731130,
+        "side": 0,
+        "plies": 300,
+        "black_margin": -22.5,
+        "search_visits": 2400,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 731131,
+        "side": 0,
+        "plies": 296,
+        "black_margin": -1.5,
+        "search_visits": 2368,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731132,
+        "side": 0,
+        "plies": 280,
+        "black_margin": -6.5,
+        "search_visits": 2240,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731133,
+        "side": 0,
+        "plies": 292,
+        "black_margin": -10.5,
+        "search_visits": 2336,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731134,
+        "side": 0,
+        "plies": 305,
+        "black_margin": -58.5,
+        "search_visits": 2440,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731135,
+        "side": 0,
+        "plies": 330,
+        "black_margin": 20.5,
+        "search_visits": 2640,
+        "teacher_visits": 1392,
+        "moves_changed": 0,
+        "positions": 29
+      },
+      {
+        "seed": 731136,
+        "side": 0,
+        "plies": 321,
+        "black_margin": -48.5,
+        "search_visits": 2568,
+        "teacher_visits": 1056,
+        "moves_changed": 0,
+        "positions": 22
+      },
+      {
+        "seed": 731137,
+        "side": 0,
+        "plies": 282,
+        "black_margin": 5.5,
+        "search_visits": 2256,
+        "teacher_visits": 1296,
+        "moves_changed": 0,
+        "positions": 27
+      },
+      {
+        "seed": 731138,
+        "side": 0,
+        "plies": 323,
+        "black_margin": 27.5,
+        "search_visits": 2584,
+        "teacher_visits": 1296,
+        "moves_changed": 0,
+        "positions": 27
+      },
+      {
+        "seed": 731139,
+        "side": 0,
+        "plies": 285,
+        "black_margin": 30.5,
+        "search_visits": 2280,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731140,
+        "side": 0,
+        "plies": 317,
+        "black_margin": -14.5,
+        "search_visits": 2536,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 731141,
+        "side": 0,
+        "plies": 294,
+        "black_margin": 10.5,
+        "search_visits": 2352,
+        "teacher_visits": 1056,
+        "moves_changed": 0,
+        "positions": 22
+      },
+      {
+        "seed": 731142,
+        "side": 0,
+        "plies": 293,
+        "black_margin": -2.5,
+        "search_visits": 2344,
+        "teacher_visits": 912,
+        "moves_changed": 0,
+        "positions": 19
+      },
+      {
+        "seed": 731143,
+        "side": 0,
+        "plies": 316,
+        "black_margin": -32.5,
+        "search_visits": 2528,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731144,
+        "side": 0,
+        "plies": 300,
+        "black_margin": -33.5,
+        "search_visits": 2400,
+        "teacher_visits": 1344,
+        "moves_changed": 0,
+        "positions": 28
+      },
+      {
+        "seed": 731145,
+        "side": 0,
+        "plies": 332,
+        "black_margin": 35.5,
+        "search_visits": 2656,
+        "teacher_visits": 1488,
+        "moves_changed": 0,
+        "positions": 31
+      },
+      {
+        "seed": 731146,
+        "side": 0,
+        "plies": 279,
+        "black_margin": -10.5,
+        "search_visits": 2232,
+        "teacher_visits": 864,
+        "moves_changed": 0,
+        "positions": 18
+      },
+      {
+        "seed": 731147,
+        "side": 0,
+        "plies": 301,
+        "black_margin": 5.5,
+        "search_visits": 2408,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 731148,
+        "side": 0,
+        "plies": 289,
+        "black_margin": 5.5,
+        "search_visits": 2312,
+        "teacher_visits": 1056,
+        "moves_changed": 0,
+        "positions": 22
+      },
+      {
+        "seed": 731149,
+        "side": 0,
+        "plies": 267,
+        "black_margin": 8.5,
+        "search_visits": 2136,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 731150,
+        "side": 0,
+        "plies": 300,
+        "black_margin": 18.5,
+        "search_visits": 2400,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731151,
+        "side": 0,
+        "plies": 262,
+        "black_margin": -5.5,
+        "search_visits": 2096,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 731152,
+        "side": 0,
+        "plies": 297,
+        "black_margin": 18.5,
+        "search_visits": 2376,
+        "teacher_visits": 1344,
+        "moves_changed": 0,
+        "positions": 28
+      },
+      {
+        "seed": 731153,
+        "side": 0,
+        "plies": 285,
+        "black_margin": -16.5,
+        "search_visits": 2280,
+        "teacher_visits": 1056,
+        "moves_changed": 0,
+        "positions": 22
+      },
+      {
+        "seed": 731154,
+        "side": 0,
+        "plies": 299,
+        "black_margin": -54.5,
+        "search_visits": 2392,
+        "teacher_visits": 912,
+        "moves_changed": 0,
+        "positions": 19
+      },
+      {
+        "seed": 731155,
+        "side": 0,
+        "plies": 309,
+        "black_margin": -16.5,
+        "search_visits": 2472,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 731156,
+        "side": 0,
+        "plies": 314,
+        "black_margin": 1.5,
+        "search_visits": 2512,
+        "teacher_visits": 1440,
+        "moves_changed": 0,
+        "positions": 30
+      },
+      {
+        "seed": 731157,
+        "side": 0,
+        "plies": 306,
+        "black_margin": -14.5,
+        "search_visits": 2448,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731158,
+        "side": 0,
+        "plies": 310,
+        "black_margin": -8.5,
+        "search_visits": 2480,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 731159,
+        "side": 0,
+        "plies": 292,
+        "black_margin": 49.5,
+        "search_visits": 2336,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731160,
+        "side": 0,
+        "plies": 317,
+        "black_margin": -24.5,
+        "search_visits": 2536,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731161,
+        "side": 0,
+        "plies": 320,
+        "black_margin": 37.5,
+        "search_visits": 2560,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 731162,
+        "side": 0,
+        "plies": 297,
+        "black_margin": -6.5,
+        "search_visits": 2376,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731163,
+        "side": 0,
+        "plies": 315,
+        "black_margin": 8.5,
+        "search_visits": 2520,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731164,
+        "side": 0,
+        "plies": 318,
+        "black_margin": -6.5,
+        "search_visits": 2544,
+        "teacher_visits": 1344,
+        "moves_changed": 0,
+        "positions": 28
+      },
+      {
+        "seed": 731165,
+        "side": 0,
+        "plies": 317,
+        "black_margin": -37.5,
+        "search_visits": 2536,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731166,
+        "side": 0,
+        "plies": 313,
+        "black_margin": 58.5,
+        "search_visits": 2504,
+        "teacher_visits": 912,
+        "moves_changed": 0,
+        "positions": 19
+      },
+      {
+        "seed": 731167,
+        "side": 0,
+        "plies": 298,
+        "black_margin": 42.5,
+        "search_visits": 2384,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731168,
+        "side": 0,
+        "plies": 291,
+        "black_margin": -22.5,
+        "search_visits": 2328,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731169,
+        "side": 0,
+        "plies": 286,
+        "black_margin": 23.5,
+        "search_visits": 2288,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731170,
+        "side": 0,
+        "plies": 310,
+        "black_margin": -64.5,
+        "search_visits": 2480,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731171,
+        "side": 0,
+        "plies": 305,
+        "black_margin": -23.5,
+        "search_visits": 2440,
+        "teacher_visits": 1056,
+        "moves_changed": 0,
+        "positions": 22
+      },
+      {
+        "seed": 731172,
+        "side": 0,
+        "plies": 291,
+        "black_margin": -21.5,
+        "search_visits": 2328,
+        "teacher_visits": 864,
+        "moves_changed": 0,
+        "positions": 18
+      },
+      {
+        "seed": 731173,
+        "side": 0,
+        "plies": 289,
+        "black_margin": 15.5,
+        "search_visits": 2312,
+        "teacher_visits": 1056,
+        "moves_changed": 0,
+        "positions": 22
+      },
+      {
+        "seed": 731174,
+        "side": 0,
+        "plies": 306,
+        "black_margin": -24.5,
+        "search_visits": 2448,
+        "teacher_visits": 1440,
+        "moves_changed": 0,
+        "positions": 30
+      },
+      {
+        "seed": 731175,
+        "side": 0,
+        "plies": 302,
+        "black_margin": -29.5,
+        "search_visits": 2416,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731176,
+        "side": 0,
+        "plies": 307,
+        "black_margin": 48.5,
+        "search_visits": 2456,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731177,
+        "side": 0,
+        "plies": 297,
+        "black_margin": -57.5,
+        "search_visits": 2376,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731178,
+        "side": 0,
+        "plies": 331,
+        "black_margin": 0.5,
+        "search_visits": 2648,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 731179,
+        "side": 0,
+        "plies": 308,
+        "black_margin": -5.5,
+        "search_visits": 2464,
+        "teacher_visits": 1296,
+        "moves_changed": 0,
+        "positions": 27
+      },
+      {
+        "seed": 731180,
+        "side": 0,
+        "plies": 288,
+        "black_margin": -28.5,
+        "search_visits": 2304,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 731181,
+        "side": 0,
+        "plies": 323,
+        "black_margin": -24.5,
+        "search_visits": 2584,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 731182,
+        "side": 0,
+        "plies": 299,
+        "black_margin": -1.5,
+        "search_visits": 2392,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731183,
+        "side": 0,
+        "plies": 297,
+        "black_margin": 59.5,
+        "search_visits": 2376,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731184,
+        "side": 0,
+        "plies": 324,
+        "black_margin": -44.5,
+        "search_visits": 2592,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 731185,
+        "side": 0,
+        "plies": 329,
+        "black_margin": -16.5,
+        "search_visits": 2632,
+        "teacher_visits": 1056,
+        "moves_changed": 0,
+        "positions": 22
+      },
+      {
+        "seed": 731186,
+        "side": 0,
+        "plies": 293,
+        "black_margin": -10.5,
+        "search_visits": 2344,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731187,
+        "side": 0,
+        "plies": 315,
+        "black_margin": 2.5,
+        "search_visits": 2520,
+        "teacher_visits": 1584,
+        "moves_changed": 0,
+        "positions": 33
+      },
+      {
+        "seed": 731188,
+        "side": 0,
+        "plies": 285,
+        "black_margin": 8.5,
+        "search_visits": 2280,
+        "teacher_visits": 864,
+        "moves_changed": 0,
+        "positions": 18
+      },
+      {
+        "seed": 731189,
+        "side": 0,
+        "plies": 307,
+        "black_margin": -18.5,
+        "search_visits": 2456,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 731190,
+        "side": 0,
+        "plies": 319,
+        "black_margin": -10.5,
+        "search_visits": 2552,
+        "teacher_visits": 912,
+        "moves_changed": 0,
+        "positions": 19
+      },
+      {
+        "seed": 731191,
+        "side": 0,
+        "plies": 302,
+        "black_margin": -4.5,
+        "search_visits": 2416,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731192,
+        "side": 0,
+        "plies": 294,
+        "black_margin": -5.5,
+        "search_visits": 2352,
+        "teacher_visits": 912,
+        "moves_changed": 0,
+        "positions": 19
+      },
+      {
+        "seed": 731193,
+        "side": 0,
+        "plies": 309,
+        "black_margin": 1.5,
+        "search_visits": 2472,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 731194,
+        "side": 0,
+        "plies": 293,
+        "black_margin": 0.5,
+        "search_visits": 2344,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731195,
+        "side": 0,
+        "plies": 297,
+        "black_margin": -4.5,
+        "search_visits": 2376,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731196,
+        "side": 0,
+        "plies": 305,
+        "black_margin": 33.5,
+        "search_visits": 2440,
+        "teacher_visits": 1344,
+        "moves_changed": 0,
+        "positions": 28
+      },
+      {
+        "seed": 731197,
+        "side": 0,
+        "plies": 296,
+        "black_margin": 4.5,
+        "search_visits": 2368,
+        "teacher_visits": 1296,
+        "moves_changed": 0,
+        "positions": 27
+      },
+      {
+        "seed": 731198,
+        "side": 0,
+        "plies": 303,
+        "black_margin": 43.5,
+        "search_visits": 2424,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731199,
+        "side": 0,
+        "plies": 303,
+        "black_margin": -14.5,
+        "search_visits": 2424,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 731200,
+        "side": 0,
+        "plies": 280,
+        "black_margin": -38.5,
+        "search_visits": 2240,
+        "teacher_visits": 816,
+        "moves_changed": 0,
+        "positions": 17
+      },
+      {
+        "seed": 731201,
+        "side": 0,
+        "plies": 294,
+        "black_margin": -16.5,
+        "search_visits": 2352,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731202,
+        "side": 0,
+        "plies": 285,
+        "black_margin": 30.5,
+        "search_visits": 2280,
+        "teacher_visits": 912,
+        "moves_changed": 0,
+        "positions": 19
+      },
+      {
+        "seed": 731203,
+        "side": 0,
+        "plies": 302,
+        "black_margin": 1.5,
+        "search_visits": 2416,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731204,
+        "side": 0,
+        "plies": 297,
+        "black_margin": 6.5,
+        "search_visits": 2376,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731205,
+        "side": 0,
+        "plies": 320,
+        "black_margin": -50.5,
+        "search_visits": 2560,
+        "teacher_visits": 1440,
+        "moves_changed": 0,
+        "positions": 30
+      },
+      {
+        "seed": 731206,
+        "side": 0,
+        "plies": 302,
+        "black_margin": 10.5,
+        "search_visits": 2416,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 731207,
+        "side": 0,
+        "plies": 314,
+        "black_margin": -7.5,
+        "search_visits": 2512,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731208,
+        "side": 0,
+        "plies": 342,
+        "black_margin": 13.5,
+        "search_visits": 2736,
+        "teacher_visits": 1296,
+        "moves_changed": 0,
+        "positions": 27
+      },
+      {
+        "seed": 731209,
+        "side": 0,
+        "plies": 293,
+        "black_margin": 12.5,
+        "search_visits": 2344,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731210,
+        "side": 0,
+        "plies": 307,
+        "black_margin": -28.5,
+        "search_visits": 2456,
+        "teacher_visits": 1344,
+        "moves_changed": 0,
+        "positions": 28
+      },
+      {
+        "seed": 731211,
+        "side": 0,
+        "plies": 300,
+        "black_margin": -6.5,
+        "search_visits": 2400,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731212,
+        "side": 0,
+        "plies": 283,
+        "black_margin": -1.5,
+        "search_visits": 2264,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 731213,
+        "side": 0,
+        "plies": 290,
+        "black_margin": -6.5,
+        "search_visits": 2320,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 731214,
+        "side": 0,
+        "plies": 323,
+        "black_margin": 30.5,
+        "search_visits": 2584,
+        "teacher_visits": 1440,
+        "moves_changed": 0,
+        "positions": 30
+      },
+      {
+        "seed": 731215,
+        "side": 0,
+        "plies": 285,
+        "black_margin": 35.5,
+        "search_visits": 2280,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 731216,
+        "side": 0,
+        "plies": 298,
+        "black_margin": -42.5,
+        "search_visits": 2384,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 731217,
+        "side": 0,
+        "plies": 303,
+        "black_margin": -0.5,
+        "search_visits": 2424,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 731218,
+        "side": 0,
+        "plies": 286,
+        "black_margin": -8.5,
+        "search_visits": 2288,
+        "teacher_visits": 1056,
+        "moves_changed": 0,
+        "positions": 22
+      },
+      {
+        "seed": 731219,
+        "side": 0,
+        "plies": 297,
+        "black_margin": 7.5,
+        "search_visits": 2376,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731220,
+        "side": 0,
+        "plies": 298,
+        "black_margin": 27.5,
+        "search_visits": 2384,
+        "teacher_visits": 1344,
+        "moves_changed": 0,
+        "positions": 28
+      },
+      {
+        "seed": 731221,
+        "side": 0,
+        "plies": 307,
+        "black_margin": 0.5,
+        "search_visits": 2456,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 731222,
+        "side": 0,
+        "plies": 318,
+        "black_margin": -9.5,
+        "search_visits": 2544,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731223,
+        "side": 0,
+        "plies": 313,
+        "black_margin": -9.5,
+        "search_visits": 2504,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731224,
+        "side": 0,
+        "plies": 295,
+        "black_margin": 5.5,
+        "search_visits": 2360,
+        "teacher_visits": 1056,
+        "moves_changed": 0,
+        "positions": 22
+      },
+      {
+        "seed": 731225,
+        "side": 0,
+        "plies": 306,
+        "black_margin": -30.5,
+        "search_visits": 2448,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 731226,
+        "side": 0,
+        "plies": 284,
+        "black_margin": -27.5,
+        "search_visits": 2272,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 731227,
+        "side": 0,
+        "plies": 275,
+        "black_margin": -24.5,
+        "search_visits": 2200,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 731228,
+        "side": 0,
+        "plies": 327,
+        "black_margin": 44.5,
+        "search_visits": 2616,
+        "teacher_visits": 1536,
+        "moves_changed": 0,
+        "positions": 32
+      },
+      {
+        "seed": 731229,
+        "side": 0,
+        "plies": 294,
+        "black_margin": -7.5,
+        "search_visits": 2352,
+        "teacher_visits": 1344,
+        "moves_changed": 0,
+        "positions": 28
+      },
+      {
+        "seed": 731230,
+        "side": 0,
+        "plies": 311,
+        "black_margin": 8.5,
+        "search_visits": 2488,
+        "teacher_visits": 1392,
+        "moves_changed": 0,
+        "positions": 29
+      },
+      {
+        "seed": 731231,
+        "side": 0,
+        "plies": 291,
+        "black_margin": -22.5,
+        "search_visits": 2328,
+        "teacher_visits": 816,
+        "moves_changed": 0,
+        "positions": 17
+      }
+    ]
+  },
+  "inventors": {
+    "authors": {
+      "ancestor": "noise",
+      "fixed": "compact",
+      "recursive": "compact"
+    },
+    "histories": {
+      "fixed": [
+        {
+          "round": 1,
+          "author": "noise",
+          "parent": "noise",
+          "expression": "noise",
+          "score": 12279,
+          "accepted": [],
+          "distinct": 5
+        },
+        {
+          "round": 2,
+          "author": "noise",
+          "parent": "noise",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [
+            {
+              "slot": 2,
+              "action": "prune",
+              "expression": "compact",
+              "score": 12325
+            }
+          ],
+          "distinct": 4
+        },
+        {
+          "round": 3,
+          "author": "noise",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 4
+        },
+        {
+          "round": 4,
+          "author": "noise",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 5
+        },
+        {
+          "round": 5,
+          "author": "noise",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 5
+        },
+        {
+          "round": 6,
+          "author": "noise",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 4
+        },
+        {
+          "round": 7,
+          "author": "noise",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 5
+        },
+        {
+          "round": 8,
+          "author": "noise",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 5
+        },
+        {
+          "round": 9,
+          "author": "noise",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 4
+        },
+        {
+          "round": 10,
+          "author": "noise",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 5
+        },
+        {
+          "round": 11,
+          "author": "noise",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 4
+        },
+        {
+          "round": 12,
+          "author": "noise",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 5
+        }
+      ],
+      "recursive": [
+        {
+          "round": 1,
+          "author": "noise",
+          "parent": "noise",
+          "expression": "noise",
+          "score": 12279,
+          "accepted": [],
+          "distinct": 5
+        },
+        {
+          "round": 2,
+          "author": "noise",
+          "parent": "noise",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [
+            {
+              "slot": 2,
+              "action": "prune",
+              "expression": "compact",
+              "score": 12325
+            }
+          ],
+          "distinct": 4
+        },
+        {
+          "round": 3,
+          "author": "compact",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 3
+        },
+        {
+          "round": 4,
+          "author": "compact",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 4
+        },
+        {
+          "round": 5,
+          "author": "compact",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 4
+        },
+        {
+          "round": 6,
+          "author": "compact",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 3
+        },
+        {
+          "round": 7,
+          "author": "compact",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 4
+        },
+        {
+          "round": 8,
+          "author": "compact",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 4
+        },
+        {
+          "round": 9,
+          "author": "compact",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 4
+        },
+        {
+          "round": 10,
+          "author": "compact",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 5
+        },
+        {
+          "round": 11,
+          "author": "compact",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 3
+        },
+        {
+          "round": 12,
+          "author": "compact",
+          "parent": "compact",
+          "expression": "compact",
+          "score": 12325,
+          "accepted": [],
+          "distinct": 4
+        }
+      ]
+    },
+    "drafts": 5,
+    "attempts": 8,
+    "children": 4,
+    "final_seed": 68720207736
+  },
+  "match_rule": "inventor_recursive",
+  "rules": {
+    "original": {
+      "expression": "visits",
+      "test": {
+        "positions": 591,
+        "top1": 317,
+        "teacher_mass": 12561,
+        "attainable_mass": 16272,
+        "full_peak_mass": 17231
+      }
+    },
+    "fixed": {
+      "expression": "(visits * (2 * 0.5) - rave) * 0.5 - rave - urgency",
+      "history": [
+        {
+          "generation": 1,
+          "expression": "visits - rave",
+          "train_mass": 12295
+        },
+        {
+          "generation": 2,
+          "expression": "visits * 2 - rave",
+          "train_mass": 12314
+        },
+        {
+          "generation": 3,
+          "expression": "visits - (rave + mean + area)",
+          "train_mass": 12324
+        },
+        {
+          "generation": 4,
+          "expression": "visits * 2 * 0.5 - rave - urgency",
+          "train_mass": 12333
+        },
+        {
+          "generation": 5,
+          "expression": "visits * 4 * 2 * 0.5 - rave - urgency",
+          "train_mass": 12352
+        },
+        {
+          "generation": 6,
+          "expression": "visits * (2 * 8) * 0.5 - rave - urgency",
+          "train_mass": 12352
+        },
+        {
+          "generation": 7,
+          "expression": "(visits * (2 * 0.5) - rave) * 0.5 - rave - urgency",
+          "train_mass": 12396
+        },
+        {
+          "generation": 8,
+          "expression": "(visits * (2 * 0.5) - rave) * 0.5 - rave - urgency",
+          "train_mass": 12396
+        },
+        {
+          "generation": 9,
+          "expression": "(visits * (2 * 0.5) - rave) * 0.5 - rave - urgency",
+          "train_mass": 12396
+        },
+        {
+          "generation": 10,
+          "expression": "(visits * (2 * 0.5) - rave) * 0.5 - rave - urgency",
+          "train_mass": 12396
+        },
+        {
+          "generation": 11,
+          "expression": "(visits * (2 * 0.5) - rave) * 0.5 - rave - urgency",
+          "train_mass": 12396
+        },
+        {
+          "generation": 12,
+          "expression": "(visits * (2 * 0.5) - rave) * 0.5 - rave - urgency",
+          "train_mass": 12396
+        }
+      ],
+      "dev_mass": {
+        "visits": 12269,
+        "visits - rave": 12297,
+        "visits * 2 - rave": 12297,
+        "visits - (rave + mean + area)": 12258,
+        "visits * 2 * 0.5 - rave - urgency": 12297,
+        "visits * 4 * 2 * 0.5 - rave - urgency": 12297,
+        "visits * (2 * 8) * 0.5 - rave - urgency": 12297,
+        "(visits * (2 * 0.5) - rave) * 0.5 - rave - urgency": 12484
+      },
+      "operators": {
+        "add": {
+          "steps": [
+            "add"
+          ],
+          "score": 0
+        },
+        "subtract": {
+          "steps": [
+            "subtract"
+          ],
+          "score": 0
+        },
+        "multiply": {
+          "steps": [
+            "multiply"
+          ],
+          "score": 0
+        },
+        "replace": {
+          "steps": [
+            "replace"
+          ],
+          "score": 0
+        },
+        "scale": {
+          "steps": [
+            "scale"
+          ],
+          "score": 0
+        },
+        "prune": {
+          "steps": [
+            "prune"
+          ],
+          "score": 0
+        }
+      },
+      "proposal_slots": 288,
+      "distinct_train_rules": 192,
+      "test": {
+        "positions": 591,
+        "top1": 320,
+        "teacher_mass": 12713,
+        "attainable_mass": 16272,
+        "full_peak_mass": 17231
+      }
+    },
+    "adaptive": {
+      "expression": "(visits + urgency) * visits - rave",
+      "history": [
+        {
+          "generation": 1,
+          "expression": "visits - rave",
+          "train_mass": 12295,
+          "new_edit": "replace/subtract"
+        },
+        {
+          "generation": 2,
+          "expression": "(visits - rave) * visits",
+          "train_mass": 12314,
+          "new_edit": "prune/subtract"
+        },
+        {
+          "generation": 3,
+          "expression": "(visits - rave) * visits",
+          "train_mass": 12314
+        },
+        {
+          "generation": 4,
+          "expression": "(visits - rave) * visits",
+          "train_mass": 12314,
+          "new_edit": "scale/subtract"
+        },
+        {
+          "generation": 5,
+          "expression": "(visits - rave) * visits",
+          "train_mass": 12314,
+          "new_edit": "scale/multiply"
+        },
+        {
+          "generation": 6,
+          "expression": "(visits - rave) * visits",
+          "train_mass": 12314,
+          "new_edit": "replace/subtract/multiply"
+        },
+        {
+          "generation": 7,
+          "expression": "(visits + urgency) * visits - rave",
+          "train_mass": 12322,
+          "new_edit": "replace/multiply"
+        },
+        {
+          "generation": 8,
+          "expression": "(visits + urgency) * visits - rave",
+          "train_mass": 12322,
+          "new_edit": "scale/multiply/multiply"
+        },
+        {
+          "generation": 9,
+          "expression": "(visits + urgency) * visits - rave",
+          "train_mass": 12322,
+          "new_edit": "multiply/replace/multiply"
+        },
+        {
+          "generation": 10,
+          "expression": "(visits + urgency) * visits - rave",
+          "train_mass": 12322,
+          "new_edit": "subtract/subtract"
+        },
+        {
+          "generation": 11,
+          "expression": "(visits + urgency) * visits - rave",
+          "train_mass": 12322,
+          "new_edit": "multiply/replace"
+        },
+        {
+          "generation": 12,
+          "expression": "(visits + urgency) * visits - rave",
+          "train_mass": 12322
+        }
+      ],
+      "dev_mass": {
+        "visits": 12269,
+        "visits - rave": 12297,
+        "(visits - rave) * visits": 12297,
+        "(visits + urgency) * visits - rave": 12327
+      },
+      "operators": {
+        "add": {
+          "steps": [
+            "add"
+          ],
+          "score": -10,
+          "trials": 25,
+          "wins": 1
+        },
+        "subtract": {
+          "steps": [
+            "subtract"
+          ],
+          "score": -13,
+          "trials": 24,
+          "wins": 2
+        },
+        "multiply": {
+          "steps": [
+            "multiply"
+          ],
+          "score": -17,
+          "trials": 30,
+          "wins": 3
+        },
+        "replace": {
+          "steps": [
+            "replace"
+          ],
+          "score": -16,
+          "trials": 19,
+          "wins": 0
+        },
+        "scale": {
+          "steps": [
+            "scale"
+          ],
+          "score": -9,
+          "trials": 33,
+          "wins": 1
+        },
+        "prune": {
+          "steps": [
+            "prune"
+          ],
+          "score": -16,
+          "trials": 27,
+          "wins": 0
+        },
+        "replace/subtract": {
+          "steps": [
+            "replace",
+            "subtract"
+          ],
+          "score": -18,
+          "parents": [
+            "replace",
+            "subtract"
+          ],
+          "trials": 22,
+          "wins": 1
+        },
+        "prune/subtract": {
+          "steps": [
+            "prune",
+            "subtract"
+          ],
+          "score": -16,
+          "parents": [
+            "subtract",
+            "scale"
+          ],
+          "trials": 21,
+          "wins": 0
+        },
+        "scale/subtract": {
+          "steps": [
+            "scale",
+            "subtract"
+          ],
+          "score": -8,
+          "parents": [
+            "subtract",
+            "subtract"
+          ],
+          "trials": 18,
+          "wins": 0
+        },
+        "scale/multiply": {
+          "steps": [
+            "scale",
+            "multiply"
+          ],
+          "score": -10,
+          "parents": [
+            "scale/subtract",
+            "subtract"
+          ],
+          "trials": 13,
+          "wins": 0
+        },
+        "replace/subtract/multiply": {
+          "steps": [
+            "replace",
+            "subtract",
+            "multiply"
+          ],
+          "score": -14,
+          "parents": [
+            "replace/subtract",
+            "multiply"
+          ],
+          "trials": 16,
+          "wins": 0
+        },
+        "replace/multiply": {
+          "steps": [
+            "replace",
+            "multiply"
+          ],
+          "score": -9,
+          "parents": [
+            "replace",
+            "replace/subtract/multiply"
+          ],
+          "trials": 11,
+          "wins": 0
+        },
+        "scale/multiply/multiply": {
+          "steps": [
+            "scale",
+            "multiply",
+            "multiply"
+          ],
+          "score": -8,
+          "parents": [
+            "scale/multiply",
+            "replace/subtract/multiply"
+          ],
+          "trials": 9,
+          "wins": 0
+        },
+        "multiply/replace/multiply": {
+          "steps": [
+            "multiply",
+            "replace",
+            "multiply"
+          ],
+          "score": -7,
+          "parents": [
+            "multiply",
+            "replace/multiply"
+          ],
+          "trials": 8,
+          "wins": 0
+        },
+        "subtract/subtract": {
+          "steps": [
+            "subtract",
+            "subtract"
+          ],
+          "score": -7,
+          "parents": [
+            "subtract",
+            "prune/subtract"
+          ],
+          "trials": 10,
+          "wins": 0
+        },
+        "multiply/replace": {
+          "steps": [
+            "multiply",
+            "replace"
+          ],
+          "score": -2,
+          "parents": [
+            "multiply",
+            "replace"
+          ],
+          "trials": 2,
+          "wins": 0
+        }
+      },
+      "proposal_slots": 288,
+      "distinct_train_rules": 238,
+      "test": {
+        "positions": 591,
+        "top1": 314,
+        "teacher_mass": 12617,
+        "attainable_mass": 16272,
+        "full_peak_mass": 17231
+      }
+    },
+    "inventor_ancestor": {
+      "expression": "visits",
+      "score": 12272,
+      "accepted": [],
+      "distinct": 9,
+      "test": {
+        "positions": 591,
+        "top1": 317,
+        "teacher_mass": 12561,
+        "attainable_mass": 16272,
+        "full_peak_mass": 17231
+      }
+    },
+    "inventor_fixed": {
+      "expression": "visits",
+      "score": 12272,
+      "accepted": [],
+      "distinct": 6,
+      "test": {
+        "positions": 591,
+        "top1": 317,
+        "teacher_mass": 12561,
+        "attainable_mass": 16272,
+        "full_peak_mass": 17231
+      }
+    },
+    "inventor_recursive": {
+      "expression": "visits",
+      "score": 12272,
+      "accepted": [],
+      "distinct": 6,
+      "test": {
+        "positions": 591,
+        "top1": 317,
+        "teacher_mass": 12561,
+        "attainable_mass": 16272,
+        "full_peak_mass": 17231
+      }
+    }
+  },
+  "matches": [
+    {
+      "seed": 731072,
+      "side": 1,
+      "plies": 292,
+      "black_margin": 2.5,
+      "search_visits": 2336,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 63,
+      "result": "win"
+    },
+    {
+      "seed": 731072,
+      "side": 2,
+      "plies": 292,
+      "black_margin": 2.5,
+      "search_visits": 2336,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 56,
+      "result": "loss"
+    },
+    {
+      "seed": 731073,
+      "side": 1,
+      "plies": 334,
+      "black_margin": 39.5,
+      "search_visits": 2672,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 62,
+      "result": "win"
+    },
+    {
+      "seed": 731073,
+      "side": 2,
+      "plies": 334,
+      "black_margin": 39.5,
+      "search_visits": 2672,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 75,
+      "result": "loss"
+    },
+    {
+      "seed": 731074,
+      "side": 1,
+      "plies": 302,
+      "black_margin": -12.5,
+      "search_visits": 2416,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 61,
+      "result": "loss"
+    },
+    {
+      "seed": 731074,
+      "side": 2,
+      "plies": 302,
+      "black_margin": -12.5,
+      "search_visits": 2416,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 51,
+      "result": "win"
+    },
+    {
+      "seed": 731075,
+      "side": 1,
+      "plies": 273,
+      "black_margin": 0.5,
+      "search_visits": 2184,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 50,
+      "result": "win"
+    },
+    {
+      "seed": 731075,
+      "side": 2,
+      "plies": 273,
+      "black_margin": 0.5,
+      "search_visits": 2184,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 56,
+      "result": "loss"
+    },
+    {
+      "seed": 731076,
+      "side": 1,
+      "plies": 286,
+      "black_margin": 2.5,
+      "search_visits": 2288,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 52,
+      "result": "win"
+    },
+    {
+      "seed": 731076,
+      "side": 2,
+      "plies": 286,
+      "black_margin": 2.5,
+      "search_visits": 2288,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 55,
+      "result": "loss"
+    },
+    {
+      "seed": 731077,
+      "side": 1,
+      "plies": 327,
+      "black_margin": 43.5,
+      "search_visits": 2616,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 63,
+      "result": "win"
+    },
+    {
+      "seed": 731077,
+      "side": 2,
+      "plies": 327,
+      "black_margin": 43.5,
+      "search_visits": 2616,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 77,
+      "result": "loss"
+    },
+    {
+      "seed": 731078,
+      "side": 1,
+      "plies": 334,
+      "black_margin": -1.5,
+      "search_visits": 2672,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 60,
+      "result": "loss"
+    },
+    {
+      "seed": 731078,
+      "side": 2,
+      "plies": 334,
+      "black_margin": -1.5,
+      "search_visits": 2672,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 71,
+      "result": "win"
+    },
+    {
+      "seed": 731079,
+      "side": 1,
+      "plies": 300,
+      "black_margin": 14.5,
+      "search_visits": 2400,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 57,
+      "result": "win"
+    },
+    {
+      "seed": 731079,
+      "side": 2,
+      "plies": 300,
+      "black_margin": 14.5,
+      "search_visits": 2400,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 63,
+      "result": "loss"
+    },
+    {
+      "seed": 731080,
+      "side": 1,
+      "plies": 290,
+      "black_margin": 4.5,
+      "search_visits": 2320,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 51,
+      "result": "win"
+    },
+    {
+      "seed": 731080,
+      "side": 2,
+      "plies": 290,
+      "black_margin": 4.5,
+      "search_visits": 2320,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 61,
+      "result": "loss"
+    },
+    {
+      "seed": 731081,
+      "side": 1,
+      "plies": 304,
+      "black_margin": 7.5,
+      "search_visits": 2432,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 55,
+      "result": "win"
+    },
+    {
+      "seed": 731081,
+      "side": 2,
+      "plies": 304,
+      "black_margin": 7.5,
+      "search_visits": 2432,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 56,
+      "result": "loss"
+    },
+    {
+      "seed": 731082,
+      "side": 1,
+      "plies": 266,
+      "black_margin": 31.5,
+      "search_visits": 2128,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 52,
+      "result": "win"
+    },
+    {
+      "seed": 731082,
+      "side": 2,
+      "plies": 266,
+      "black_margin": 31.5,
+      "search_visits": 2128,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 49,
+      "result": "loss"
+    },
+    {
+      "seed": 731083,
+      "side": 1,
+      "plies": 295,
+      "black_margin": 47.5,
+      "search_visits": 2360,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 54,
+      "result": "win"
+    },
+    {
+      "seed": 731083,
+      "side": 2,
+      "plies": 295,
+      "black_margin": 47.5,
+      "search_visits": 2360,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 64,
+      "result": "loss"
+    },
+    {
+      "seed": 731084,
+      "side": 1,
+      "plies": 294,
+      "black_margin": -48.5,
+      "search_visits": 2352,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 53,
+      "result": "loss"
+    },
+    {
+      "seed": 731084,
+      "side": 2,
+      "plies": 294,
+      "black_margin": -48.5,
+      "search_visits": 2352,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 59,
+      "result": "win"
+    },
+    {
+      "seed": 731085,
+      "side": 1,
+      "plies": 323,
+      "black_margin": -12.5,
+      "search_visits": 2584,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 62,
+      "result": "loss"
+    },
+    {
+      "seed": 731085,
+      "side": 2,
+      "plies": 323,
+      "black_margin": -12.5,
+      "search_visits": 2584,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 58,
+      "result": "win"
+    },
+    {
+      "seed": 731086,
+      "side": 1,
+      "plies": 292,
+      "black_margin": -27.5,
+      "search_visits": 2336,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 56,
+      "result": "loss"
+    },
+    {
+      "seed": 731086,
+      "side": 2,
+      "plies": 292,
+      "black_margin": -27.5,
+      "search_visits": 2336,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 60,
+      "result": "win"
+    },
+    {
+      "seed": 731087,
+      "side": 1,
+      "plies": 295,
+      "black_margin": -19.5,
+      "search_visits": 2360,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 67,
+      "result": "loss"
+    },
+    {
+      "seed": 731087,
+      "side": 2,
+      "plies": 295,
+      "black_margin": -19.5,
+      "search_visits": 2360,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 55,
+      "result": "win"
+    },
+    {
+      "seed": 731088,
+      "side": 1,
+      "plies": 323,
+      "black_margin": -2.5,
+      "search_visits": 2584,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 63,
+      "result": "loss"
+    },
+    {
+      "seed": 731088,
+      "side": 2,
+      "plies": 323,
+      "black_margin": -2.5,
+      "search_visits": 2584,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 76,
+      "result": "win"
+    },
+    {
+      "seed": 731089,
+      "side": 1,
+      "plies": 313,
+      "black_margin": -16.5,
+      "search_visits": 2504,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 67,
+      "result": "loss"
+    },
+    {
+      "seed": 731089,
+      "side": 2,
+      "plies": 313,
+      "black_margin": -16.5,
+      "search_visits": 2504,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 69,
+      "result": "win"
+    },
+    {
+      "seed": 731090,
+      "side": 1,
+      "plies": 302,
+      "black_margin": 23.5,
+      "search_visits": 2416,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 61,
+      "result": "win"
+    },
+    {
+      "seed": 731090,
+      "side": 2,
+      "plies": 302,
+      "black_margin": 23.5,
+      "search_visits": 2416,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 63,
+      "result": "loss"
+    },
+    {
+      "seed": 731091,
+      "side": 1,
+      "plies": 272,
+      "black_margin": 3.5,
+      "search_visits": 2176,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 48,
+      "result": "win"
+    },
+    {
+      "seed": 731091,
+      "side": 2,
+      "plies": 272,
+      "black_margin": 3.5,
+      "search_visits": 2176,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 58,
+      "result": "loss"
+    },
+    {
+      "seed": 731092,
+      "side": 1,
+      "plies": 299,
+      "black_margin": -58.5,
+      "search_visits": 2392,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 60,
+      "result": "loss"
+    },
+    {
+      "seed": 731092,
+      "side": 2,
+      "plies": 299,
+      "black_margin": -58.5,
+      "search_visits": 2392,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 56,
+      "result": "win"
+    },
+    {
+      "seed": 731093,
+      "side": 1,
+      "plies": 328,
+      "black_margin": 78.5,
+      "search_visits": 2624,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 69,
+      "result": "win"
+    },
+    {
+      "seed": 731093,
+      "side": 2,
+      "plies": 328,
+      "black_margin": 78.5,
+      "search_visits": 2624,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 71,
+      "result": "loss"
+    },
+    {
+      "seed": 731094,
+      "side": 1,
+      "plies": 322,
+      "black_margin": -19.5,
+      "search_visits": 2576,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 71,
+      "result": "loss"
+    },
+    {
+      "seed": 731094,
+      "side": 2,
+      "plies": 322,
+      "black_margin": -19.5,
+      "search_visits": 2576,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 54,
+      "result": "win"
+    },
+    {
+      "seed": 731095,
+      "side": 1,
+      "plies": 302,
+      "black_margin": 13.5,
+      "search_visits": 2416,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 55,
+      "result": "win"
+    },
+    {
+      "seed": 731095,
+      "side": 2,
+      "plies": 302,
+      "black_margin": 13.5,
+      "search_visits": 2416,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 60,
+      "result": "loss"
+    },
+    {
+      "seed": 731096,
+      "side": 1,
+      "plies": 310,
+      "black_margin": -24.5,
+      "search_visits": 2480,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 68,
+      "result": "loss"
+    },
+    {
+      "seed": 731096,
+      "side": 2,
+      "plies": 310,
+      "black_margin": -24.5,
+      "search_visits": 2480,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 68,
+      "result": "win"
+    },
+    {
+      "seed": 731097,
+      "side": 1,
+      "plies": 294,
+      "black_margin": 12.5,
+      "search_visits": 2352,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 53,
+      "result": "win"
+    },
+    {
+      "seed": 731097,
+      "side": 2,
+      "plies": 294,
+      "black_margin": 12.5,
+      "search_visits": 2352,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 58,
+      "result": "loss"
+    },
+    {
+      "seed": 731098,
+      "side": 1,
+      "plies": 336,
+      "black_margin": -40.5,
+      "search_visits": 2688,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 75,
+      "result": "loss"
+    },
+    {
+      "seed": 731098,
+      "side": 2,
+      "plies": 336,
+      "black_margin": -40.5,
+      "search_visits": 2688,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 56,
+      "result": "win"
+    },
+    {
+      "seed": 731099,
+      "side": 1,
+      "plies": 311,
+      "black_margin": -16.5,
+      "search_visits": 2488,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 62,
+      "result": "loss"
+    },
+    {
+      "seed": 731099,
+      "side": 2,
+      "plies": 311,
+      "black_margin": -16.5,
+      "search_visits": 2488,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 61,
+      "result": "win"
+    },
+    {
+      "seed": 731100,
+      "side": 1,
+      "plies": 298,
+      "black_margin": -6.5,
+      "search_visits": 2384,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 59,
+      "result": "loss"
+    },
+    {
+      "seed": 731100,
+      "side": 2,
+      "plies": 298,
+      "black_margin": -6.5,
+      "search_visits": 2384,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 55,
+      "result": "win"
+    },
+    {
+      "seed": 731101,
+      "side": 1,
+      "plies": 300,
+      "black_margin": -92.5,
+      "search_visits": 2400,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 78,
+      "result": "loss"
+    },
+    {
+      "seed": 731101,
+      "side": 2,
+      "plies": 300,
+      "black_margin": -92.5,
+      "search_visits": 2400,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 63,
+      "result": "win"
+    },
+    {
+      "seed": 731102,
+      "side": 1,
+      "plies": 306,
+      "black_margin": 1.5,
+      "search_visits": 2448,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 65,
+      "result": "win"
+    },
+    {
+      "seed": 731102,
+      "side": 2,
+      "plies": 306,
+      "black_margin": 1.5,
+      "search_visits": 2448,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 52,
+      "result": "loss"
+    },
+    {
+      "seed": 731103,
+      "side": 1,
+      "plies": 311,
+      "black_margin": 37.5,
+      "search_visits": 2488,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 76,
+      "result": "win"
+    },
+    {
+      "seed": 731103,
+      "side": 2,
+      "plies": 311,
+      "black_margin": 37.5,
+      "search_visits": 2488,
+      "teacher_visits": 0,
+      "moves_changed": 0,
+      "positions": 60,
+      "result": "loss"
+    }
+  ],
+  "record": {
+    "win": 32,
+    "loss": 32,
+    "unresolved": 0
+  },
+  "audit": {
+    "comparisons": {
+      "direct_vs_ancestor": {
+        "wins": 5,
+        "losses": 11,
+        "ties": 16,
+        "mean_delta": -6.625,
+        "sign_p": 0.210113525390625
+      },
+      "nested_vs_ancestor": {
+        "wins": 3,
+        "losses": 1,
+        "ties": 28,
+        "mean_delta": 1.375,
+        "sign_p": 0.625
+      },
+      "direct_vs_fixed": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 32,
+        "mean_delta": 0.0,
+        "sign_p": 1.0
+      },
+      "nested_vs_fixed": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 32,
+        "mean_delta": 0.0,
+        "sign_p": 1.0
+      },
+      "nested_vs_unedited": {
+        "wins": 3,
+        "losses": 1,
+        "ties": 28,
+        "mean_delta": 2.0,
+        "sign_p": 0.625
+      }
+    },
+    "panels": [
+      {
+        "seed": 1099512358880,
+        "positions": 21,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits - mean",
+            "child": "noise - untried",
+            "child_rule": "visits",
+            "direct": 401,
+            "nested": 386
+          },
+          "fixed": {
+            "direct_rule": "prior",
+            "child": "breadth",
+            "child_rule": "visits * prior - rave",
+            "direct": 441,
+            "nested": 445
+          },
+          "recursive": {
+            "direct_rule": "prior",
+            "child": "breadth",
+            "child_rule": "visits * prior - rave",
+            "direct": 441,
+            "nested": 445
+          }
+        }
+      },
+      {
+        "seed": 1099512358884,
+        "positions": 22,
+        "results": {
+          "ancestor": {
+            "direct_rule": "prior",
+            "child": "fresh",
+            "child_rule": "visits",
+            "direct": 537,
+            "nested": 584
+          },
+          "fixed": {
+            "direct_rule": "prior",
+            "child": "fresh",
+            "child_rule": "visits",
+            "direct": 537,
+            "nested": 584
+          },
+          "recursive": {
+            "direct_rule": "prior",
+            "child": "fresh",
+            "child_rule": "visits",
+            "direct": 537,
+            "nested": 584
+          }
+        }
+      },
+      {
+        "seed": 1099512358888,
+        "positions": 30,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits - mean",
+            "child": "noise",
+            "child_rule": "visits - mean",
+            "direct": 712,
+            "nested": 712
+          },
+          "fixed": {
+            "direct_rule": "prior",
+            "child": "noise",
+            "child_rule": "visits - mean",
+            "direct": 675,
+            "nested": 712
+          },
+          "recursive": {
+            "direct_rule": "prior",
+            "child": "noise",
+            "child_rule": "visits - mean",
+            "direct": 675,
+            "nested": 712
+          }
+        }
+      },
+      {
+        "seed": 1099512358892,
+        "positions": 22,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits",
+            "child": "noise",
+            "child_rule": "visits",
+            "direct": 492,
+            "nested": 492
+          },
+          "fixed": {
+            "direct_rule": "visits",
+            "child": "noise",
+            "child_rule": "visits",
+            "direct": 492,
+            "nested": 492
+          },
+          "recursive": {
+            "direct_rule": "visits",
+            "child": "noise",
+            "child_rule": "visits",
+            "direct": 492,
+            "nested": 492
+          }
+        }
+      },
+      {
+        "seed": 1099512358896,
+        "positions": 24,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits",
+            "child": "noise",
+            "child_rule": "visits",
+            "direct": 558,
+            "nested": 558
+          },
+          "fixed": {
+            "direct_rule": "visits",
+            "child": "noise",
+            "child_rule": "visits",
+            "direct": 558,
+            "nested": 558
+          },
+          "recursive": {
+            "direct_rule": "visits",
+            "child": "noise",
+            "child_rule": "visits",
+            "direct": 558,
+            "nested": 558
+          }
+        }
+      },
+      {
+        "seed": 1099512358900,
+        "positions": 26,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits * area",
+            "child": "noise",
+            "child_rule": "visits * area",
+            "direct": 418,
+            "nested": 418
+          },
+          "fixed": {
+            "direct_rule": "area",
+            "child": "noise",
+            "child_rule": "visits * area",
+            "direct": 332,
+            "nested": 418
+          },
+          "recursive": {
+            "direct_rule": "area",
+            "child": "noise",
+            "child_rule": "visits * area",
+            "direct": 332,
+            "nested": 418
+          }
+        }
+      },
+      {
+        "seed": 1099512358904,
+        "positions": 23,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits - mean",
+            "child": "noise",
+            "child_rule": "visits - mean",
+            "direct": 576,
+            "nested": 576
+          },
+          "fixed": {
+            "direct_rule": "visits",
+            "child": "noise",
+            "child_rule": "visits - mean",
+            "direct": 566,
+            "nested": 576
+          },
+          "recursive": {
+            "direct_rule": "visits",
+            "child": "noise",
+            "child_rule": "visits - mean",
+            "direct": 566,
+            "nested": 576
+          }
+        }
+      },
+      {
+        "seed": 1099512358908,
+        "positions": 29,
+        "results": {
+          "ancestor": {
+            "direct_rule": "rave",
+            "child": "noise",
+            "child_rule": "rave",
+            "direct": 550,
+            "nested": 550
+          },
+          "fixed": {
+            "direct_rule": "area",
+            "child": "noise",
+            "child_rule": "rave",
+            "direct": 506,
+            "nested": 550
+          },
+          "recursive": {
+            "direct_rule": "area",
+            "child": "noise",
+            "child_rule": "rave",
+            "direct": 506,
+            "nested": 550
+          }
+        }
+      },
+      {
+        "seed": 1099512358912,
+        "positions": 21,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits - urgency",
+            "child": "compact",
+            "child_rule": "prior",
+            "direct": 512,
+            "nested": 538
+          },
+          "fixed": {
+            "direct_rule": "prior",
+            "child": "untried",
+            "child_rule": "visits - prior * urgency",
+            "direct": 538,
+            "nested": 512
+          },
+          "recursive": {
+            "direct_rule": "prior",
+            "child": "untried",
+            "child_rule": "visits - prior * urgency",
+            "direct": 538,
+            "nested": 512
+          }
+        }
+      },
+      {
+        "seed": 1099512358916,
+        "positions": 24,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits - (visits - rave)",
+            "child": "noise",
+            "child_rule": "visits - (visits - rave)",
+            "direct": 357,
+            "nested": 357
+          },
+          "fixed": {
+            "direct_rule": "mean",
+            "child": "noise",
+            "child_rule": "visits - (visits - rave)",
+            "direct": 405,
+            "nested": 357
+          },
+          "recursive": {
+            "direct_rule": "mean",
+            "child": "noise",
+            "child_rule": "visits - (visits - rave)",
+            "direct": 405,
+            "nested": 357
+          }
+        }
+      },
+      {
+        "seed": 1099512358920,
+        "positions": 20,
+        "results": {
+          "ancestor": {
+            "direct_rule": "prior",
+            "child": "untried",
+            "child_rule": "prior",
+            "direct": 554,
+            "nested": 554
+          },
+          "fixed": {
+            "direct_rule": "prior",
+            "child": "compact",
+            "child_rule": "prior",
+            "direct": 554,
+            "nested": 554
+          },
+          "recursive": {
+            "direct_rule": "prior",
+            "child": "compact",
+            "child_rule": "prior",
+            "direct": 554,
+            "nested": 554
+          }
+        }
+      },
+      {
+        "seed": 1099512358924,
+        "positions": 26,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits",
+            "child": "noise - noise",
+            "child_rule": "visits",
+            "direct": 519,
+            "nested": 519
+          },
+          "fixed": {
+            "direct_rule": "visits",
+            "child": "fresh",
+            "child_rule": "visits",
+            "direct": 519,
+            "nested": 519
+          },
+          "recursive": {
+            "direct_rule": "visits",
+            "child": "fresh",
+            "child_rule": "visits",
+            "direct": 519,
+            "nested": 519
+          }
+        }
+      },
+      {
+        "seed": 1099512358928,
+        "positions": 20,
+        "results": {
+          "ancestor": {
+            "direct_rule": "prior",
+            "child": "noise + untried",
+            "child_rule": "visits - rave * 8",
+            "direct": 395,
+            "nested": 394
+          },
+          "fixed": {
+            "direct_rule": "prior",
+            "child": "noise",
+            "child_rule": "prior",
+            "direct": 395,
+            "nested": 395
+          },
+          "recursive": {
+            "direct_rule": "prior",
+            "child": "noise",
+            "child_rule": "prior",
+            "direct": 395,
+            "nested": 395
+          }
+        }
+      },
+      {
+        "seed": 1099512358932,
+        "positions": 23,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits",
+            "child": "noise - fresh",
+            "child_rule": "visits",
+            "direct": 435,
+            "nested": 435
+          },
+          "fixed": {
+            "direct_rule": "visits",
+            "child": "noise",
+            "child_rule": "visits",
+            "direct": 435,
+            "nested": 435
+          },
+          "recursive": {
+            "direct_rule": "visits",
+            "child": "noise",
+            "child_rule": "visits",
+            "direct": 435,
+            "nested": 435
+          }
+        }
+      },
+      {
+        "seed": 1099512358936,
+        "positions": 21,
+        "results": {
+          "ancestor": {
+            "direct_rule": "prior",
+            "child": "reward",
+            "child_rule": "prior",
+            "direct": 513,
+            "nested": 513
+          },
+          "fixed": {
+            "direct_rule": "prior",
+            "child": "reward",
+            "child_rule": "prior",
+            "direct": 513,
+            "nested": 513
+          },
+          "recursive": {
+            "direct_rule": "prior",
+            "child": "reward",
+            "child_rule": "prior",
+            "direct": 513,
+            "nested": 513
+          }
+        }
+      },
+      {
+        "seed": 1099512358940,
+        "positions": 21,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits",
+            "child": "noise",
+            "child_rule": "visits",
+            "direct": 434,
+            "nested": 434
+          },
+          "fixed": {
+            "direct_rule": "visits",
+            "child": "noise",
+            "child_rule": "visits",
+            "direct": 434,
+            "nested": 434
+          },
+          "recursive": {
+            "direct_rule": "visits",
+            "child": "noise",
+            "child_rule": "visits",
+            "direct": 434,
+            "nested": 434
+          }
+        }
+      },
+      {
+        "seed": 1099512358944,
+        "positions": 22,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits",
+            "child": "untried",
+            "child_rule": "visits",
+            "direct": 438,
+            "nested": 438
+          },
+          "fixed": {
+            "direct_rule": "visits",
+            "child": "reward",
+            "child_rule": "visits",
+            "direct": 438,
+            "nested": 438
+          },
+          "recursive": {
+            "direct_rule": "visits",
+            "child": "reward",
+            "child_rule": "visits",
+            "direct": 438,
+            "nested": 438
+          }
+        }
+      },
+      {
+        "seed": 1099512358948,
+        "positions": 24,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits - rave",
+            "child": "noise",
+            "child_rule": "visits - rave",
+            "direct": 482,
+            "nested": 482
+          },
+          "fixed": {
+            "direct_rule": "prior",
+            "child": "noise",
+            "child_rule": "visits - rave",
+            "direct": 492,
+            "nested": 482
+          },
+          "recursive": {
+            "direct_rule": "prior",
+            "child": "noise",
+            "child_rule": "visits - rave",
+            "direct": 492,
+            "nested": 482
+          }
+        }
+      },
+      {
+        "seed": 1099512358952,
+        "positions": 27,
+        "results": {
+          "ancestor": {
+            "direct_rule": "urgency + rave * 0.125",
+            "child": "noise",
+            "child_rule": "urgency + rave * 0.125",
+            "direct": 378,
+            "nested": 378
+          },
+          "fixed": {
+            "direct_rule": "rave",
+            "child": "noise",
+            "child_rule": "urgency + rave * 0.125",
+            "direct": 339,
+            "nested": 378
+          },
+          "recursive": {
+            "direct_rule": "rave",
+            "child": "noise",
+            "child_rule": "urgency + rave * 0.125",
+            "direct": 339,
+            "nested": 378
+          }
+        }
+      },
+      {
+        "seed": 1099512358956,
+        "positions": 23,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits + rave",
+            "child": "noise",
+            "child_rule": "visits + rave",
+            "direct": 549,
+            "nested": 549
+          },
+          "fixed": {
+            "direct_rule": "visits + urgency",
+            "child": "noise",
+            "child_rule": "visits + rave",
+            "direct": 506,
+            "nested": 549
+          },
+          "recursive": {
+            "direct_rule": "visits + urgency",
+            "child": "noise",
+            "child_rule": "visits + rave",
+            "direct": 506,
+            "nested": 549
+          }
+        }
+      },
+      {
+        "seed": 1099512358960,
+        "positions": 33,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits",
+            "child": "noise",
+            "child_rule": "visits",
+            "direct": 577,
+            "nested": 577
+          },
+          "fixed": {
+            "direct_rule": "visits",
+            "child": "noise",
+            "child_rule": "visits",
+            "direct": 577,
+            "nested": 577
+          },
+          "recursive": {
+            "direct_rule": "visits",
+            "child": "noise",
+            "child_rule": "visits",
+            "direct": 577,
+            "nested": 577
+          }
+        }
+      },
+      {
+        "seed": 1099512358964,
+        "positions": 21,
+        "results": {
+          "ancestor": {
+            "direct_rule": "prior",
+            "child": "noise",
+            "child_rule": "prior",
+            "direct": 411,
+            "nested": 411
+          },
+          "fixed": {
+            "direct_rule": "prior",
+            "child": "noise",
+            "child_rule": "prior",
+            "direct": 411,
+            "nested": 411
+          },
+          "recursive": {
+            "direct_rule": "prior",
+            "child": "noise",
+            "child_rule": "prior",
+            "direct": 411,
+            "nested": 411
+          }
+        }
+      },
+      {
+        "seed": 1099512358968,
+        "positions": 23,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits",
+            "child": "untried",
+            "child_rule": "visits",
+            "direct": 425,
+            "nested": 425
+          },
+          "fixed": {
+            "direct_rule": "visits",
+            "child": "noise",
+            "child_rule": "visits",
+            "direct": 425,
+            "nested": 425
+          },
+          "recursive": {
+            "direct_rule": "visits",
+            "child": "noise",
+            "child_rule": "visits",
+            "direct": 425,
+            "nested": 425
+          }
+        }
+      },
+      {
+        "seed": 1099512358972,
+        "positions": 25,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits",
+            "child": "noise",
+            "child_rule": "visits",
+            "direct": 548,
+            "nested": 548
+          },
+          "fixed": {
+            "direct_rule": "prior",
+            "child": "noise",
+            "child_rule": "visits",
+            "direct": 518,
+            "nested": 548
+          },
+          "recursive": {
+            "direct_rule": "prior",
+            "child": "noise",
+            "child_rule": "visits",
+            "direct": 518,
+            "nested": 548
+          }
+        }
+      },
+      {
+        "seed": 1099512358976,
+        "positions": 24,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits * area",
+            "child": "noise",
+            "child_rule": "visits * area",
+            "direct": 508,
+            "nested": 508
+          },
+          "fixed": {
+            "direct_rule": "visits * area",
+            "child": "breadth",
+            "child_rule": "visits * area",
+            "direct": 508,
+            "nested": 508
+          },
+          "recursive": {
+            "direct_rule": "visits * area",
+            "child": "breadth",
+            "child_rule": "visits * area",
+            "direct": 508,
+            "nested": 508
+          }
+        }
+      },
+      {
+        "seed": 1099512358980,
+        "positions": 23,
+        "results": {
+          "ancestor": {
+            "direct_rule": "prior",
+            "child": "noise",
+            "child_rule": "prior",
+            "direct": 417,
+            "nested": 417
+          },
+          "fixed": {
+            "direct_rule": "prior",
+            "child": "untried",
+            "child_rule": "visits - mean",
+            "direct": 417,
+            "nested": 427
+          },
+          "recursive": {
+            "direct_rule": "prior",
+            "child": "untried",
+            "child_rule": "visits - mean",
+            "direct": 417,
+            "nested": 427
+          }
+        }
+      },
+      {
+        "seed": 1099512358984,
+        "positions": 21,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits * prior",
+            "child": "noise * breadth",
+            "child_rule": "visits * prior",
+            "direct": 454,
+            "nested": 454
+          },
+          "fixed": {
+            "direct_rule": "prior",
+            "child": "noise",
+            "child_rule": "visits * prior",
+            "direct": 414,
+            "nested": 454
+          },
+          "recursive": {
+            "direct_rule": "prior",
+            "child": "noise",
+            "child_rule": "visits * prior",
+            "direct": 414,
+            "nested": 454
+          }
+        }
+      },
+      {
+        "seed": 1099512358988,
+        "positions": 25,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits + area",
+            "child": "noise",
+            "child_rule": "visits + area",
+            "direct": 597,
+            "nested": 597
+          },
+          "fixed": {
+            "direct_rule": "prior",
+            "child": "noise",
+            "child_rule": "visits + area",
+            "direct": 591,
+            "nested": 597
+          },
+          "recursive": {
+            "direct_rule": "prior",
+            "child": "noise",
+            "child_rule": "visits + area",
+            "direct": 591,
+            "nested": 597
+          }
+        }
+      },
+      {
+        "seed": 1099512358992,
+        "positions": 24,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits - prior",
+            "child": "noise",
+            "child_rule": "visits - prior",
+            "direct": 490,
+            "nested": 490
+          },
+          "fixed": {
+            "direct_rule": "urgency",
+            "child": "noise",
+            "child_rule": "visits - prior",
+            "direct": 563,
+            "nested": 490
+          },
+          "recursive": {
+            "direct_rule": "urgency",
+            "child": "noise",
+            "child_rule": "visits - prior",
+            "direct": 563,
+            "nested": 490
+          }
+        }
+      },
+      {
+        "seed": 1099512358996,
+        "positions": 23,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits",
+            "child": "compact",
+            "child_rule": "area",
+            "direct": 457,
+            "nested": 420
+          },
+          "fixed": {
+            "direct_rule": "area",
+            "child": "compact",
+            "child_rule": "area",
+            "direct": 420,
+            "nested": 420
+          },
+          "recursive": {
+            "direct_rule": "area",
+            "child": "compact",
+            "child_rule": "area",
+            "direct": 420,
+            "nested": 420
+          }
+        }
+      },
+      {
+        "seed": 1099512359000,
+        "positions": 21,
+        "results": {
+          "ancestor": {
+            "direct_rule": "prior - urgency",
+            "child": "noise",
+            "child_rule": "prior - urgency",
+            "direct": 483,
+            "nested": 483
+          },
+          "fixed": {
+            "direct_rule": "prior",
+            "child": "noise",
+            "child_rule": "prior - urgency",
+            "direct": 446,
+            "nested": 483
+          },
+          "recursive": {
+            "direct_rule": "prior",
+            "child": "noise",
+            "child_rule": "prior - urgency",
+            "direct": 446,
+            "nested": 483
+          }
+        }
+      },
+      {
+        "seed": 1099512359004,
+        "positions": 17,
+        "results": {
+          "ancestor": {
+            "direct_rule": "visits",
+            "child": "untried",
+            "child_rule": "visits",
+            "direct": 375,
+            "nested": 375
+          },
+          "fixed": {
+            "direct_rule": "visits",
+            "child": "reward",
+            "child_rule": "visits",
+            "direct": 375,
+            "nested": 375
+          },
+          "recursive": {
+            "direct_rule": "visits",
+            "child": "reward",
+            "child_rule": "visits",
+            "direct": 375,
+            "nested": 375
+          }
+        }
+      }
+    ]
+  }
+}

@@ -2433,6 +2433,7 @@ class Genome:
     parents: List[str] = field(default_factory=list)
     op_tag: str = "init"
     birth_ms: int = 0
+    pending_synth: bool = False
 
     @property
     def code(self) -> str:
@@ -3143,6 +3144,47 @@ OPERATORS_LIB: Dict[str, Dict] = {}
 # @@OPERATORS_LIB_END@@
 
 
+def credit_synth(spec: Dict, reward: int) -> None:
+    """Record one comparison, retaining the library's cumulative score scale."""
+    if reward not in (-1, 0, 1):
+        raise ValueError("reward must be -1, 0, or 1")
+    spec["score"] = clamp(spec.get("score", 0.0) + reward, -20.0, 20.0)
+    spec["trials"] = spec.get("trials", 0) + 1
+    spec["wins"] = spec.get("wins", 0) + int(reward > 0)
+
+
+def sample_synth(rng: random.Random, library: Dict[str, Dict]) -> str:
+    """Prefer successful operators while keeping all weights in [0.25, 4]."""
+    if not library:
+        raise ValueError("cannot sample an empty operator library")
+    names = list(library)
+    weights = [2.0 ** (clamp(library[k].get("score", 0.0), -8, 8) / 4) for k in names]
+    return rng.choices(names, weights=weights, k=1)[0]
+
+
+def _credit_synth_children(results: List[Tuple[Genome, EvalResult]]) -> None:
+    """Compare fresh, isolated edits with their parents on the same batch."""
+    by_id = {g.gid: result for g, result in results}
+    for child, result in results:
+        if not child.pending_synth:
+            continue
+        # Consume the event even on missing pairs. Elites may be scored again.
+        child.pending_synth = False
+        if len(child.parents) != 1 or not child.op_tag.startswith("synth:"):
+            continue
+        parent = by_id.get(child.parents[0])
+        spec = OPERATORS_LIB.get(child.op_tag.split(":", 1)[1])
+        if spec is None or parent is None or not parent.ok or not math.isfinite(parent.score):
+            continue
+        if not result.ok or not math.isfinite(result.score):
+            reward = -1
+        elif abs(parent.score - result.score) <= 1e-9:
+            reward = 0
+        else:
+            reward = 1 if result.score < parent.score else -1
+        credit_synth(spec, reward)
+
+
 def apply_synthesized_op(rng: random.Random, stmts: List[str], steps: List[str]) -> List[str]:
     result = stmts
     for step in steps:
@@ -3286,23 +3328,28 @@ def load_map_elites(path: Path, archive: MAPElitesArchive):
 # Operator library evolution
 # ---------------------------
 
+def breed_steps(rng: random.Random, p1: List[str], p2: List[str], primitives) -> List[str]:
+    """Cross and mutate two edit sequences within one domain's vocabulary."""
+    cut = rng.randint(0, min(len(p1), len(p2)))
+    child_steps = p1[:cut] + p2[cut:]
+    if rng.random() < 0.5:
+        mut_type = rng.choice(["mod", "add", "del"])
+        if mut_type == "mod" and child_steps:
+            child_steps[rng.randint(0, len(child_steps) - 1)] = rng.choice(primitives)
+        elif mut_type == "add":
+            child_steps.insert(rng.randint(0, len(child_steps)), rng.choice(primitives))
+        elif mut_type == "del" and len(child_steps) > 1:
+            child_steps.pop(rng.randint(0, len(child_steps) - 1))
+    return child_steps[:6] or [rng.choice(primitives)]
+
+
 def evolve_operator_meta(rng: random.Random) -> Tuple[str, Dict]:
     candidates = [v for _, v in OPERATORS_LIB.items() if v.get("score", 0) > -5.0]
     if len(candidates) < 2:
         return synthesize_new_operator(rng)
     p1 = rng.choice(candidates)["steps"]
     p2 = rng.choice(candidates)["steps"]
-    cut = rng.randint(0, min(len(p1), len(p2)))
-    child_steps = p1[:cut] + p2[cut:]
-    if rng.random() < 0.5:
-        mut_type = rng.choice(["mod", "add", "del"])
-        if mut_type == "mod" and child_steps:
-            child_steps[rng.randint(0, len(child_steps) - 1)] = rng.choice(PRIMITIVE_OPS)
-        elif mut_type == "add":
-            child_steps.insert(rng.randint(0, len(child_steps)), rng.choice(PRIMITIVE_OPS))
-        elif mut_type == "del" and len(child_steps) > 1:
-            child_steps.pop(rng.randint(0, len(child_steps) - 1))
-    child_steps = child_steps[:6] or [rng.choice(PRIMITIVE_OPS)]
+    child_steps = breed_steps(rng, p1, p2, PRIMITIVE_OPS)
     name = f"evo_{sha256(''.join(child_steps) + str(time.time()))[:8]}"
     return (name, {"steps": child_steps, "score": 0.0})
 
@@ -3569,11 +3616,12 @@ class LibraryArchive:
 # Grammar induction (single definition)
 # ---------------------------
 
-def induce_grammar(pool: List[Genome]):
+def induce_grammar(pool: List[Genome], grammar=None):
+    grammar = GRAMMAR_PROBS if grammar is None else grammar
     if not pool:
         return
     elites = pool[: max(10, len(pool) // 5)]
-    counts = {k: 0.1 for k in GRAMMAR_PROBS}
+    counts = {k: 0.1 for k in grammar}
     for g in elites:
         try:
             tree = ast.parse(g.code)
@@ -3584,8 +3632,11 @@ def induce_grammar(pool: List[Genome]):
                     counts["call"] += 1.0
                 elif isinstance(node, ast.BinOp):
                     counts["binop"] += 1.0
-                elif isinstance(node, ast.Name) and node.id == "x":
-                    counts["var"] += 1.0
+                elif isinstance(node, ast.Name):
+                    if node.id == "x":
+                        counts["var"] += 1.0
+                    elif node.id in counts and grammar is not GRAMMAR_PROBS:
+                        counts[node.id] += 1.0
                 elif isinstance(node, ast.Constant):
                     counts["const"] += 1.0
         except Exception:
@@ -3593,9 +3644,9 @@ def induce_grammar(pool: List[Genome]):
     total = sum(counts.values())
     if total > 0:
         for k in counts:
-            old = GRAMMAR_PROBS.get(k, 1.0)
+            old = grammar.get(k, 1.0)
             target = counts[k] / total * 100.0
-            GRAMMAR_PROBS[k] = 0.8 * old + 0.2 * target
+            grammar[k] = 0.8 * old + 0.2 * target
 
 
 def extract_return_expr(stmts: List[str]) -> Optional[str]:
@@ -3916,6 +3967,10 @@ class Universe:
             if res.ok:
                 scored.append((g, res))
 
+        # Algo mode's counterexample pool can change between evaluations.
+        paired_credit = self.eval_mode in ("solver", "program")
+        if paired_credit:
+            _credit_synth_children(all_results)
         MetaCognitiveEngine.analyze_execution(all_results, self.meta)
 
         if not scored:
@@ -3958,10 +4013,16 @@ class Universe:
         attempts_needed = max(needed * 2, needed + 8)
         mate_pool = list(elites) + list(parenting_pool)
 
+        # Give a fresh solver a choice of edits before its first offspring.
+        if paired_credit and needed > 0 and not OPERATORS_LIB:
+            for _ in range(2):
+                maybe_evolve_operators_lib(rng)
+
         while len(candidates) < attempts_needed:
             parent = rng.choice(parenting_pool) if parenting_pool else rng.choice(elites)
             new_stmts = None
             op_tag = "copy"
+            pure_synth = False
 
             # crossover
             if rng.random() < self.meta.crossover_rate and len(mate_pool) > 1:
@@ -3980,7 +4041,8 @@ class Universe:
             if op_tag in ("copy", "crossover") and rng.random() < self.meta.mutation_rate:
                 use_synth = rng.random() < 0.3 and bool(OPERATORS_LIB)
                 if use_synth:
-                    synth_name = rng.choice(list(OPERATORS_LIB.keys()))
+                    pure_synth = op_tag == "copy"
+                    synth_name = sample_synth(rng, OPERATORS_LIB)
                     steps = OPERATORS_LIB[synth_name].get("steps", [])
                     new_stmts = apply_synthesized_op(rng, new_stmts, steps)
                     op_tag = f"synth:{synth_name}"
@@ -3994,9 +4056,14 @@ class Universe:
                 extra = rng.choice(seed_genome(rng).statements)
                 new_stmts = list(new_stmts) + [extra]
                 op_tag = f"{op_tag}|branch"
+                pure_synth = False
 
+            before_helpers = new_stmts
             new_stmts = inject_helpers_into_statements(rng, list(new_stmts), self.library)
-            candidates.append(Genome(statements=new_stmts, parents=[parent.gid], op_tag=op_tag))
+            candidates.append(Genome(
+                statements=new_stmts, parents=[parent.gid], op_tag=op_tag,
+                pending_synth=paired_credit and pure_synth and before_helpers == new_stmts,
+            ))
 
         # surrogate ranking
         with_pred = [(c, SURROGATE.predict(c.code) + novelty_weight * rng.random()) for c in candidates]
@@ -5567,7 +5634,7 @@ def _mutate_genome_with_meta(
     op_tag = "mutate"
     use_synth = rng.random() < 0.3 and bool(OPERATORS_LIB)
     if use_synth:
-        synth_name = rng.choice(list(OPERATORS_LIB.keys()))
+        synth_name = sample_synth(rng, OPERATORS_LIB)
         steps = OPERATORS_LIB[synth_name].get("steps", [])
         stmts = apply_synthesized_op(rng, stmts, steps)
         op_tag = f"synth:{synth_name}"
@@ -6445,6 +6512,16 @@ def build_parser():
     ur.add_argument("--state-dir", default=".rsi_state")
     ur.add_argument("--freeze-eval", action=argparse.BooleanOptionalAction, default=True)
     ur.set_defaults(fn=cmd_update_rule_search)
+
+    # Autopatch probes can stage this file alone in a temporary directory.
+    if Path(__file__).with_name("weng_hl").is_dir():
+        from weng_hl import go, pen
+        go_parser = sub.add_parser("weng-go", help="Evolve move rankings with Weng's 6.3 Go player")
+        go.add_arguments(go_parser)
+        go_parser.set_defaults(fn=lambda args: go.run(args, sys.modules[__name__]))
+        pen_parser = sub.add_parser("weng-pen", help="Replay Weng's pen policy AST edit")
+        pen.add_arguments(pen_parser)
+        pen_parser.set_defaults(fn=pen.run)
 
     return p
 

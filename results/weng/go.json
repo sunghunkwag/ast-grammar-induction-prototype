@@ -1,0 +1,1840 @@
+{
+  "upstream": "bbf62bc062c414a93d293769867ca0a9adfae2ae",
+  "settings": {
+    "seed": 20261230,
+    "visits": 8,
+    "teacher": 48,
+    "stride": 5,
+    "games": 24,
+    "pairs": 32,
+    "generations": 12,
+    "width": 24,
+    "inventor_rounds": 0,
+    "panels": 8,
+    "workers": 5
+  },
+  "games": {
+    "train": [
+      {
+        "seed": 20261230,
+        "side": 0,
+        "plies": 307,
+        "black_margin": -15.5,
+        "search_visits": 2456,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 20261231,
+        "side": 0,
+        "plies": 293,
+        "black_margin": -32.5,
+        "search_visits": 2344,
+        "teacher_visits": 912,
+        "moves_changed": 0,
+        "positions": 19
+      },
+      {
+        "seed": 20261232,
+        "side": 0,
+        "plies": 309,
+        "black_margin": 6.5,
+        "search_visits": 2472,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 20261233,
+        "side": 0,
+        "plies": 310,
+        "black_margin": -15.5,
+        "search_visits": 2480,
+        "teacher_visits": 1488,
+        "moves_changed": 0,
+        "positions": 31
+      },
+      {
+        "seed": 20261234,
+        "side": 0,
+        "plies": 305,
+        "black_margin": -6.5,
+        "search_visits": 2440,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 20261235,
+        "side": 0,
+        "plies": 300,
+        "black_margin": -9.5,
+        "search_visits": 2400,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 20261236,
+        "side": 0,
+        "plies": 295,
+        "black_margin": 4.5,
+        "search_visits": 2360,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 20261237,
+        "side": 0,
+        "plies": 310,
+        "black_margin": 9.5,
+        "search_visits": 2480,
+        "teacher_visits": 1296,
+        "moves_changed": 0,
+        "positions": 27
+      },
+      {
+        "seed": 20261238,
+        "side": 0,
+        "plies": 328,
+        "black_margin": 43.5,
+        "search_visits": 2624,
+        "teacher_visits": 1536,
+        "moves_changed": 0,
+        "positions": 32
+      },
+      {
+        "seed": 20261239,
+        "side": 0,
+        "plies": 297,
+        "black_margin": 18.5,
+        "search_visits": 2376,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 20261240,
+        "side": 0,
+        "plies": 287,
+        "black_margin": 1.5,
+        "search_visits": 2296,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 20261241,
+        "side": 0,
+        "plies": 291,
+        "black_margin": 19.5,
+        "search_visits": 2328,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 20261242,
+        "side": 0,
+        "plies": 281,
+        "black_margin": 13.5,
+        "search_visits": 2248,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 20261243,
+        "side": 0,
+        "plies": 311,
+        "black_margin": -1.5,
+        "search_visits": 2488,
+        "teacher_visits": 1392,
+        "moves_changed": 0,
+        "positions": 29
+      },
+      {
+        "seed": 20261244,
+        "side": 0,
+        "plies": 287,
+        "black_margin": -20.5,
+        "search_visits": 2296,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 20261245,
+        "side": 0,
+        "plies": 297,
+        "black_margin": -0.5,
+        "search_visits": 2376,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 20261246,
+        "side": 0,
+        "plies": 273,
+        "black_margin": 4.5,
+        "search_visits": 2184,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 20261247,
+        "side": 0,
+        "plies": 291,
+        "black_margin": -13.5,
+        "search_visits": 2328,
+        "teacher_visits": 1392,
+        "moves_changed": 0,
+        "positions": 29
+      },
+      {
+        "seed": 20261248,
+        "side": 0,
+        "plies": 304,
+        "black_margin": -19.5,
+        "search_visits": 2432,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 20261249,
+        "side": 0,
+        "plies": 299,
+        "black_margin": 20.5,
+        "search_visits": 2392,
+        "teacher_visits": 1392,
+        "moves_changed": 0,
+        "positions": 29
+      },
+      {
+        "seed": 20261250,
+        "side": 0,
+        "plies": 303,
+        "black_margin": -36.5,
+        "search_visits": 2424,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 20261251,
+        "side": 0,
+        "plies": 309,
+        "black_margin": 4.5,
+        "search_visits": 2472,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 20261252,
+        "side": 0,
+        "plies": 314,
+        "black_margin": 1.5,
+        "search_visits": 2512,
+        "teacher_visits": 1296,
+        "moves_changed": 0,
+        "positions": 27
+      },
+      {
+        "seed": 20261253,
+        "side": 0,
+        "plies": 317,
+        "black_margin": 3.5,
+        "search_visits": 2536,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      }
+    ],
+    "dev": [
+      {
+        "seed": 20261254,
+        "side": 0,
+        "plies": 312,
+        "black_margin": -14.5,
+        "search_visits": 2496,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 20261255,
+        "side": 0,
+        "plies": 292,
+        "black_margin": -21.5,
+        "search_visits": 2336,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 20261256,
+        "side": 0,
+        "plies": 296,
+        "black_margin": 28.5,
+        "search_visits": 2368,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 20261257,
+        "side": 0,
+        "plies": 305,
+        "black_margin": 0.5,
+        "search_visits": 2440,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 20261258,
+        "side": 0,
+        "plies": 304,
+        "black_margin": -18.5,
+        "search_visits": 2432,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 20261259,
+        "side": 0,
+        "plies": 314,
+        "black_margin": 19.5,
+        "search_visits": 2512,
+        "teacher_visits": 1392,
+        "moves_changed": 0,
+        "positions": 29
+      },
+      {
+        "seed": 20261260,
+        "side": 0,
+        "plies": 287,
+        "black_margin": -36.5,
+        "search_visits": 2296,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 20261261,
+        "side": 0,
+        "plies": 285,
+        "black_margin": -46.5,
+        "search_visits": 2280,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 20261262,
+        "side": 0,
+        "plies": 331,
+        "black_margin": -38.5,
+        "search_visits": 2648,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 20261263,
+        "side": 0,
+        "plies": 312,
+        "black_margin": -4.5,
+        "search_visits": 2496,
+        "teacher_visits": 1296,
+        "moves_changed": 0,
+        "positions": 27
+      },
+      {
+        "seed": 20261264,
+        "side": 0,
+        "plies": 309,
+        "black_margin": 24.5,
+        "search_visits": 2472,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 20261265,
+        "side": 0,
+        "plies": 316,
+        "black_margin": 5.5,
+        "search_visits": 2528,
+        "teacher_visits": 1296,
+        "moves_changed": 0,
+        "positions": 27
+      },
+      {
+        "seed": 20261266,
+        "side": 0,
+        "plies": 306,
+        "black_margin": 13.5,
+        "search_visits": 2448,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 20261267,
+        "side": 0,
+        "plies": 312,
+        "black_margin": -56.5,
+        "search_visits": 2496,
+        "teacher_visits": 1392,
+        "moves_changed": 0,
+        "positions": 29
+      },
+      {
+        "seed": 20261268,
+        "side": 0,
+        "plies": 296,
+        "black_margin": -3.5,
+        "search_visits": 2368,
+        "teacher_visits": 1344,
+        "moves_changed": 0,
+        "positions": 28
+      },
+      {
+        "seed": 20261269,
+        "side": 0,
+        "plies": 296,
+        "black_margin": -21.5,
+        "search_visits": 2368,
+        "teacher_visits": 816,
+        "moves_changed": 0,
+        "positions": 17
+      },
+      {
+        "seed": 20261270,
+        "side": 0,
+        "plies": 322,
+        "black_margin": 26.5,
+        "search_visits": 2576,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 20261271,
+        "side": 0,
+        "plies": 326,
+        "black_margin": 25.5,
+        "search_visits": 2608,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 20261272,
+        "side": 0,
+        "plies": 319,
+        "black_margin": 13.5,
+        "search_visits": 2552,
+        "teacher_visits": 1344,
+        "moves_changed": 0,
+        "positions": 28
+      },
+      {
+        "seed": 20261273,
+        "side": 0,
+        "plies": 305,
+        "black_margin": -28.5,
+        "search_visits": 2440,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 20261274,
+        "side": 0,
+        "plies": 294,
+        "black_margin": -5.5,
+        "search_visits": 2352,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 20261275,
+        "side": 0,
+        "plies": 298,
+        "black_margin": 11.5,
+        "search_visits": 2384,
+        "teacher_visits": 1344,
+        "moves_changed": 0,
+        "positions": 28
+      },
+      {
+        "seed": 20261276,
+        "side": 0,
+        "plies": 336,
+        "black_margin": 33.5,
+        "search_visits": 2688,
+        "teacher_visits": 1536,
+        "moves_changed": 0,
+        "positions": 32
+      },
+      {
+        "seed": 20261277,
+        "side": 0,
+        "plies": 338,
+        "black_margin": 17.5,
+        "search_visits": 2704,
+        "teacher_visits": 1536,
+        "moves_changed": 0,
+        "positions": 32
+      }
+    ],
+    "test": [
+      {
+        "seed": 20261278,
+        "side": 0,
+        "plies": 301,
+        "black_margin": -11.5,
+        "search_visits": 2408,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 20261279,
+        "side": 0,
+        "plies": 288,
+        "black_margin": 17.5,
+        "search_visits": 2304,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 20261280,
+        "side": 0,
+        "plies": 293,
+        "black_margin": 28.5,
+        "search_visits": 2344,
+        "teacher_visits": 1344,
+        "moves_changed": 0,
+        "positions": 28
+      },
+      {
+        "seed": 20261281,
+        "side": 0,
+        "plies": 305,
+        "black_margin": -15.5,
+        "search_visits": 2440,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 20261282,
+        "side": 0,
+        "plies": 290,
+        "black_margin": -5.5,
+        "search_visits": 2320,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 20261283,
+        "side": 0,
+        "plies": 307,
+        "black_margin": 21.5,
+        "search_visits": 2456,
+        "teacher_visits": 1056,
+        "moves_changed": 0,
+        "positions": 22
+      },
+      {
+        "seed": 20261284,
+        "side": 0,
+        "plies": 268,
+        "black_margin": -4.5,
+        "search_visits": 2144,
+        "teacher_visits": 1296,
+        "moves_changed": 0,
+        "positions": 27
+      },
+      {
+        "seed": 20261285,
+        "side": 0,
+        "plies": 327,
+        "black_margin": -7.5,
+        "search_visits": 2616,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 20261286,
+        "side": 0,
+        "plies": 307,
+        "black_margin": -15.5,
+        "search_visits": 2456,
+        "teacher_visits": 1536,
+        "moves_changed": 0,
+        "positions": 32
+      },
+      {
+        "seed": 20261287,
+        "side": 0,
+        "plies": 314,
+        "black_margin": -3.5,
+        "search_visits": 2512,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 20261288,
+        "side": 0,
+        "plies": 297,
+        "black_margin": -30.5,
+        "search_visits": 2376,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 20261289,
+        "side": 0,
+        "plies": 302,
+        "black_margin": 1.5,
+        "search_visits": 2416,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 20261290,
+        "side": 0,
+        "plies": 293,
+        "black_margin": 59.5,
+        "search_visits": 2344,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 20261291,
+        "side": 0,
+        "plies": 303,
+        "black_margin": -0.5,
+        "search_visits": 2424,
+        "teacher_visits": 912,
+        "moves_changed": 0,
+        "positions": 19
+      },
+      {
+        "seed": 20261292,
+        "side": 0,
+        "plies": 321,
+        "black_margin": -28.5,
+        "search_visits": 2568,
+        "teacher_visits": 1200,
+        "moves_changed": 0,
+        "positions": 25
+      },
+      {
+        "seed": 20261293,
+        "side": 0,
+        "plies": 297,
+        "black_margin": -32.5,
+        "search_visits": 2376,
+        "teacher_visits": 1248,
+        "moves_changed": 0,
+        "positions": 26
+      },
+      {
+        "seed": 20261294,
+        "side": 0,
+        "plies": 289,
+        "black_margin": -32.5,
+        "search_visits": 2312,
+        "teacher_visits": 1152,
+        "moves_changed": 0,
+        "positions": 24
+      },
+      {
+        "seed": 20261295,
+        "side": 0,
+        "plies": 300,
+        "black_margin": 37.5,
+        "search_visits": 2400,
+        "teacher_visits": 1056,
+        "moves_changed": 0,
+        "positions": 22
+      },
+      {
+        "seed": 20261296,
+        "side": 0,
+        "plies": 318,
+        "black_margin": -22.5,
+        "search_visits": 2544,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 20261297,
+        "side": 0,
+        "plies": 280,
+        "black_margin": -11.5,
+        "search_visits": 2240,
+        "teacher_visits": 864,
+        "moves_changed": 0,
+        "positions": 18
+      },
+      {
+        "seed": 20261298,
+        "side": 0,
+        "plies": 281,
+        "black_margin": -12.5,
+        "search_visits": 2248,
+        "teacher_visits": 1008,
+        "moves_changed": 0,
+        "positions": 21
+      },
+      {
+        "seed": 20261299,
+        "side": 0,
+        "plies": 308,
+        "black_margin": 13.5,
+        "search_visits": 2464,
+        "teacher_visits": 1104,
+        "moves_changed": 0,
+        "positions": 23
+      },
+      {
+        "seed": 20261300,
+        "side": 0,
+        "plies": 315,
+        "black_margin": -6.5,
+        "search_visits": 2520,
+        "teacher_visits": 960,
+        "moves_changed": 0,
+        "positions": 20
+      },
+      {
+        "seed": 20261301,
+        "side": 0,
+        "plies": 324,
+        "black_margin": 5.5,
+        "search_visits": 2592,
+        "teacher_visits": 1056,
+        "moves_changed": 0,
+        "positions": 22
+      }
+    ]
+  },
+  "match_rule": "adaptive",
+  "rules": {
+    "original": {
+      "expression": "visits",
+      "test": {
+        "positions": 550,
+        "top1": 310,
+        "teacher_mass": 12249,
+        "attainable_mass": 15082,
+        "full_peak_mass": 16057
+      }
+    },
+    "fixed": {
+      "expression": "prior",
+      "history": [
+        {
+          "generation": 1,
+          "expression": "prior",
+          "train_mass": 12980
+        },
+        {
+          "generation": 2,
+          "expression": "prior",
+          "train_mass": 12980
+        },
+        {
+          "generation": 3,
+          "expression": "prior",
+          "train_mass": 12980
+        },
+        {
+          "generation": 4,
+          "expression": "prior",
+          "train_mass": 12980
+        },
+        {
+          "generation": 5,
+          "expression": "prior",
+          "train_mass": 12980
+        },
+        {
+          "generation": 6,
+          "expression": "(prior * urgency + prior) * 4",
+          "train_mass": 13048
+        },
+        {
+          "generation": 7,
+          "expression": "((prior + prior) * urgency + prior) * 4",
+          "train_mass": 13168
+        },
+        {
+          "generation": 8,
+          "expression": "((prior + area) * urgency + prior) * 4",
+          "train_mass": 13206
+        },
+        {
+          "generation": 9,
+          "expression": "((prior + area) * urgency + prior) * 4",
+          "train_mass": 13206
+        },
+        {
+          "generation": 10,
+          "expression": "((prior + area) * urgency + prior) * 4",
+          "train_mass": 13206
+        },
+        {
+          "generation": 11,
+          "expression": "((prior + area) * urgency + prior) * 4",
+          "train_mass": 13206
+        },
+        {
+          "generation": 12,
+          "expression": "((prior + area) * urgency + prior) * 4",
+          "train_mass": 13206
+        }
+      ],
+      "dev_mass": {
+        "visits": 12397,
+        "prior": 12966,
+        "(prior * urgency + prior) * 4": 12906,
+        "((prior + prior) * urgency + prior) * 4": 12924,
+        "((prior + area) * urgency + prior) * 4": 12885
+      },
+      "operators": {
+        "add": {
+          "steps": [
+            "add"
+          ],
+          "score": 0
+        },
+        "subtract": {
+          "steps": [
+            "subtract"
+          ],
+          "score": 0
+        },
+        "multiply": {
+          "steps": [
+            "multiply"
+          ],
+          "score": 0
+        },
+        "replace": {
+          "steps": [
+            "replace"
+          ],
+          "score": 0
+        },
+        "scale": {
+          "steps": [
+            "scale"
+          ],
+          "score": 0
+        },
+        "prune": {
+          "steps": [
+            "prune"
+          ],
+          "score": 0
+        }
+      },
+      "proposal_slots": 288,
+      "distinct_train_rules": 210,
+      "test": {
+        "positions": 550,
+        "top1": 310,
+        "teacher_mass": 12225,
+        "attainable_mass": 15082,
+        "full_peak_mass": 16057
+      }
+    },
+    "adaptive": {
+      "expression": "prior",
+      "history": [
+        {
+          "generation": 1,
+          "expression": "prior",
+          "train_mass": 12980,
+          "new_edit": "replace/scale"
+        },
+        {
+          "generation": 2,
+          "expression": "prior",
+          "train_mass": 12980,
+          "new_edit": "scale/multiply"
+        },
+        {
+          "generation": 3,
+          "expression": "prior",
+          "train_mass": 12980
+        },
+        {
+          "generation": 4,
+          "expression": "prior",
+          "train_mass": 12980
+        },
+        {
+          "generation": 5,
+          "expression": "prior",
+          "train_mass": 12980,
+          "new_edit": "subtract/scale"
+        },
+        {
+          "generation": 6,
+          "expression": "prior",
+          "train_mass": 12980,
+          "new_edit": "subtract/scale/subtract"
+        },
+        {
+          "generation": 7,
+          "expression": "prior",
+          "train_mass": 12980,
+          "new_edit": "scale/add"
+        },
+        {
+          "generation": 8,
+          "expression": "prior",
+          "train_mass": 12980
+        },
+        {
+          "generation": 9,
+          "expression": "prior",
+          "train_mass": 12980,
+          "new_edit": "scale/scale"
+        },
+        {
+          "generation": 10,
+          "expression": "prior",
+          "train_mass": 12980,
+          "new_edit": "multiply/prune"
+        },
+        {
+          "generation": 11,
+          "expression": "prior",
+          "train_mass": 12980,
+          "new_edit": "subtract/multiply"
+        },
+        {
+          "generation": 12,
+          "expression": "prior",
+          "train_mass": 12980,
+          "new_edit": "subtract/add"
+        }
+      ],
+      "dev_mass": {
+        "visits": 12397,
+        "prior": 12966
+      },
+      "operators": {
+        "add": {
+          "steps": [
+            "add"
+          ],
+          "score": -10,
+          "trials": 23,
+          "wins": 1
+        },
+        "subtract": {
+          "steps": [
+            "subtract"
+          ],
+          "score": -18,
+          "trials": 26,
+          "wins": 3
+        },
+        "multiply": {
+          "steps": [
+            "multiply"
+          ],
+          "score": -16,
+          "trials": 24,
+          "wins": 0
+        },
+        "replace": {
+          "steps": [
+            "replace"
+          ],
+          "score": -11,
+          "trials": 24,
+          "wins": 1
+        },
+        "scale": {
+          "steps": [
+            "scale"
+          ],
+          "score": 1,
+          "trials": 64,
+          "wins": 2
+        },
+        "prune": {
+          "steps": [
+            "prune"
+          ],
+          "score": -12,
+          "trials": 23,
+          "wins": 1
+        },
+        "replace/scale": {
+          "steps": [
+            "replace",
+            "scale"
+          ],
+          "score": -10,
+          "parents": [
+            "replace",
+            "scale"
+          ],
+          "trials": 16,
+          "wins": 0
+        },
+        "scale/multiply": {
+          "steps": [
+            "scale",
+            "multiply"
+          ],
+          "score": -15,
+          "parents": [
+            "scale",
+            "multiply"
+          ],
+          "trials": 29,
+          "wins": 0
+        },
+        "subtract/scale": {
+          "steps": [
+            "subtract",
+            "scale"
+          ],
+          "score": -12,
+          "parents": [
+            "scale",
+            "scale"
+          ],
+          "trials": 14,
+          "wins": 0
+        },
+        "subtract/scale/subtract": {
+          "steps": [
+            "subtract",
+            "scale",
+            "subtract"
+          ],
+          "score": -9,
+          "parents": [
+            "subtract/scale",
+            "subtract"
+          ],
+          "trials": 9,
+          "wins": 0
+        },
+        "scale/add": {
+          "steps": [
+            "scale",
+            "add"
+          ],
+          "score": -3,
+          "parents": [
+            "scale",
+            "add"
+          ],
+          "trials": 16,
+          "wins": 0
+        },
+        "scale/scale": {
+          "steps": [
+            "scale",
+            "scale"
+          ],
+          "score": 0,
+          "parents": [
+            "scale",
+            "subtract/scale/subtract"
+          ],
+          "trials": 10,
+          "wins": 0
+        },
+        "multiply/prune": {
+          "steps": [
+            "multiply",
+            "prune"
+          ],
+          "score": -2,
+          "parents": [
+            "multiply",
+            "prune"
+          ],
+          "trials": 7,
+          "wins": 0
+        },
+        "subtract/multiply": {
+          "steps": [
+            "subtract",
+            "multiply"
+          ],
+          "score": -3,
+          "parents": [
+            "subtract/scale",
+            "scale/scale"
+          ],
+          "trials": 3,
+          "wins": 0
+        },
+        "subtract/add": {
+          "steps": [
+            "subtract",
+            "add"
+          ],
+          "score": 0,
+          "parents": [
+            "subtract",
+            "scale/add"
+          ]
+        }
+      },
+      "proposal_slots": 288,
+      "distinct_train_rules": 217,
+      "test": {
+        "positions": 550,
+        "top1": 310,
+        "teacher_mass": 12225,
+        "attainable_mass": 15082,
+        "full_peak_mass": 16057
+      }
+    }
+  },
+  "matches": [
+    {
+      "seed": 20261302,
+      "side": 1,
+      "plies": 295,
+      "black_margin": 2.5,
+      "search_visits": 2360,
+      "teacher_visits": 0,
+      "moves_changed": 14,
+      "positions": 58,
+      "result": "win"
+    },
+    {
+      "seed": 20261302,
+      "side": 2,
+      "plies": 299,
+      "black_margin": -9.5,
+      "search_visits": 2392,
+      "teacher_visits": 0,
+      "moves_changed": 12,
+      "positions": 67,
+      "result": "win"
+    },
+    {
+      "seed": 20261303,
+      "side": 1,
+      "plies": 319,
+      "black_margin": -42.5,
+      "search_visits": 2552,
+      "teacher_visits": 0,
+      "moves_changed": 15,
+      "positions": 58,
+      "result": "loss"
+    },
+    {
+      "seed": 20261303,
+      "side": 2,
+      "plies": 321,
+      "black_margin": 62.5,
+      "search_visits": 2568,
+      "teacher_visits": 0,
+      "moves_changed": 11,
+      "positions": 48,
+      "result": "loss"
+    },
+    {
+      "seed": 20261304,
+      "side": 1,
+      "plies": 301,
+      "black_margin": 2.5,
+      "search_visits": 2408,
+      "teacher_visits": 0,
+      "moves_changed": 15,
+      "positions": 60,
+      "result": "win"
+    },
+    {
+      "seed": 20261304,
+      "side": 2,
+      "plies": 291,
+      "black_margin": 17.5,
+      "search_visits": 2328,
+      "teacher_visits": 0,
+      "moves_changed": 16,
+      "positions": 56,
+      "result": "loss"
+    },
+    {
+      "seed": 20261305,
+      "side": 1,
+      "plies": 288,
+      "black_margin": -85.5,
+      "search_visits": 2304,
+      "teacher_visits": 0,
+      "moves_changed": 22,
+      "positions": 53,
+      "result": "loss"
+    },
+    {
+      "seed": 20261305,
+      "side": 2,
+      "plies": 303,
+      "black_margin": 15.5,
+      "search_visits": 2424,
+      "teacher_visits": 0,
+      "moves_changed": 19,
+      "positions": 56,
+      "result": "loss"
+    },
+    {
+      "seed": 20261306,
+      "side": 1,
+      "plies": 300,
+      "black_margin": -2.5,
+      "search_visits": 2400,
+      "teacher_visits": 0,
+      "moves_changed": 18,
+      "positions": 59,
+      "result": "loss"
+    },
+    {
+      "seed": 20261306,
+      "side": 2,
+      "plies": 285,
+      "black_margin": 0.5,
+      "search_visits": 2280,
+      "teacher_visits": 0,
+      "moves_changed": 15,
+      "positions": 56,
+      "result": "loss"
+    },
+    {
+      "seed": 20261307,
+      "side": 1,
+      "plies": 292,
+      "black_margin": -1.5,
+      "search_visits": 2336,
+      "teacher_visits": 0,
+      "moves_changed": 16,
+      "positions": 55,
+      "result": "loss"
+    },
+    {
+      "seed": 20261307,
+      "side": 2,
+      "plies": 264,
+      "black_margin": -18.5,
+      "search_visits": 2112,
+      "teacher_visits": 0,
+      "moves_changed": 13,
+      "positions": 56,
+      "result": "win"
+    },
+    {
+      "seed": 20261308,
+      "side": 1,
+      "plies": 281,
+      "black_margin": -11.5,
+      "search_visits": 2248,
+      "teacher_visits": 0,
+      "moves_changed": 20,
+      "positions": 67,
+      "result": "loss"
+    },
+    {
+      "seed": 20261308,
+      "side": 2,
+      "plies": 267,
+      "black_margin": 6.5,
+      "search_visits": 2136,
+      "teacher_visits": 0,
+      "moves_changed": 13,
+      "positions": 50,
+      "result": "loss"
+    },
+    {
+      "seed": 20261309,
+      "side": 1,
+      "plies": 286,
+      "black_margin": 5.5,
+      "search_visits": 2288,
+      "teacher_visits": 0,
+      "moves_changed": 14,
+      "positions": 58,
+      "result": "win"
+    },
+    {
+      "seed": 20261309,
+      "side": 2,
+      "plies": 310,
+      "black_margin": 43.5,
+      "search_visits": 2480,
+      "teacher_visits": 0,
+      "moves_changed": 17,
+      "positions": 68,
+      "result": "loss"
+    },
+    {
+      "seed": 20261310,
+      "side": 1,
+      "plies": 293,
+      "black_margin": -22.5,
+      "search_visits": 2344,
+      "teacher_visits": 0,
+      "moves_changed": 16,
+      "positions": 56,
+      "result": "loss"
+    },
+    {
+      "seed": 20261310,
+      "side": 2,
+      "plies": 307,
+      "black_margin": 2.5,
+      "search_visits": 2456,
+      "teacher_visits": 0,
+      "moves_changed": 10,
+      "positions": 42,
+      "result": "loss"
+    },
+    {
+      "seed": 20261311,
+      "side": 1,
+      "plies": 304,
+      "black_margin": -30.5,
+      "search_visits": 2432,
+      "teacher_visits": 0,
+      "moves_changed": 15,
+      "positions": 67,
+      "result": "loss"
+    },
+    {
+      "seed": 20261311,
+      "side": 2,
+      "plies": 303,
+      "black_margin": 12.5,
+      "search_visits": 2424,
+      "teacher_visits": 0,
+      "moves_changed": 17,
+      "positions": 63,
+      "result": "loss"
+    },
+    {
+      "seed": 20261312,
+      "side": 1,
+      "plies": 312,
+      "black_margin": 1.5,
+      "search_visits": 2496,
+      "teacher_visits": 0,
+      "moves_changed": 21,
+      "positions": 56,
+      "result": "win"
+    },
+    {
+      "seed": 20261312,
+      "side": 2,
+      "plies": 311,
+      "black_margin": -4.5,
+      "search_visits": 2488,
+      "teacher_visits": 0,
+      "moves_changed": 10,
+      "positions": 54,
+      "result": "win"
+    },
+    {
+      "seed": 20261313,
+      "side": 1,
+      "plies": 301,
+      "black_margin": -3.5,
+      "search_visits": 2408,
+      "teacher_visits": 0,
+      "moves_changed": 14,
+      "positions": 63,
+      "result": "loss"
+    },
+    {
+      "seed": 20261313,
+      "side": 2,
+      "plies": 289,
+      "black_margin": 3.5,
+      "search_visits": 2312,
+      "teacher_visits": 0,
+      "moves_changed": 16,
+      "positions": 62,
+      "result": "loss"
+    },
+    {
+      "seed": 20261314,
+      "side": 1,
+      "plies": 324,
+      "black_margin": -38.5,
+      "search_visits": 2592,
+      "teacher_visits": 0,
+      "moves_changed": 11,
+      "positions": 63,
+      "result": "loss"
+    },
+    {
+      "seed": 20261314,
+      "side": 2,
+      "plies": 299,
+      "black_margin": -30.5,
+      "search_visits": 2392,
+      "teacher_visits": 0,
+      "moves_changed": 16,
+      "positions": 47,
+      "result": "win"
+    },
+    {
+      "seed": 20261315,
+      "side": 1,
+      "plies": 310,
+      "black_margin": -27.5,
+      "search_visits": 2480,
+      "teacher_visits": 0,
+      "moves_changed": 22,
+      "positions": 61,
+      "result": "loss"
+    },
+    {
+      "seed": 20261315,
+      "side": 2,
+      "plies": 304,
+      "black_margin": -34.5,
+      "search_visits": 2432,
+      "teacher_visits": 0,
+      "moves_changed": 11,
+      "positions": 63,
+      "result": "win"
+    },
+    {
+      "seed": 20261316,
+      "side": 1,
+      "plies": 291,
+      "black_margin": -0.5,
+      "search_visits": 2328,
+      "teacher_visits": 0,
+      "moves_changed": 14,
+      "positions": 66,
+      "result": "loss"
+    },
+    {
+      "seed": 20261316,
+      "side": 2,
+      "plies": 278,
+      "black_margin": -0.5,
+      "search_visits": 2224,
+      "teacher_visits": 0,
+      "moves_changed": 13,
+      "positions": 46,
+      "result": "win"
+    },
+    {
+      "seed": 20261317,
+      "side": 1,
+      "plies": 342,
+      "black_margin": -113.5,
+      "search_visits": 2736,
+      "teacher_visits": 0,
+      "moves_changed": 13,
+      "positions": 71,
+      "result": "loss"
+    },
+    {
+      "seed": 20261317,
+      "side": 2,
+      "plies": 292,
+      "black_margin": -5.5,
+      "search_visits": 2336,
+      "teacher_visits": 0,
+      "moves_changed": 13,
+      "positions": 54,
+      "result": "win"
+    },
+    {
+      "seed": 20261318,
+      "side": 1,
+      "plies": 283,
+      "black_margin": 0.5,
+      "search_visits": 2264,
+      "teacher_visits": 0,
+      "moves_changed": 10,
+      "positions": 56,
+      "result": "win"
+    },
+    {
+      "seed": 20261318,
+      "side": 2,
+      "plies": 265,
+      "black_margin": 1.5,
+      "search_visits": 2120,
+      "teacher_visits": 0,
+      "moves_changed": 14,
+      "positions": 52,
+      "result": "loss"
+    },
+    {
+      "seed": 20261319,
+      "side": 1,
+      "plies": 298,
+      "black_margin": -34.5,
+      "search_visits": 2384,
+      "teacher_visits": 0,
+      "moves_changed": 10,
+      "positions": 69,
+      "result": "loss"
+    },
+    {
+      "seed": 20261319,
+      "side": 2,
+      "plies": 335,
+      "black_margin": -2.5,
+      "search_visits": 2680,
+      "teacher_visits": 0,
+      "moves_changed": 18,
+      "positions": 72,
+      "result": "win"
+    },
+    {
+      "seed": 20261320,
+      "side": 1,
+      "plies": 272,
+      "black_margin": -21.5,
+      "search_visits": 2176,
+      "teacher_visits": 0,
+      "moves_changed": 16,
+      "positions": 55,
+      "result": "loss"
+    },
+    {
+      "seed": 20261320,
+      "side": 2,
+      "plies": 291,
+      "black_margin": -4.5,
+      "search_visits": 2328,
+      "teacher_visits": 0,
+      "moves_changed": 11,
+      "positions": 50,
+      "result": "win"
+    },
+    {
+      "seed": 20261321,
+      "side": 1,
+      "plies": 296,
+      "black_margin": -10.5,
+      "search_visits": 2368,
+      "teacher_visits": 0,
+      "moves_changed": 14,
+      "positions": 63,
+      "result": "loss"
+    },
+    {
+      "seed": 20261321,
+      "side": 2,
+      "plies": 266,
+      "black_margin": -8.5,
+      "search_visits": 2128,
+      "teacher_visits": 0,
+      "moves_changed": 15,
+      "positions": 56,
+      "result": "win"
+    },
+    {
+      "seed": 20261322,
+      "side": 1,
+      "plies": 302,
+      "black_margin": -2.5,
+      "search_visits": 2416,
+      "teacher_visits": 0,
+      "moves_changed": 19,
+      "positions": 50,
+      "result": "loss"
+    },
+    {
+      "seed": 20261322,
+      "side": 2,
+      "plies": 293,
+      "black_margin": 7.5,
+      "search_visits": 2344,
+      "teacher_visits": 0,
+      "moves_changed": 16,
+      "positions": 56,
+      "result": "loss"
+    },
+    {
+      "seed": 20261323,
+      "side": 1,
+      "plies": 315,
+      "black_margin": 13.5,
+      "search_visits": 2520,
+      "teacher_visits": 0,
+      "moves_changed": 19,
+      "positions": 63,
+      "result": "win"
+    },
+    {
+      "seed": 20261323,
+      "side": 2,
+      "plies": 291,
+      "black_margin": -5.5,
+      "search_visits": 2328,
+      "teacher_visits": 0,
+      "moves_changed": 22,
+      "positions": 57,
+      "result": "win"
+    },
+    {
+      "seed": 20261324,
+      "side": 1,
+      "plies": 302,
+      "black_margin": -4.5,
+      "search_visits": 2416,
+      "teacher_visits": 0,
+      "moves_changed": 11,
+      "positions": 58,
+      "result": "loss"
+    },
+    {
+      "seed": 20261324,
+      "side": 2,
+      "plies": 306,
+      "black_margin": 49.5,
+      "search_visits": 2448,
+      "teacher_visits": 0,
+      "moves_changed": 18,
+      "positions": 53,
+      "result": "loss"
+    },
+    {
+      "seed": 20261325,
+      "side": 1,
+      "plies": 290,
+      "black_margin": -4.5,
+      "search_visits": 2320,
+      "teacher_visits": 0,
+      "moves_changed": 9,
+      "positions": 64,
+      "result": "loss"
+    },
+    {
+      "seed": 20261325,
+      "side": 2,
+      "plies": 264,
+      "black_margin": 12.5,
+      "search_visits": 2112,
+      "teacher_visits": 0,
+      "moves_changed": 10,
+      "positions": 47,
+      "result": "loss"
+    },
+    {
+      "seed": 20261326,
+      "side": 1,
+      "plies": 293,
+      "black_margin": 5.5,
+      "search_visits": 2344,
+      "teacher_visits": 0,
+      "moves_changed": 17,
+      "positions": 57,
+      "result": "win"
+    },
+    {
+      "seed": 20261326,
+      "side": 2,
+      "plies": 294,
+      "black_margin": 13.5,
+      "search_visits": 2352,
+      "teacher_visits": 0,
+      "moves_changed": 13,
+      "positions": 58,
+      "result": "loss"
+    },
+    {
+      "seed": 20261327,
+      "side": 1,
+      "plies": 268,
+      "black_margin": -4.5,
+      "search_visits": 2144,
+      "teacher_visits": 0,
+      "moves_changed": 17,
+      "positions": 51,
+      "result": "loss"
+    },
+    {
+      "seed": 20261327,
+      "side": 2,
+      "plies": 304,
+      "black_margin": -61.5,
+      "search_visits": 2432,
+      "teacher_visits": 0,
+      "moves_changed": 17,
+      "positions": 62,
+      "result": "win"
+    },
+    {
+      "seed": 20261328,
+      "side": 1,
+      "plies": 307,
+      "black_margin": 40.5,
+      "search_visits": 2456,
+      "teacher_visits": 0,
+      "moves_changed": 13,
+      "positions": 63,
+      "result": "win"
+    },
+    {
+      "seed": 20261328,
+      "side": 2,
+      "plies": 289,
+      "black_margin": 37.5,
+      "search_visits": 2312,
+      "teacher_visits": 0,
+      "moves_changed": 8,
+      "positions": 52,
+      "result": "loss"
+    },
+    {
+      "seed": 20261329,
+      "side": 1,
+      "plies": 327,
+      "black_margin": 71.5,
+      "search_visits": 2616,
+      "teacher_visits": 0,
+      "moves_changed": 16,
+      "positions": 66,
+      "result": "win"
+    },
+    {
+      "seed": 20261329,
+      "side": 2,
+      "plies": 325,
+      "black_margin": 3.5,
+      "search_visits": 2600,
+      "teacher_visits": 0,
+      "moves_changed": 22,
+      "positions": 79,
+      "result": "loss"
+    },
+    {
+      "seed": 20261330,
+      "side": 1,
+      "plies": 270,
+      "black_margin": -38.5,
+      "search_visits": 2160,
+      "teacher_visits": 0,
+      "moves_changed": 13,
+      "positions": 57,
+      "result": "loss"
+    },
+    {
+      "seed": 20261330,
+      "side": 2,
+      "plies": 282,
+      "black_margin": -41.5,
+      "search_visits": 2256,
+      "teacher_visits": 0,
+      "moves_changed": 13,
+      "positions": 52,
+      "result": "win"
+    },
+    {
+      "seed": 20261331,
+      "side": 1,
+      "plies": 318,
+      "black_margin": -45.5,
+      "search_visits": 2544,
+      "teacher_visits": 0,
+      "moves_changed": 15,
+      "positions": 63,
+      "result": "loss"
+    },
+    {
+      "seed": 20261331,
+      "side": 2,
+      "plies": 299,
+      "black_margin": -7.5,
+      "search_visits": 2392,
+      "teacher_visits": 0,
+      "moves_changed": 16,
+      "positions": 52,
+      "result": "win"
+    },
+    {
+      "seed": 20261332,
+      "side": 1,
+      "plies": 321,
+      "black_margin": -7.5,
+      "search_visits": 2568,
+      "teacher_visits": 0,
+      "moves_changed": 21,
+      "positions": 77,
+      "result": "loss"
+    },
+    {
+      "seed": 20261332,
+      "side": 2,
+      "plies": 293,
+      "black_margin": 4.5,
+      "search_visits": 2344,
+      "teacher_visits": 0,
+      "moves_changed": 14,
+      "positions": 54,
+      "result": "loss"
+    },
+    {
+      "seed": 20261333,
+      "side": 1,
+      "plies": 305,
+      "black_margin": 1.5,
+      "search_visits": 2440,
+      "teacher_visits": 0,
+      "moves_changed": 9,
+      "positions": 56,
+      "result": "win"
+    },
+    {
+      "seed": 20261333,
+      "side": 2,
+      "plies": 328,
+      "black_margin": 36.5,
+      "search_visits": 2624,
+      "teacher_visits": 0,
+      "moves_changed": 15,
+      "positions": 54,
+      "result": "loss"
+    }
+  ],
+  "record": {
+    "win": 24,
+    "loss": 40,
+    "unresolved": 0
+  }
+}

@@ -2,6 +2,12 @@
 
 > **Research Note**: This is a single-file recursive self-improvement engine. It is highly fragile and tends to converge on trivial solutions or collapse into syntax errors. It is an exploration of whether statistical grammar learning can rescue a random search process.
 
+## Can the inventor improve its own editing rule?
+
+The [Weng integration](weng_hl/README.md) runs Jiayi Weng's trained 19×19 Go player with this repository's AST search. An editable program chooses mutations to itself. A fixed-author control and a fresh-successor test measure whether the rewrites help. The [run records](results/weng/) include losses and unchanged policies.
+
+Use `python3 UNIFIED_RSI_EXTENDED.py weng-go --help` for the experiment and `weng-pen --help` for the separate Unitree simulation replay. Both use a pinned external checkout.
+
 ## AST-Guided Grammar Induction Prototype (Experimental)
 
 This repository contains a prototype for an Estimation of Distribution Algorithm (EDA) that operates directly on Python Abstract Syntax Trees (ASTs). The objective is to see if a system can autonomously refine its own mutation distributions based on limited "success" in a simulator (ARC Gymnasium).
