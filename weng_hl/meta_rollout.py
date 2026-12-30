@@ -9,12 +9,17 @@ from tempfile import TemporaryDirectory
 from . import engine, meta_go, meta_live, meta_pen
 from .inventor import paired
 from .meta import Learner
+from .index_policy import IndexLearner
 from .meta_tasks import WIDTH, HORIZON, stream
 
 ARMS = ("source", "scratch", "scrambled", "ucb", "greedy")
 
 
 def policy(weights, arm, seed):
+    if arm == "cold":
+        return IndexLearner().session(WIDTH, HORIZON, seed)
+    if arm == "source" and "index" in weights:
+        return IndexLearner(weights=weights["index"][:]).session(WIDTH, HORIZON, seed)
     learner = Learner(weights=weights[arm][:]) if arm in weights else Learner()
     return learner.session(WIDTH, HORIZON, seed, strategy=arm if arm in ("ucb", "greedy") else "learned")
 
@@ -23,31 +28,31 @@ def deck(actions, seed):
     return random.Random(stream("deck", seed)).sample(range(len(actions)), WIDTH)
 
 
-def summarize(rows, metric):
-    return dict(means={name: fmean(r[name][metric] for r in rows) for name in ARMS},
+def summarize(rows, metric, arms=ARMS):
+    return dict(means={name: fmean(r[name][metric] for r in rows) for name in arms},
                 paired={name: paired([r["source"][metric] - r[name][metric] for r in rows])
-                        for name in ARMS[1:]})
+                        for name in arms[1:]})
 
 
-def play_pen(root, procedures, first_seed, workers):
+def play_pen(root, procedures, first_seed, workers, arms=ARMS):
     episodes = []
     for i, weights in enumerate(procedures):
         first = first_seed + i * HORIZON
         slots = deck(meta_pen.ACTIONS, first)
-        for name in ARMS:
+        for name in arms:
             episodes.append((first, slots, policy(weights, name, stream("pen", first))))
     runs = meta_pen.live(root, episodes, workers)
     rows = []
     for i in range(len(procedures)):
         row = {}
-        for name, run in zip(ARMS, runs[i*len(ARMS):(i+1)*len(ARMS)], strict=True):
+        for name, run in zip(arms, runs[i*len(arms):(i+1)*len(arms)], strict=True):
             row[name] = dict(**run, utility=fmean(run["rewards"]), pass_rate=fmean(run["passes"]))
         rows.append(row)
-    return dict(utility=summarize(rows, "utility"), pass_rate=summarize(rows, "pass_rate"),
+    return dict(utility=summarize(rows, "utility", arms), pass_rate=summarize(rows, "pass_rate", arms),
                 rows=rows)
 
 
-def play_go(root, procedures, first_seed, workers, pairs):
+def play_go(root, procedures, first_seed, workers, pairs, arms=ARMS):
     # A real move changes every later observation. Keep the same anonymous
     # action mapping for a game and reset the fast learner every 16 decisions.
     with TemporaryDirectory() as tmp, ThreadPoolExecutor(workers) as pool:
@@ -72,9 +77,9 @@ def play_go(root, procedures, first_seed, workers, pairs):
                 raise ValueError("Unfinished or empty live Go game")
             return i, name, result
 
-        rows = [{name: {"games": []} for name in ARMS} for _ in procedures]
+        rows = [{name: {"games": []} for name in arms} for _ in procedures]
         jobs = [(i, name, first_seed + pairs*i + pair, side)
-                for i in range(len(rows)) for name in ARMS
+                for i in range(len(rows)) for name in arms
                 for pair in range(pairs) for side in (1, 2)]
         for i, name, outcome in pool.map(game, jobs):
             rows[i][name]["games"].append(outcome)
@@ -82,11 +87,11 @@ def play_go(root, procedures, first_seed, workers, pairs):
             for arm in row.values():
                 arm["utility"] = fmean(g["reward"] for g in arm["games"])
                 arm["win_rate"] = fmean(g["win"] for g in arm["games"])
-    return dict(utility=summarize(rows, "utility"), win_rate=summarize(rows, "win_rate"),
+    return dict(utility=summarize(rows, "utility", arms), win_rate=summarize(rows, "win_rate", arms),
                 rows=rows)
 
 
-def rollout(domain, target, root, seed, first_seed, repeats, episodes, workers, pairs):
+def rollout(domain, target, root, seed, first_seed, repeats, episodes, workers, pairs, index=False):
     if target == domain.name or target not in ("go", "unitree"):
         raise ValueError("Select a different live target")
     if min(repeats, episodes, workers, pairs) < 1 or workers > 32 or first_seed < 0:
@@ -94,15 +99,16 @@ def rollout(domain, target, root, seed, first_seed, repeats, episodes, workers, 
     procedures = []
     for i in range(repeats):
         row = {}
-        for arm in ("source", "scrambled"):
-            model = Learner()
+        for arm in (("index",) if index else ("source", "scrambled")):
+            model = IndexLearner() if index else Learner()
             domain.teach(model, seed + i, episodes, scramble=arm == "scrambled")
             row[arm] = model.weights[:]
         procedures.append(row)
+    arms = ("source", "cold", "greedy") if index else ARMS
     if target == "go":
-        audit = play_go(root, procedures, first_seed, workers, pairs)
+        audit = play_go(root, procedures, first_seed, workers, pairs, arms)
     else:
-        audit = play_pen(root, procedures, first_seed, workers)
+        audit = play_pen(root, procedures, first_seed, workers, arms)
     return dict(source=domain.info(), target=target, first_training_seed=seed,
                 first_scenario=first_seed, episodes=episodes, source_weights=procedures,
                 repeat_count=repeats, audit=audit)
@@ -156,6 +162,8 @@ def online(model, target, root, first_seed, episodes, checkpoint):
                 outcome = meta_live.play(work, seed, 1 + seed % 2, choose, observe)
                 # Only complete windows enter training. Partial tails still affect play.
                 tail = outcome["decisions"] % HORIZON
+            if blocks and isinstance(model, IndexLearner):
+                model.consolidate(target)
             model.next_seed[target] = seed + 1
             model.save(checkpoint)
             rows.append(dict(seed=seed, outcome=outcome, learned_windows=blocks,

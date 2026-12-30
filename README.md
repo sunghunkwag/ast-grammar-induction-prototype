@@ -6,18 +6,23 @@ This repository tests how programs learn to search and adapt. It combines Python
 
 The same controller selects Go move rules, timing adjustments for a simulated robotic hand, and DEFLATE settings. It keeps a history of observed rewards, learns a shared strategy for exploring unfamiliar options, and saves both its weights and selected past episodes. You can restart it and continue learning in a different domain.
 
-Across six recorded transfer directions, the transferred policy earned higher mean utility than a fresh learner. Trying every option once and then choosing the best observed mean scored higher in all six. In live simulation the Go-trained controller passed 98/128 pen drops, compared with 91/128 from scratch and 104/128 for the original controller. In the reverse direction the transferred learner won 29/64 games versus 32/64 from scratch. The [results](results/meta/README.md) include matched controls and forgetting measurements.
+**The new policy beat explore-once-then-greedy in all six transfer directions** on the original tasks and on new scenarios. The [original controller](results/meta/README.md) had lost all six. It repeated its first choice too early and spent about three of the last eight decisions trying new options. Version 2 learns the value of a new option and compares it with the best observed mean. It reduces the exploration bonus as the window closes.
 
-Run a complete offline comparison from the repository root with Python 3.12 and the included outcome tables.
+On fresh recorded tasks, the new controller won 190 of 192 paired comparisons against greedy. A stronger fixed threshold still beat it in four directions. Shuffling source feedback barely changed the results. The clearest gain comes from the design of the decision rule. Live results favored v2 over greedy on pen passes (185 vs 170 of 256) and Go wins (68 vs 57 of 128). Neither live difference was conclusive across training seeds.
+
+**Forgetting fell in severity.** On 288 returns to earlier tasks, the controller without a task label reduced average lost utility by 66.7% relative to the same learner without protection. Both declined on 137 returns. With a known task label, a protected snapshot reproduced all 288 earlier scores exactly. The [retention study](results/meta_v2/README.md#forgetting-and-adaptation) also measures the cost of preserving old decisions.
+
+[Failure analysis, controls and limitations](results/meta_v2/README.md) · [Policy](weng_hl/index_policy.py) · [Reproduction and training guide](weng_hl/INDEX.md) · [Resumable checkpoint](results/meta_v2/online-state.json)
+
+Run the new comparison from the repository root with Python 3.12 and the included evaluation tables.
 
 ```bash
-data=results/meta/tables
-python3 UNIFIED_RSI_EXTENDED.py meta-rl benchmark \
-  "$data/go.json" "$data/unitree.json" "$data/compression.json" \
-  --repeats 16 --probes 24 --workers 4 --output /tmp/meta-benchmark.json
+python3 -m weng_hl.index_bench --fresh results/meta_v2/fresh --output /tmp/transfer.json
+python3 -m weng_hl.index_bench --retention --fresh results/meta_v2/reserve \
+  --seed 88500 --repeats 16 --probes 48 --output /tmp/retention.json
 ```
 
-[Training, resumption and simulator instructions](weng_hl/META_RL.md) · [Shared learner](weng_hl/meta.py) · [Trained checkpoint](results/meta/learner.json)
+Use `--index` with `meta-rl train`, `meta-rl online` and `meta-rl live` to select v2. The [original commands](weng_hl/META_RL.md) remain available for v1.
 
 ## Earlier self-editing experiment
 

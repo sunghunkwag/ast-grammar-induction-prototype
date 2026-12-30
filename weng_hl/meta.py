@@ -186,12 +186,13 @@ class Learner:
     @classmethod
     def load(cls, path):
         data = json.loads(Path(path).read_text(encoding="utf-8"))
-        if set(data) != set(cls.__dataclass_fields__) or data["version"] != VERSION:
+        if set(data) != set(cls.__dataclass_fields__) or data["version"] != cls.version:
             raise ValueError("Unknown learner checkpoint")
         model = cls(**data)
-        if len(model.weights) != len(FEATURES) or not all(math.isfinite(w) for w in model.weights):
+        width = len(cls().weights)
+        if len(model.weights) != width or not all(math.isfinite(w) for w in model.weights):
             raise ValueError("Invalid procedural memory")
-        if model.slow is not None and (len(model.slow) != len(FEATURES)
+        if model.slow is not None and (len(model.slow) != width
                                        or not all(math.isfinite(w) for w in model.slow)):
             raise ValueError("Invalid averaged procedure")
         if set(model.memory) != set(model.counts) or len(model.memory) > MAX_DOMAINS:

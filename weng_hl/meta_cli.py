@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 
 from .meta import Learner
+from .index_policy import IndexLearner
 from .meta_bench import benchmark, order_audit
 from .meta_tasks import Domain
 
@@ -44,6 +45,11 @@ def add_arguments(parser):
     online.add_argument("--first-seed", type=int, required=True, help="Game ID or 16-drop block ID")
     online.add_argument("--episodes", type=int, required=True)
     online.add_argument("--output", type=Path, required=True)
+    for cmd in (train, online):
+        cmd.add_argument("--restore-domain", action="store_true",
+                         help="Warm-start v2 updates from the last visit to a known domain")
+    for cmd in (train, online, live):
+        cmd.add_argument("--index", action="store_true", help="Use the finite-horizon v2 procedure")
     for cmd in (bench, live):
         cmd.add_argument("--workers", type=int, default=2)
         cmd.add_argument("--repeats", type=int, default=8)
@@ -58,7 +64,10 @@ def train(args, domains):
         raise ValueError("Expected positive episode and cycle counts")
     if args.state.exists() and not args.resume:
         raise FileExistsError("Existing learner state. Use --resume to continue training.")
-    model = Learner.load(args.state) if args.resume else Learner()
+    if args.index and args.average:
+        raise ValueError("--average applies to the v1 learner")
+    factory = IndexLearner if args.index else Learner
+    model = factory.load(args.state) if args.resume else factory()
     if args.average and model.slow is None:
         model.slow = model.weights.copy()
     names = {d.name for d in domains}
@@ -68,15 +77,22 @@ def train(args, domains):
         d.bind(model)
     stages = []
     for d in domains * args.cycles:
+        if args.restore_domain and d.name in model.protected:
+            model.restore_domain(d.name)
         curve = d.teach(model, args.seed, args.episodes, replay=not args.no_replay)
+        if args.index:
+            model.consolidate(d.name)
         model.save(args.state)
-        restored = Learner.load(args.state)
+        restored = factory.load(args.state)
         if restored != model:
             raise RuntimeError("Checkpoint mismatch")
         model = restored
         stages.append(dict(trained=d.name, episodes=dict(model.counts), updates=model.updates,
                            train_curve=curve, audit={t.name: t.audit(model, args.seed, 16)
                                                     for t in domains}))
+        if args.index:
+            stages[-1]["recalled"] = {t.name: t.audit(model.recall(t.name), args.seed, 16)
+                                       for t in domains if t.name in model.protected}
     return dict(domains=[d.info() for d in domains], seed=args.seed, replay=not args.no_replay,
                 stages=stages, weights=model.weights)
 
@@ -87,12 +103,17 @@ def run(args):
     paths = [p.resolve() for p in tables + outputs]
     if len(set(paths)) != len(paths):
         raise ValueError("Inputs, report and checkpoint must have distinct paths")
+    if getattr(args, "restore_domain", False) and not args.index:
+        raise ValueError("--restore-domain requires --index")
     domains = [Domain.read(p) for p in tables]
     if args.experiment == "online":
         from .meta_rollout import online
         if args.state.exists() and not args.resume:
             raise FileExistsError("Existing learner state. Use --resume to continue training.")
-        model = Learner.load(args.state) if args.resume else Learner()
+        factory = IndexLearner if args.index else Learner
+        model = factory.load(args.state) if args.resume else factory()
+        if args.restore_domain and args.target in model.protected:
+            model.restore_domain(args.target)
         result = online(model, args.target, args.upstream, args.first_seed, args.episodes, args.state)
         print("Lifetime training episodes", model.counts)
     elif args.experiment == "train":
@@ -109,7 +130,7 @@ def run(args):
     else:
         from .meta_rollout import rollout
         result = rollout(domains[0], args.target, args.upstream, args.seed, args.first_seed,
-                         args.repeats, args.episodes, args.workers, args.pairs)
+                         args.repeats, args.episodes, args.workers, args.pairs, args.index)
         for key, info in result["audit"].items():
             if key != "rows":
                 print(key, info)

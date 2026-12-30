@@ -1,0 +1,48 @@
+{
+  "target": "go",
+  "rows": [
+    {
+      "seed": 1611002,
+      "outcome": {
+        "seed": 1611002,
+        "side": 1,
+        "decisions": 59,
+        "moves_changed": 16,
+        "reward": 0.6437484929456303,
+        "win": false,
+        "plies": 296
+      },
+      "learned_windows": 3,
+      "untrained_tail": 11,
+      "updates": 596
+    },
+    {
+      "seed": 1611003,
+      "outcome": {
+        "seed": 1611003,
+        "side": 2,
+        "decisions": 76,
+        "moves_changed": 35,
+        "reward": 0.7033566257103644,
+        "win": false,
+        "plies": 350
+      },
+      "learned_windows": 4,
+      "untrained_tail": 12,
+      "updates": 604
+    }
+  ],
+  "counts": {
+    "compression": 96,
+    "go": 109,
+    "unitree": 97
+  },
+  "weights": [
+    0.6777755397664343,
+    0.003203101989783795
+  ],
+  "next_seed": {
+    "go": 1611004,
+    "unitree": 102001
+  }
+}

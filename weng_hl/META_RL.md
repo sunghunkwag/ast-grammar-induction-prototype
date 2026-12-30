@@ -1,5 +1,7 @@
 # Continual meta-reinforcement learning
 
+This page documents v1. See the [v2 guide](INDEX.md) for the finite-horizon policy, protected recall and new evaluation banks.
+
 One non-neural controller learns how to choose among unfamiliar options using only the rewards of past choices. The three adapters expose different decisions. The learner can switch domains without replacing its weights. [Read the measured results](../results/meta/README.md).
 
 ## What transfers
