@@ -56,16 +56,25 @@ void run(char** args) {
         int p = best_move(count);
         // Keep forced passes and single-move positions untouched.
         if (p && std::count_if(count.begin(), count.end(), [](int n){return n>0;}) > 1) {
-            if (deep && b.ply % stride_plies == int(seed % stride_plies)) {
+            const bool client = b.us() == side_to_rank;
+            if (client) {
+                rows(*player.tree, count, task::Counts{}, b.ply, 0);
+                if (!(std::cin >> p) || p < 0 || p >= extent || !count[p])
+                    throw std::runtime_error("invalid client move");
+            }
+            const bool sample = !side_to_rank && b.ply % stride_plies == int(seed % stride_plies);
+            if (deep && (client || sample)) {
                 // No tree or tactical memory is shared with the teacher.
                 learner::Player teacher(model, mix(seed ^ (uint64_t(b.ply + 1) << 32)));
                 task::Counts labels{};
                 deep_cost += teacher.search(b, history, deep, labels);
-                rows(*player.tree, count, labels, b.ply, best_move(labels));
-            } else if (!deep && b.us() == side_to_rank) {
-                rows(*player.tree, count, task::Counts{}, b.ply, 0);
-                if (!(std::cin >> p) || p < 0 || p >= extent || !count[p])
-                    throw std::runtime_error("invalid client move");
+                if (client) {
+                    // Only the chosen move's reward is returned after commitment.
+                    std::cout << "reward " << labels[p] << ' ' << labels[best_move(labels)]
+                              << '\n' << std::flush;
+                } else {
+                    rows(*player.tree, count, labels, b.ply, best_move(labels));
+                }
             }
         }
         if (!b.legal(p, history)) throw std::runtime_error("illegal move");

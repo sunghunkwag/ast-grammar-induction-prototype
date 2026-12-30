@@ -1,6 +1,25 @@
 # AST grammar induction prototype
 
-Can a program improve the way it invents programs? This repository uses Python abstract syntax trees (ASTs) to search for programs, learn which edits help, and test whether those edits transfer to new tasks.
+This repository tests how programs learn to search and adapt. It combines Python abstract syntax tree (AST) search with Jiayi Weng's Go and Unitree code and a non-neural controller that learns across domains.
+
+## Continual meta-reinforcement learning
+
+The same controller selects Go move rules, timing adjustments for a simulated robotic hand, and DEFLATE settings. It keeps a history of observed rewards, learns a shared strategy for exploring unfamiliar options, and saves both its weights and selected past episodes. You can restart it and continue learning in a different domain.
+
+Across six recorded transfer directions, the transferred policy earned higher mean utility than a fresh learner. Trying every option once and then choosing the best observed mean scored higher in all six. In live simulation the Go-trained controller passed 98/128 pen drops, compared with 91/128 from scratch and 104/128 for the original controller. In the reverse direction the transferred learner won 29/64 games versus 32/64 from scratch. The [results](results/meta/README.md) include matched controls and forgetting measurements.
+
+Run a complete offline comparison from the repository root with Python 3.12 and the included outcome tables.
+
+```bash
+data=results/meta/tables
+python3 UNIFIED_RSI_EXTENDED.py meta-rl benchmark \
+  "$data/go.json" "$data/unitree.json" "$data/compression.json" \
+  --repeats 16 --probes 24 --workers 4 --output /tmp/meta-benchmark.json
+```
+
+[Training, resumption and simulator instructions](weng_hl/META_RL.md) · [Shared learner](weng_hl/meta.py) · [Trained checkpoint](results/meta/learner.json)
+
+## Earlier self-editing experiment
 
 **The inventor rewrote its own editing rule, but the changes did not reliably improve its successors.** One lineage accepted a new rule in five consecutive rounds. Across 16 paired training runs, 13 pairs produced identical Go move rules.
 
@@ -16,7 +35,7 @@ The experiment combines the [grammar induction engine](UNIFIED_RSI_EXTENDED.py) 
 
 The fixed-author control uses the same proposal budget and always lets the initial random selector choose edits. Both arms can improve their target expressions. The arithmetic grammar, available features, scoring function and acceptance rule stay fixed.
 
-## Results
+## Self-editing results
 
 Each live policy played Weng's original player with colors swapped on each seed. The first two batches used different training seeds. Compare the two policies within each row.
 
@@ -32,7 +51,7 @@ A separate [Unitree replay](results/weng/pen.json) reproduced Weng's published t
 
 ## Run the checks offline
 
-From the repository root, use Python 3.12 with `WENG_ROOT` unset. These checks use the standard library. Three integration tests skip without the upstream files.
+From the repository root, use Python 3.12 with `WENG_ROOT` unset. These checks use the standard library. Seven integration tests skip without the upstream files.
 
 ```bash
 python3 UNIFIED_RSI_EXTENDED.py selftest

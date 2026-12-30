@@ -6515,7 +6515,10 @@ def build_parser():
 
     # Autopatch probes can stage this file alone in a temporary directory.
     if Path(__file__).with_name("weng_hl").is_dir():
-        from weng_hl import go, pen
+        from weng_hl import go, meta_cli, pen
+        meta_parser = sub.add_parser("meta-rl", help="Continual cross-domain meta-reinforcement learning")
+        meta_cli.add_arguments(meta_parser)
+        meta_parser.set_defaults(fn=meta_cli.run)
         go_parser = sub.add_parser("weng-go", help="Evolve move rankings with Weng's 6.3 Go player")
         go.add_arguments(go_parser)
         go_parser.set_defaults(fn=lambda args: go.run(args, sys.modules[__name__]))

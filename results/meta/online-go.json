@@ -1,0 +1,88 @@
+{
+  "target": "go",
+  "rows": [
+    {
+      "seed": 970000,
+      "outcome": {
+        "seed": 970000,
+        "side": 1,
+        "decisions": 70,
+        "moves_changed": 22,
+        "reward": 0.6486254464318154,
+        "win": true,
+        "plies": 296
+      },
+      "learned_windows": 4,
+      "untrained_tail": 6,
+      "updates": 1664
+    },
+    {
+      "seed": 970001,
+      "outcome": {
+        "seed": 970001,
+        "side": 2,
+        "decisions": 60,
+        "moves_changed": 17,
+        "reward": 0.7076395750445612,
+        "win": false,
+        "plies": 299
+      },
+      "learned_windows": 3,
+      "untrained_tail": 12,
+      "updates": 1760
+    },
+    {
+      "seed": 970002,
+      "outcome": {
+        "seed": 970002,
+        "side": 1,
+        "decisions": 78,
+        "moves_changed": 23,
+        "reward": 0.6665403993688738,
+        "win": false,
+        "plies": 329
+      },
+      "learned_windows": 4,
+      "untrained_tail": 14,
+      "updates": 1888
+    },
+    {
+      "seed": 970003,
+      "outcome": {
+        "seed": 970003,
+        "side": 2,
+        "decisions": 60,
+        "moves_changed": 17,
+        "reward": 0.6212293234056292,
+        "win": true,
+        "plies": 299
+      },
+      "learned_windows": 3,
+      "untrained_tail": 12,
+      "updates": 1984
+    }
+  ],
+  "counts": {
+    "compression": 48,
+    "go": 14
+  },
+  "weights": [
+    3.0167476722273094,
+    -0.9742799896853214,
+    0.2138315287463028,
+    0.11430858763202136,
+    0.13261939756058214,
+    0.02313572493654686,
+    0.043465720663761094,
+    -0.16230890365294975,
+    0.0016515261114581313,
+    -0.021484198825088775,
+    0.005619056376963225,
+    -0.005371991455190314,
+    -0.7681814982909918,
+    -0.04110166075225288
+  ],
+  "next_seed": {
+    "go": 970004
+  }
+}
