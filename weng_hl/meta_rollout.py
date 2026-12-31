@@ -16,6 +16,9 @@ ARMS = ("source", "scratch", "scrambled", "ucb", "greedy")
 
 
 def policy(weights, arm, seed):
+    if "programs" in weights:
+        from .successor import ProgramSession
+        return ProgramSession(weights["programs"][arm], WIDTH, HORIZON, seed)
     if arm == "cold":
         return IndexLearner().session(WIDTH, HORIZON, seed)
     if arm == "source" and "index" in weights:

@@ -2,6 +2,14 @@
 
 This repository tests how programs learn to search and adapt. It combines Python abstract syntax tree (AST) search with Jiayi Weng's Go and Unitree code and a non-neural controller that learns across domains.
 
+## Can the editor keep improving itself?
+
+**No sustained advantage over a fixed editor emerged.** Six variants tested direct teaching, inherited code, edit history and repeated validation. Across 96 recursive lineages, the 12-generation experiment accepted 794 editor changes. Mean source validation utility rose, while cross-domain utility fell from 0.65953 at generation 4 to 0.65887 at generation 12.
+
+Exhaustively evaluating 2,401 possible policies exposed a local optimum. Every single-coefficient change from the 0.65 control hurt at least one domain. Joint changes escaped it in 7 of 32 final searches for each writer. On a second evaluation bank the recursive editor scored 0.71094 against 0.71096 for the fixed writer. The extra search did not establish reliable recursive improvement.
+
+[Experiments, live comparisons and limitations](results/successor/README.md) · [Reproduction guide](weng_hl/SUCCESSORS.md) · [Editor code](weng_hl/successor.py)
+
 ## Continual meta-reinforcement learning
 
 The same controller selects Go move rules, timing adjustments for a simulated robotic hand, and DEFLATE settings. It keeps a history of observed rewards, learns a shared strategy for exploring unfamiliar options, and saves both its weights and selected past episodes. You can restart it and continue learning in a different domain.
@@ -56,7 +64,7 @@ A separate [Unitree replay](results/weng/pen.json) reproduced Weng's published t
 
 ## Run the checks offline
 
-From the repository root, use Python 3.12 with `WENG_ROOT` unset. These checks use the standard library. Seven integration tests skip without the upstream files.
+From the repository root, use Python 3.12 with `WENG_ROOT` unset. Seven integration tests skip without the upstream files. One grid check additionally requires NumPy.
 
 ```bash
 python3 UNIFIED_RSI_EXTENDED.py selftest
