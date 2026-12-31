@@ -1,0 +1,3940 @@
+{
+  "source": {
+    "domain": "unitree",
+    "sha256": "c89d9b2dd0d259d20f4076d646362b3feaa4e4a8bbcea6f542430317385757ef",
+    "actions": 12,
+    "train": 64,
+    "test": 32,
+    "first_train": 382000,
+    "first_test": 382064
+  },
+  "target": "go",
+  "first_training_seed": 81230,
+  "first_scenario": 1461000,
+  "episodes": 96,
+  "source_weights": [
+    {
+      "index": [
+        0.6850993107077863,
+        0.010237341898592243
+      ]
+    },
+    {
+      "index": [
+        0.6803280563888522,
+        0.009535672166148628
+      ]
+    },
+    {
+      "index": [
+        0.6882830971792243,
+        0.0006943000826064765
+      ]
+    },
+    {
+      "index": [
+        0.6586851462740916,
+        0.0279745305042349
+      ]
+    },
+    {
+      "index": [
+        0.5928297404677098,
+        0.059010240445208306
+      ]
+    },
+    {
+      "index": [
+        0.6384406169518647,
+        0.0017024220609610703
+      ]
+    },
+    {
+      "index": [
+        0.6005263835058454,
+        0.024045827094520456
+      ]
+    },
+    {
+      "index": [
+        0.6715042580498705,
+        0.005270710503298369
+      ]
+    },
+    {
+      "index": [
+        0.6585012021417739,
+        0.0006779324799481616
+      ]
+    },
+    {
+      "index": [
+        0.7154350589396586,
+        0.021571076391395317
+      ]
+    },
+    {
+      "index": [
+        0.6326925250839637,
+        0.0
+      ]
+    },
+    {
+      "index": [
+        0.6617032342398357,
+        0.011980703240451461
+      ]
+    },
+    {
+      "index": [
+        0.6114945301350864,
+        0.020032580404784842
+      ]
+    },
+    {
+      "index": [
+        0.6735204551428388,
+        0.005743730963638077
+      ]
+    },
+    {
+      "index": [
+        0.5950203059324184,
+        0.012488701896652275
+      ]
+    },
+    {
+      "index": [
+        0.7260023454782485,
+        0.03835104476155488
+      ]
+    }
+  ],
+  "repeat_count": 16,
+  "audit": {
+    "utility": {
+      "means": {
+        "source": 0.6627487825575802,
+        "cold": 0.6583342209692393,
+        "greedy": 0.6675106573442428
+      },
+      "paired": {
+        "cold": {
+          "wins": 10,
+          "losses": 6,
+          "ties": 0,
+          "mean_delta": 0.004414561588340797,
+          "sign_p": 0.454498291015625
+        },
+        "greedy": {
+          "wins": 7,
+          "losses": 9,
+          "ties": 0,
+          "mean_delta": -0.004761874786662616,
+          "sign_p": 0.803619384765625
+        }
+      }
+    },
+    "win_rate": {
+      "means": {
+        "source": 0.53125,
+        "cold": 0.4609375,
+        "greedy": 0.4453125
+      },
+      "paired": {
+        "cold": {
+          "wins": 9,
+          "losses": 4,
+          "ties": 3,
+          "mean_delta": 0.0703125,
+          "sign_p": 0.266845703125
+        },
+        "greedy": {
+          "wins": 7,
+          "losses": 6,
+          "ties": 3,
+          "mean_delta": 0.0859375,
+          "sign_p": 1.0
+        }
+      }
+    },
+    "rows": [
+      {
+        "source": {
+          "games": [
+            {
+              "seed": 1461000,
+              "side": 1,
+              "decisions": 59,
+              "moves_changed": 16,
+              "reward": 0.689853165467984,
+              "win": true,
+              "plies": 292
+            },
+            {
+              "seed": 1461000,
+              "side": 2,
+              "decisions": 47,
+              "moves_changed": 11,
+              "reward": 0.6369707171709766,
+              "win": true,
+              "plies": 304
+            },
+            {
+              "seed": 1461001,
+              "side": 1,
+              "decisions": 54,
+              "moves_changed": 4,
+              "reward": 0.6845548140561625,
+              "win": true,
+              "plies": 295
+            },
+            {
+              "seed": 1461001,
+              "side": 2,
+              "decisions": 64,
+              "moves_changed": 6,
+              "reward": 0.6809687832800833,
+              "win": false,
+              "plies": 307
+            },
+            {
+              "seed": 1461002,
+              "side": 1,
+              "decisions": 64,
+              "moves_changed": 17,
+              "reward": 0.6816516292713675,
+              "win": false,
+              "plies": 309
+            },
+            {
+              "seed": 1461002,
+              "side": 2,
+              "decisions": 59,
+              "moves_changed": 19,
+              "reward": 0.6932292307624621,
+              "win": true,
+              "plies": 290
+            },
+            {
+              "seed": 1461003,
+              "side": 1,
+              "decisions": 51,
+              "moves_changed": 10,
+              "reward": 0.6576065123978734,
+              "win": false,
+              "plies": 300
+            },
+            {
+              "seed": 1461003,
+              "side": 2,
+              "decisions": 76,
+              "moves_changed": 25,
+              "reward": 0.6095776753741069,
+              "win": true,
+              "plies": 320
+            }
+          ],
+          "utility": 0.6668015659726271,
+          "win_rate": 0.625
+        },
+        "cold": {
+          "games": [
+            {
+              "seed": 1461000,
+              "side": 1,
+              "decisions": 54,
+              "moves_changed": 10,
+              "reward": 0.6143781589829018,
+              "win": true,
+              "plies": 316
+            },
+            {
+              "seed": 1461000,
+              "side": 2,
+              "decisions": 54,
+              "moves_changed": 19,
+              "reward": 0.5280459489534527,
+              "win": true,
+              "plies": 281
+            },
+            {
+              "seed": 1461001,
+              "side": 1,
+              "decisions": 56,
+              "moves_changed": 15,
+              "reward": 0.6850900454549294,
+              "win": true,
+              "plies": 295
+            },
+            {
+              "seed": 1461001,
+              "side": 2,
+              "decisions": 57,
+              "moves_changed": 18,
+              "reward": 0.6455592720862201,
+              "win": true,
+              "plies": 301
+            },
+            {
+              "seed": 1461002,
+              "side": 1,
+              "decisions": 64,
+              "moves_changed": 15,
+              "reward": 0.6756031276830389,
+              "win": false,
+              "plies": 304
+            },
+            {
+              "seed": 1461002,
+              "side": 2,
+              "decisions": 55,
+              "moves_changed": 15,
+              "reward": 0.709282780256786,
+              "win": true,
+              "plies": 276
+            },
+            {
+              "seed": 1461003,
+              "side": 1,
+              "decisions": 69,
+              "moves_changed": 8,
+              "reward": 0.7212076248660463,
+              "win": false,
+              "plies": 298
+            },
+            {
+              "seed": 1461003,
+              "side": 2,
+              "decisions": 49,
+              "moves_changed": 8,
+              "reward": 0.6998383659618683,
+              "win": false,
+              "plies": 279
+            }
+          ],
+          "utility": 0.6598756655306555,
+          "win_rate": 0.625
+        },
+        "greedy": {
+          "games": [
+            {
+              "seed": 1461000,
+              "side": 1,
+              "decisions": 61,
+              "moves_changed": 15,
+              "reward": 0.6865230180015617,
+              "win": true,
+              "plies": 333
+            },
+            {
+              "seed": 1461000,
+              "side": 2,
+              "decisions": 44,
+              "moves_changed": 18,
+              "reward": 0.6493345988721232,
+              "win": false,
+              "plies": 297
+            },
+            {
+              "seed": 1461001,
+              "side": 1,
+              "decisions": 75,
+              "moves_changed": 21,
+              "reward": 0.6991362625912086,
+              "win": false,
+              "plies": 313
+            },
+            {
+              "seed": 1461001,
+              "side": 2,
+              "decisions": 51,
+              "moves_changed": 13,
+              "reward": 0.7377757554848469,
+              "win": true,
+              "plies": 310
+            },
+            {
+              "seed": 1461002,
+              "side": 1,
+              "decisions": 64,
+              "moves_changed": 16,
+              "reward": 0.6697757022230609,
+              "win": false,
+              "plies": 306
+            },
+            {
+              "seed": 1461002,
+              "side": 2,
+              "decisions": 54,
+              "moves_changed": 14,
+              "reward": 0.7845397987778701,
+              "win": false,
+              "plies": 297
+            },
+            {
+              "seed": 1461003,
+              "side": 1,
+              "decisions": 49,
+              "moves_changed": 13,
+              "reward": 0.6126706862177259,
+              "win": true,
+              "plies": 289
+            },
+            {
+              "seed": 1461003,
+              "side": 2,
+              "decisions": 69,
+              "moves_changed": 17,
+              "reward": 0.6832319258287575,
+              "win": true,
+              "plies": 330
+            }
+          ],
+          "utility": 0.6903734684996443,
+          "win_rate": 0.5
+        }
+      },
+      {
+        "source": {
+          "games": [
+            {
+              "seed": 1461004,
+              "side": 1,
+              "decisions": 56,
+              "moves_changed": 18,
+              "reward": 0.6519676287066483,
+              "win": false,
+              "plies": 290
+            },
+            {
+              "seed": 1461004,
+              "side": 2,
+              "decisions": 61,
+              "moves_changed": 14,
+              "reward": 0.6696867099310889,
+              "win": false,
+              "plies": 311
+            },
+            {
+              "seed": 1461005,
+              "side": 1,
+              "decisions": 73,
+              "moves_changed": 20,
+              "reward": 0.6365737532813437,
+              "win": false,
+              "plies": 314
+            },
+            {
+              "seed": 1461005,
+              "side": 2,
+              "decisions": 62,
+              "moves_changed": 13,
+              "reward": 0.6100828403676011,
+              "win": true,
+              "plies": 298
+            },
+            {
+              "seed": 1461006,
+              "side": 1,
+              "decisions": 54,
+              "moves_changed": 12,
+              "reward": 0.7750628628688722,
+              "win": false,
+              "plies": 276
+            },
+            {
+              "seed": 1461006,
+              "side": 2,
+              "decisions": 53,
+              "moves_changed": 14,
+              "reward": 0.7518137493702506,
+              "win": true,
+              "plies": 298
+            },
+            {
+              "seed": 1461007,
+              "side": 1,
+              "decisions": 62,
+              "moves_changed": 16,
+              "reward": 0.6416098970610208,
+              "win": false,
+              "plies": 302
+            },
+            {
+              "seed": 1461007,
+              "side": 2,
+              "decisions": 57,
+              "moves_changed": 14,
+              "reward": 0.5615113624098956,
+              "win": false,
+              "plies": 288
+            }
+          ],
+          "utility": 0.6622886004995902,
+          "win_rate": 0.25
+        },
+        "cold": {
+          "games": [
+            {
+              "seed": 1461004,
+              "side": 1,
+              "decisions": 63,
+              "moves_changed": 17,
+              "reward": 0.7001186143517424,
+              "win": true,
+              "plies": 309
+            },
+            {
+              "seed": 1461004,
+              "side": 2,
+              "decisions": 69,
+              "moves_changed": 15,
+              "reward": 0.6421245285839698,
+              "win": false,
+              "plies": 332
+            },
+            {
+              "seed": 1461005,
+              "side": 1,
+              "decisions": 86,
+              "moves_changed": 32,
+              "reward": 0.6685347327803896,
+              "win": false,
+              "plies": 357
+            },
+            {
+              "seed": 1461005,
+              "side": 2,
+              "decisions": 65,
+              "moves_changed": 21,
+              "reward": 0.6812308997773707,
+              "win": false,
+              "plies": 287
+            },
+            {
+              "seed": 1461006,
+              "side": 1,
+              "decisions": 60,
+              "moves_changed": 26,
+              "reward": 0.6342696213597957,
+              "win": true,
+              "plies": 292
+            },
+            {
+              "seed": 1461006,
+              "side": 2,
+              "decisions": 51,
+              "moves_changed": 7,
+              "reward": 0.6718830872786529,
+              "win": true,
+              "plies": 297
+            },
+            {
+              "seed": 1461007,
+              "side": 1,
+              "decisions": 57,
+              "moves_changed": 13,
+              "reward": 0.7261008413442591,
+              "win": false,
+              "plies": 317
+            },
+            {
+              "seed": 1461007,
+              "side": 2,
+              "decisions": 59,
+              "moves_changed": 16,
+              "reward": 0.6032892412274359,
+              "win": true,
+              "plies": 292
+            }
+          ],
+          "utility": 0.665943945837952,
+          "win_rate": 0.5
+        },
+        "greedy": {
+          "games": [
+            {
+              "seed": 1461004,
+              "side": 1,
+              "decisions": 61,
+              "moves_changed": 20,
+              "reward": 0.6461708594238215,
+              "win": false,
+              "plies": 315
+            },
+            {
+              "seed": 1461004,
+              "side": 2,
+              "decisions": 65,
+              "moves_changed": 20,
+              "reward": 0.7088683700276128,
+              "win": false,
+              "plies": 281
+            },
+            {
+              "seed": 1461005,
+              "side": 1,
+              "decisions": 66,
+              "moves_changed": 21,
+              "reward": 0.6189519040046854,
+              "win": false,
+              "plies": 314
+            },
+            {
+              "seed": 1461005,
+              "side": 2,
+              "decisions": 60,
+              "moves_changed": 13,
+              "reward": 0.6227302565219108,
+              "win": true,
+              "plies": 286
+            },
+            {
+              "seed": 1461006,
+              "side": 1,
+              "decisions": 58,
+              "moves_changed": 24,
+              "reward": 0.6383056941204887,
+              "win": false,
+              "plies": 294
+            },
+            {
+              "seed": 1461006,
+              "side": 2,
+              "decisions": 66,
+              "moves_changed": 18,
+              "reward": 0.6582979084849395,
+              "win": true,
+              "plies": 317
+            },
+            {
+              "seed": 1461007,
+              "side": 1,
+              "decisions": 59,
+              "moves_changed": 19,
+              "reward": 0.6357262324977921,
+              "win": false,
+              "plies": 310
+            },
+            {
+              "seed": 1461007,
+              "side": 2,
+              "decisions": 63,
+              "moves_changed": 25,
+              "reward": 0.6338950580284016,
+              "win": true,
+              "plies": 284
+            }
+          ],
+          "utility": 0.6453682853887066,
+          "win_rate": 0.375
+        }
+      },
+      {
+        "source": {
+          "games": [
+            {
+              "seed": 1461008,
+              "side": 1,
+              "decisions": 54,
+              "moves_changed": 14,
+              "reward": 0.7345866159939759,
+              "win": false,
+              "plies": 289
+            },
+            {
+              "seed": 1461008,
+              "side": 2,
+              "decisions": 59,
+              "moves_changed": 17,
+              "reward": 0.637435641658125,
+              "win": true,
+              "plies": 312
+            },
+            {
+              "seed": 1461009,
+              "side": 1,
+              "decisions": 51,
+              "moves_changed": 15,
+              "reward": 0.580357599013804,
+              "win": true,
+              "plies": 301
+            },
+            {
+              "seed": 1461009,
+              "side": 2,
+              "decisions": 47,
+              "moves_changed": 20,
+              "reward": 0.6519941909568825,
+              "win": true,
+              "plies": 291
+            },
+            {
+              "seed": 1461010,
+              "side": 1,
+              "decisions": 59,
+              "moves_changed": 21,
+              "reward": 0.6561950677961886,
+              "win": false,
+              "plies": 306
+            },
+            {
+              "seed": 1461010,
+              "side": 2,
+              "decisions": 65,
+              "moves_changed": 18,
+              "reward": 0.6629467760993455,
+              "win": true,
+              "plies": 320
+            },
+            {
+              "seed": 1461011,
+              "side": 1,
+              "decisions": 62,
+              "moves_changed": 24,
+              "reward": 0.6089294846800775,
+              "win": true,
+              "plies": 323
+            },
+            {
+              "seed": 1461011,
+              "side": 2,
+              "decisions": 61,
+              "moves_changed": 27,
+              "reward": 0.7398743371124613,
+              "win": true,
+              "plies": 314
+            }
+          ],
+          "utility": 0.6590399641638576,
+          "win_rate": 0.75
+        },
+        "cold": {
+          "games": [
+            {
+              "seed": 1461008,
+              "side": 1,
+              "decisions": 54,
+              "moves_changed": 15,
+              "reward": 0.7513937679735417,
+              "win": false,
+              "plies": 289
+            },
+            {
+              "seed": 1461008,
+              "side": 2,
+              "decisions": 58,
+              "moves_changed": 16,
+              "reward": 0.6477240192685021,
+              "win": true,
+              "plies": 286
+            },
+            {
+              "seed": 1461009,
+              "side": 1,
+              "decisions": 64,
+              "moves_changed": 10,
+              "reward": 0.6505629623967734,
+              "win": true,
+              "plies": 313
+            },
+            {
+              "seed": 1461009,
+              "side": 2,
+              "decisions": 54,
+              "moves_changed": 6,
+              "reward": 0.6805412271574509,
+              "win": false,
+              "plies": 295
+            },
+            {
+              "seed": 1461010,
+              "side": 1,
+              "decisions": 79,
+              "moves_changed": 26,
+              "reward": 0.5298719572652607,
+              "win": false,
+              "plies": 326
+            },
+            {
+              "seed": 1461010,
+              "side": 2,
+              "decisions": 60,
+              "moves_changed": 13,
+              "reward": 0.6590086473278425,
+              "win": true,
+              "plies": 306
+            },
+            {
+              "seed": 1461011,
+              "side": 1,
+              "decisions": 59,
+              "moves_changed": 24,
+              "reward": 0.5961806265550916,
+              "win": true,
+              "plies": 310
+            },
+            {
+              "seed": 1461011,
+              "side": 2,
+              "decisions": 64,
+              "moves_changed": 25,
+              "reward": 0.7119581100814157,
+              "win": false,
+              "plies": 301
+            }
+          ],
+          "utility": 0.6534051647532348,
+          "win_rate": 0.5
+        },
+        "greedy": {
+          "games": [
+            {
+              "seed": 1461008,
+              "side": 1,
+              "decisions": 59,
+              "moves_changed": 17,
+              "reward": 0.7078119328618223,
+              "win": false,
+              "plies": 301
+            },
+            {
+              "seed": 1461008,
+              "side": 2,
+              "decisions": 54,
+              "moves_changed": 20,
+              "reward": 0.6899266699799292,
+              "win": false,
+              "plies": 274
+            },
+            {
+              "seed": 1461009,
+              "side": 1,
+              "decisions": 67,
+              "moves_changed": 19,
+              "reward": 0.726377556993421,
+              "win": false,
+              "plies": 319
+            },
+            {
+              "seed": 1461009,
+              "side": 2,
+              "decisions": 62,
+              "moves_changed": 14,
+              "reward": 0.6710880816975957,
+              "win": false,
+              "plies": 318
+            },
+            {
+              "seed": 1461010,
+              "side": 1,
+              "decisions": 63,
+              "moves_changed": 23,
+              "reward": 0.6265217583776298,
+              "win": false,
+              "plies": 298
+            },
+            {
+              "seed": 1461010,
+              "side": 2,
+              "decisions": 60,
+              "moves_changed": 17,
+              "reward": 0.6320530428066313,
+              "win": false,
+              "plies": 307
+            },
+            {
+              "seed": 1461011,
+              "side": 1,
+              "decisions": 62,
+              "moves_changed": 27,
+              "reward": 0.7011733819292962,
+              "win": false,
+              "plies": 288
+            },
+            {
+              "seed": 1461011,
+              "side": 2,
+              "decisions": 65,
+              "moves_changed": 22,
+              "reward": 0.572436545612878,
+              "win": false,
+              "plies": 310
+            }
+          ],
+          "utility": 0.6659236212824005,
+          "win_rate": 0.0
+        }
+      },
+      {
+        "source": {
+          "games": [
+            {
+              "seed": 1461012,
+              "side": 1,
+              "decisions": 60,
+              "moves_changed": 7,
+              "reward": 0.7218016385043844,
+              "win": true,
+              "plies": 306
+            },
+            {
+              "seed": 1461012,
+              "side": 2,
+              "decisions": 47,
+              "moves_changed": 11,
+              "reward": 0.7663866046118253,
+              "win": false,
+              "plies": 283
+            },
+            {
+              "seed": 1461013,
+              "side": 1,
+              "decisions": 62,
+              "moves_changed": 20,
+              "reward": 0.6670777556108018,
+              "win": false,
+              "plies": 297
+            },
+            {
+              "seed": 1461013,
+              "side": 2,
+              "decisions": 62,
+              "moves_changed": 13,
+              "reward": 0.6450786599906703,
+              "win": false,
+              "plies": 313
+            },
+            {
+              "seed": 1461014,
+              "side": 1,
+              "decisions": 56,
+              "moves_changed": 14,
+              "reward": 0.6628438160458352,
+              "win": true,
+              "plies": 295
+            },
+            {
+              "seed": 1461014,
+              "side": 2,
+              "decisions": 54,
+              "moves_changed": 16,
+              "reward": 0.7190075278891478,
+              "win": true,
+              "plies": 296
+            },
+            {
+              "seed": 1461015,
+              "side": 1,
+              "decisions": 56,
+              "moves_changed": 11,
+              "reward": 0.7846392252978092,
+              "win": false,
+              "plies": 268
+            },
+            {
+              "seed": 1461015,
+              "side": 2,
+              "decisions": 51,
+              "moves_changed": 9,
+              "reward": 0.6281354915467273,
+              "win": true,
+              "plies": 276
+            }
+          ],
+          "utility": 0.6993713399371502,
+          "win_rate": 0.5
+        },
+        "cold": {
+          "games": [
+            {
+              "seed": 1461012,
+              "side": 1,
+              "decisions": 59,
+              "moves_changed": 4,
+              "reward": 0.730011882092191,
+              "win": true,
+              "plies": 300
+            },
+            {
+              "seed": 1461012,
+              "side": 2,
+              "decisions": 46,
+              "moves_changed": 10,
+              "reward": 0.6776646556498944,
+              "win": false,
+              "plies": 278
+            },
+            {
+              "seed": 1461013,
+              "side": 1,
+              "decisions": 56,
+              "moves_changed": 10,
+              "reward": 0.7125981702043503,
+              "win": true,
+              "plies": 304
+            },
+            {
+              "seed": 1461013,
+              "side": 2,
+              "decisions": 64,
+              "moves_changed": 13,
+              "reward": 0.6299792534793134,
+              "win": false,
+              "plies": 295
+            },
+            {
+              "seed": 1461014,
+              "side": 1,
+              "decisions": 68,
+              "moves_changed": 13,
+              "reward": 0.731338126430275,
+              "win": true,
+              "plies": 301
+            },
+            {
+              "seed": 1461014,
+              "side": 2,
+              "decisions": 64,
+              "moves_changed": 23,
+              "reward": 0.5400823236170856,
+              "win": true,
+              "plies": 324
+            },
+            {
+              "seed": 1461015,
+              "side": 1,
+              "decisions": 71,
+              "moves_changed": 25,
+              "reward": 0.5974517261751775,
+              "win": true,
+              "plies": 289
+            },
+            {
+              "seed": 1461015,
+              "side": 2,
+              "decisions": 61,
+              "moves_changed": 18,
+              "reward": 0.6198378005714911,
+              "win": true,
+              "plies": 296
+            }
+          ],
+          "utility": 0.6548704922774723,
+          "win_rate": 0.75
+        },
+        "greedy": {
+          "games": [
+            {
+              "seed": 1461012,
+              "side": 1,
+              "decisions": 58,
+              "moves_changed": 19,
+              "reward": 0.677123045444884,
+              "win": true,
+              "plies": 293
+            },
+            {
+              "seed": 1461012,
+              "side": 2,
+              "decisions": 42,
+              "moves_changed": 9,
+              "reward": 0.8324150548351674,
+              "win": true,
+              "plies": 270
+            },
+            {
+              "seed": 1461013,
+              "side": 1,
+              "decisions": 53,
+              "moves_changed": 19,
+              "reward": 0.6206544609322685,
+              "win": true,
+              "plies": 291
+            },
+            {
+              "seed": 1461013,
+              "side": 2,
+              "decisions": 59,
+              "moves_changed": 15,
+              "reward": 0.6642044556685317,
+              "win": false,
+              "plies": 296
+            },
+            {
+              "seed": 1461014,
+              "side": 1,
+              "decisions": 64,
+              "moves_changed": 20,
+              "reward": 0.6275305695825957,
+              "win": false,
+              "plies": 290
+            },
+            {
+              "seed": 1461014,
+              "side": 2,
+              "decisions": 67,
+              "moves_changed": 23,
+              "reward": 0.6318508172630759,
+              "win": true,
+              "plies": 296
+            },
+            {
+              "seed": 1461015,
+              "side": 1,
+              "decisions": 62,
+              "moves_changed": 20,
+              "reward": 0.6785082611720746,
+              "win": false,
+              "plies": 337
+            },
+            {
+              "seed": 1461015,
+              "side": 2,
+              "decisions": 60,
+              "moves_changed": 16,
+              "reward": 0.6054375347794798,
+              "win": true,
+              "plies": 291
+            }
+          ],
+          "utility": 0.6672155249597597,
+          "win_rate": 0.625
+        }
+      },
+      {
+        "source": {
+          "games": [
+            {
+              "seed": 1461016,
+              "side": 1,
+              "decisions": 53,
+              "moves_changed": 14,
+              "reward": 0.6270932738913442,
+              "win": false,
+              "plies": 288
+            },
+            {
+              "seed": 1461016,
+              "side": 2,
+              "decisions": 51,
+              "moves_changed": 13,
+              "reward": 0.6277506169319864,
+              "win": true,
+              "plies": 301
+            },
+            {
+              "seed": 1461017,
+              "side": 1,
+              "decisions": 63,
+              "moves_changed": 14,
+              "reward": 0.7426620870358385,
+              "win": false,
+              "plies": 301
+            },
+            {
+              "seed": 1461017,
+              "side": 2,
+              "decisions": 48,
+              "moves_changed": 10,
+              "reward": 0.6979688820095648,
+              "win": true,
+              "plies": 266
+            },
+            {
+              "seed": 1461018,
+              "side": 1,
+              "decisions": 66,
+              "moves_changed": 14,
+              "reward": 0.6389954885019906,
+              "win": false,
+              "plies": 313
+            },
+            {
+              "seed": 1461018,
+              "side": 2,
+              "decisions": 66,
+              "moves_changed": 18,
+              "reward": 0.65727304102713,
+              "win": false,
+              "plies": 313
+            },
+            {
+              "seed": 1461019,
+              "side": 1,
+              "decisions": 64,
+              "moves_changed": 18,
+              "reward": 0.687094051732052,
+              "win": false,
+              "plies": 300
+            },
+            {
+              "seed": 1461019,
+              "side": 2,
+              "decisions": 66,
+              "moves_changed": 31,
+              "reward": 0.5225318530535389,
+              "win": true,
+              "plies": 299
+            }
+          ],
+          "utility": 0.6501711617729307,
+          "win_rate": 0.375
+        },
+        "cold": {
+          "games": [
+            {
+              "seed": 1461016,
+              "side": 1,
+              "decisions": 68,
+              "moves_changed": 17,
+              "reward": 0.6322608690852068,
+              "win": false,
+              "plies": 337
+            },
+            {
+              "seed": 1461016,
+              "side": 2,
+              "decisions": 70,
+              "moves_changed": 26,
+              "reward": 0.6319707732804226,
+              "win": true,
+              "plies": 304
+            },
+            {
+              "seed": 1461017,
+              "side": 1,
+              "decisions": 70,
+              "moves_changed": 10,
+              "reward": 0.6897474925768302,
+              "win": false,
+              "plies": 286
+            },
+            {
+              "seed": 1461017,
+              "side": 2,
+              "decisions": 59,
+              "moves_changed": 23,
+              "reward": 0.7110323952598036,
+              "win": false,
+              "plies": 293
+            },
+            {
+              "seed": 1461018,
+              "side": 1,
+              "decisions": 69,
+              "moves_changed": 13,
+              "reward": 0.667174056164289,
+              "win": false,
+              "plies": 330
+            },
+            {
+              "seed": 1461018,
+              "side": 2,
+              "decisions": 73,
+              "moves_changed": 15,
+              "reward": 0.7028340022605681,
+              "win": true,
+              "plies": 313
+            },
+            {
+              "seed": 1461019,
+              "side": 1,
+              "decisions": 65,
+              "moves_changed": 34,
+              "reward": 0.5741444535589626,
+              "win": false,
+              "plies": 292
+            },
+            {
+              "seed": 1461019,
+              "side": 2,
+              "decisions": 58,
+              "moves_changed": 21,
+              "reward": 0.6618305043224889,
+              "win": true,
+              "plies": 294
+            }
+          ],
+          "utility": 0.6588743183135715,
+          "win_rate": 0.375
+        },
+        "greedy": {
+          "games": [
+            {
+              "seed": 1461016,
+              "side": 1,
+              "decisions": 59,
+              "moves_changed": 11,
+              "reward": 0.6938973226780752,
+              "win": true,
+              "plies": 283
+            },
+            {
+              "seed": 1461016,
+              "side": 2,
+              "decisions": 65,
+              "moves_changed": 18,
+              "reward": 0.6255079334752229,
+              "win": false,
+              "plies": 319
+            },
+            {
+              "seed": 1461017,
+              "side": 1,
+              "decisions": 61,
+              "moves_changed": 24,
+              "reward": 0.601538165104867,
+              "win": false,
+              "plies": 303
+            },
+            {
+              "seed": 1461017,
+              "side": 2,
+              "decisions": 56,
+              "moves_changed": 21,
+              "reward": 0.6465429255917556,
+              "win": true,
+              "plies": 276
+            },
+            {
+              "seed": 1461018,
+              "side": 1,
+              "decisions": 60,
+              "moves_changed": 16,
+              "reward": 0.6659805066998249,
+              "win": false,
+              "plies": 286
+            },
+            {
+              "seed": 1461018,
+              "side": 2,
+              "decisions": 63,
+              "moves_changed": 13,
+              "reward": 0.7342887588670228,
+              "win": true,
+              "plies": 320
+            },
+            {
+              "seed": 1461019,
+              "side": 1,
+              "decisions": 56,
+              "moves_changed": 23,
+              "reward": 0.6096277003355653,
+              "win": false,
+              "plies": 297
+            },
+            {
+              "seed": 1461019,
+              "side": 2,
+              "decisions": 69,
+              "moves_changed": 24,
+              "reward": 0.6753664994281078,
+              "win": false,
+              "plies": 331
+            }
+          ],
+          "utility": 0.6565937265225552,
+          "win_rate": 0.375
+        }
+      },
+      {
+        "source": {
+          "games": [
+            {
+              "seed": 1461020,
+              "side": 1,
+              "decisions": 57,
+              "moves_changed": 26,
+              "reward": 0.5893533963758777,
+              "win": false,
+              "plies": 283
+            },
+            {
+              "seed": 1461020,
+              "side": 2,
+              "decisions": 55,
+              "moves_changed": 12,
+              "reward": 0.6914273122418751,
+              "win": true,
+              "plies": 280
+            },
+            {
+              "seed": 1461021,
+              "side": 1,
+              "decisions": 60,
+              "moves_changed": 11,
+              "reward": 0.6408719701365151,
+              "win": false,
+              "plies": 308
+            },
+            {
+              "seed": 1461021,
+              "side": 2,
+              "decisions": 62,
+              "moves_changed": 17,
+              "reward": 0.6655800607970849,
+              "win": true,
+              "plies": 317
+            },
+            {
+              "seed": 1461022,
+              "side": 1,
+              "decisions": 55,
+              "moves_changed": 18,
+              "reward": 0.7102126348605159,
+              "win": false,
+              "plies": 278
+            },
+            {
+              "seed": 1461022,
+              "side": 2,
+              "decisions": 59,
+              "moves_changed": 16,
+              "reward": 0.6947661243096054,
+              "win": true,
+              "plies": 305
+            },
+            {
+              "seed": 1461023,
+              "side": 1,
+              "decisions": 63,
+              "moves_changed": 19,
+              "reward": 0.6478583491899899,
+              "win": true,
+              "plies": 327
+            },
+            {
+              "seed": 1461023,
+              "side": 2,
+              "decisions": 62,
+              "moves_changed": 6,
+              "reward": 0.6923447877755613,
+              "win": false,
+              "plies": 309
+            }
+          ],
+          "utility": 0.6665518294608781,
+          "win_rate": 0.5
+        },
+        "cold": {
+          "games": [
+            {
+              "seed": 1461020,
+              "side": 1,
+              "decisions": 58,
+              "moves_changed": 30,
+              "reward": 0.6357101024460556,
+              "win": false,
+              "plies": 269
+            },
+            {
+              "seed": 1461020,
+              "side": 2,
+              "decisions": 70,
+              "moves_changed": 28,
+              "reward": 0.6561462419529039,
+              "win": true,
+              "plies": 324
+            },
+            {
+              "seed": 1461021,
+              "side": 1,
+              "decisions": 50,
+              "moves_changed": 18,
+              "reward": 0.5731197112906191,
+              "win": true,
+              "plies": 287
+            },
+            {
+              "seed": 1461021,
+              "side": 2,
+              "decisions": 61,
+              "moves_changed": 15,
+              "reward": 0.6524487113849594,
+              "win": true,
+              "plies": 307
+            },
+            {
+              "seed": 1461022,
+              "side": 1,
+              "decisions": 62,
+              "moves_changed": 23,
+              "reward": 0.6282444387389962,
+              "win": false,
+              "plies": 296
+            },
+            {
+              "seed": 1461022,
+              "side": 2,
+              "decisions": 62,
+              "moves_changed": 12,
+              "reward": 0.6923933919778918,
+              "win": false,
+              "plies": 281
+            },
+            {
+              "seed": 1461023,
+              "side": 1,
+              "decisions": 59,
+              "moves_changed": 22,
+              "reward": 0.6400758152766372,
+              "win": true,
+              "plies": 308
+            },
+            {
+              "seed": 1461023,
+              "side": 2,
+              "decisions": 65,
+              "moves_changed": 13,
+              "reward": 0.6121177782666053,
+              "win": false,
+              "plies": 311
+            }
+          ],
+          "utility": 0.6362820239168335,
+          "win_rate": 0.5
+        },
+        "greedy": {
+          "games": [
+            {
+              "seed": 1461020,
+              "side": 1,
+              "decisions": 57,
+              "moves_changed": 25,
+              "reward": 0.6337062110330229,
+              "win": true,
+              "plies": 315
+            },
+            {
+              "seed": 1461020,
+              "side": 2,
+              "decisions": 60,
+              "moves_changed": 14,
+              "reward": 0.6930907631216795,
+              "win": true,
+              "plies": 317
+            },
+            {
+              "seed": 1461021,
+              "side": 1,
+              "decisions": 74,
+              "moves_changed": 20,
+              "reward": 0.6311607901333859,
+              "win": false,
+              "plies": 319
+            },
+            {
+              "seed": 1461021,
+              "side": 2,
+              "decisions": 66,
+              "moves_changed": 16,
+              "reward": 0.7772703490816752,
+              "win": true,
+              "plies": 335
+            },
+            {
+              "seed": 1461022,
+              "side": 1,
+              "decisions": 49,
+              "moves_changed": 13,
+              "reward": 0.6572660034337724,
+              "win": true,
+              "plies": 271
+            },
+            {
+              "seed": 1461022,
+              "side": 2,
+              "decisions": 58,
+              "moves_changed": 14,
+              "reward": 0.7276010144599444,
+              "win": true,
+              "plies": 284
+            },
+            {
+              "seed": 1461023,
+              "side": 1,
+              "decisions": 47,
+              "moves_changed": 13,
+              "reward": 0.6823275277455948,
+              "win": false,
+              "plies": 267
+            },
+            {
+              "seed": 1461023,
+              "side": 2,
+              "decisions": 64,
+              "moves_changed": 17,
+              "reward": 0.7135192174675308,
+              "win": true,
+              "plies": 298
+            }
+          ],
+          "utility": 0.6894927345595757,
+          "win_rate": 0.75
+        }
+      },
+      {
+        "source": {
+          "games": [
+            {
+              "seed": 1461024,
+              "side": 1,
+              "decisions": 62,
+              "moves_changed": 19,
+              "reward": 0.6930377426265345,
+              "win": true,
+              "plies": 293
+            },
+            {
+              "seed": 1461024,
+              "side": 2,
+              "decisions": 64,
+              "moves_changed": 13,
+              "reward": 0.7384772757710487,
+              "win": true,
+              "plies": 305
+            },
+            {
+              "seed": 1461025,
+              "side": 1,
+              "decisions": 74,
+              "moves_changed": 18,
+              "reward": 0.6866213504479318,
+              "win": false,
+              "plies": 314
+            },
+            {
+              "seed": 1461025,
+              "side": 2,
+              "decisions": 49,
+              "moves_changed": 22,
+              "reward": 0.5431823797478224,
+              "win": true,
+              "plies": 301
+            },
+            {
+              "seed": 1461026,
+              "side": 1,
+              "decisions": 71,
+              "moves_changed": 11,
+              "reward": 0.6489001205957542,
+              "win": true,
+              "plies": 311
+            },
+            {
+              "seed": 1461026,
+              "side": 2,
+              "decisions": 50,
+              "moves_changed": 6,
+              "reward": 0.7977263401488892,
+              "win": true,
+              "plies": 306
+            },
+            {
+              "seed": 1461027,
+              "side": 1,
+              "decisions": 57,
+              "moves_changed": 18,
+              "reward": 0.7296470806702918,
+              "win": true,
+              "plies": 277
+            },
+            {
+              "seed": 1461027,
+              "side": 2,
+              "decisions": 72,
+              "moves_changed": 9,
+              "reward": 0.6521194657946775,
+              "win": true,
+              "plies": 319
+            }
+          ],
+          "utility": 0.6862139694753687,
+          "win_rate": 0.875
+        },
+        "cold": {
+          "games": [
+            {
+              "seed": 1461024,
+              "side": 1,
+              "decisions": 60,
+              "moves_changed": 14,
+              "reward": 0.6416920028335046,
+              "win": true,
+              "plies": 305
+            },
+            {
+              "seed": 1461024,
+              "side": 2,
+              "decisions": 56,
+              "moves_changed": 17,
+              "reward": 0.6878379636192385,
+              "win": true,
+              "plies": 309
+            },
+            {
+              "seed": 1461025,
+              "side": 1,
+              "decisions": 64,
+              "moves_changed": 11,
+              "reward": 0.6850500921320529,
+              "win": false,
+              "plies": 299
+            },
+            {
+              "seed": 1461025,
+              "side": 2,
+              "decisions": 52,
+              "moves_changed": 14,
+              "reward": 0.6266396612056039,
+              "win": false,
+              "plies": 275
+            },
+            {
+              "seed": 1461026,
+              "side": 1,
+              "decisions": 69,
+              "moves_changed": 15,
+              "reward": 0.6361459792029671,
+              "win": false,
+              "plies": 305
+            },
+            {
+              "seed": 1461026,
+              "side": 2,
+              "decisions": 50,
+              "moves_changed": 6,
+              "reward": 0.7977263401488892,
+              "win": true,
+              "plies": 306
+            },
+            {
+              "seed": 1461027,
+              "side": 1,
+              "decisions": 60,
+              "moves_changed": 21,
+              "reward": 0.7201719302625089,
+              "win": true,
+              "plies": 290
+            },
+            {
+              "seed": 1461027,
+              "side": 2,
+              "decisions": 58,
+              "moves_changed": 9,
+              "reward": 0.7431486464447058,
+              "win": true,
+              "plies": 299
+            }
+          ],
+          "utility": 0.6923015769811839,
+          "win_rate": 0.625
+        },
+        "greedy": {
+          "games": [
+            {
+              "seed": 1461024,
+              "side": 1,
+              "decisions": 63,
+              "moves_changed": 19,
+              "reward": 0.5989998937114439,
+              "win": false,
+              "plies": 311
+            },
+            {
+              "seed": 1461024,
+              "side": 2,
+              "decisions": 67,
+              "moves_changed": 15,
+              "reward": 0.7292312637341553,
+              "win": false,
+              "plies": 306
+            },
+            {
+              "seed": 1461025,
+              "side": 1,
+              "decisions": 65,
+              "moves_changed": 19,
+              "reward": 0.7039498593825794,
+              "win": false,
+              "plies": 337
+            },
+            {
+              "seed": 1461025,
+              "side": 2,
+              "decisions": 57,
+              "moves_changed": 15,
+              "reward": 0.7028244206625249,
+              "win": false,
+              "plies": 294
+            },
+            {
+              "seed": 1461026,
+              "side": 1,
+              "decisions": 58,
+              "moves_changed": 15,
+              "reward": 0.7080184788604861,
+              "win": false,
+              "plies": 296
+            },
+            {
+              "seed": 1461026,
+              "side": 2,
+              "decisions": 66,
+              "moves_changed": 14,
+              "reward": 0.6305239569625689,
+              "win": true,
+              "plies": 333
+            },
+            {
+              "seed": 1461027,
+              "side": 1,
+              "decisions": 58,
+              "moves_changed": 16,
+              "reward": 0.6694204133422292,
+              "win": false,
+              "plies": 279
+            },
+            {
+              "seed": 1461027,
+              "side": 2,
+              "decisions": 51,
+              "moves_changed": 11,
+              "reward": 0.7409659437344259,
+              "win": false,
+              "plies": 261
+            }
+          ],
+          "utility": 0.6854917787988017,
+          "win_rate": 0.125
+        }
+      },
+      {
+        "source": {
+          "games": [
+            {
+              "seed": 1461028,
+              "side": 1,
+              "decisions": 61,
+              "moves_changed": 14,
+              "reward": 0.6120488693410464,
+              "win": false,
+              "plies": 296
+            },
+            {
+              "seed": 1461028,
+              "side": 2,
+              "decisions": 56,
+              "moves_changed": 14,
+              "reward": 0.6886664649412645,
+              "win": false,
+              "plies": 295
+            },
+            {
+              "seed": 1461029,
+              "side": 1,
+              "decisions": 59,
+              "moves_changed": 26,
+              "reward": 0.5567017745797654,
+              "win": true,
+              "plies": 290
+            },
+            {
+              "seed": 1461029,
+              "side": 2,
+              "decisions": 63,
+              "moves_changed": 19,
+              "reward": 0.7050746560894333,
+              "win": true,
+              "plies": 310
+            },
+            {
+              "seed": 1461030,
+              "side": 1,
+              "decisions": 42,
+              "moves_changed": 12,
+              "reward": 0.623660455348293,
+              "win": false,
+              "plies": 256
+            },
+            {
+              "seed": 1461030,
+              "side": 2,
+              "decisions": 58,
+              "moves_changed": 22,
+              "reward": 0.6839983947986794,
+              "win": true,
+              "plies": 288
+            },
+            {
+              "seed": 1461031,
+              "side": 1,
+              "decisions": 69,
+              "moves_changed": 13,
+              "reward": 0.7584485884023272,
+              "win": true,
+              "plies": 329
+            },
+            {
+              "seed": 1461031,
+              "side": 2,
+              "decisions": 62,
+              "moves_changed": 12,
+              "reward": 0.6681865514620393,
+              "win": true,
+              "plies": 308
+            }
+          ],
+          "utility": 0.6620982193703561,
+          "win_rate": 0.625
+        },
+        "cold": {
+          "games": [
+            {
+              "seed": 1461028,
+              "side": 1,
+              "decisions": 56,
+              "moves_changed": 18,
+              "reward": 0.40502386192360085,
+              "win": false,
+              "plies": 292
+            },
+            {
+              "seed": 1461028,
+              "side": 2,
+              "decisions": 50,
+              "moves_changed": 17,
+              "reward": 0.7121524002716333,
+              "win": true,
+              "plies": 292
+            },
+            {
+              "seed": 1461029,
+              "side": 1,
+              "decisions": 52,
+              "moves_changed": 16,
+              "reward": 0.65643055570365,
+              "win": true,
+              "plies": 294
+            },
+            {
+              "seed": 1461029,
+              "side": 2,
+              "decisions": 68,
+              "moves_changed": 22,
+              "reward": 0.5946274375494627,
+              "win": false,
+              "plies": 322
+            },
+            {
+              "seed": 1461030,
+              "side": 1,
+              "decisions": 74,
+              "moves_changed": 16,
+              "reward": 0.6699114645268697,
+              "win": true,
+              "plies": 335
+            },
+            {
+              "seed": 1461030,
+              "side": 2,
+              "decisions": 53,
+              "moves_changed": 10,
+              "reward": 0.7446074088834356,
+              "win": false,
+              "plies": 275
+            },
+            {
+              "seed": 1461031,
+              "side": 1,
+              "decisions": 69,
+              "moves_changed": 15,
+              "reward": 0.6699712307684895,
+              "win": false,
+              "plies": 312
+            },
+            {
+              "seed": 1461031,
+              "side": 2,
+              "decisions": 56,
+              "moves_changed": 14,
+              "reward": 0.690529153150434,
+              "win": false,
+              "plies": 305
+            }
+          ],
+          "utility": 0.642906689097197,
+          "win_rate": 0.375
+        },
+        "greedy": {
+          "games": [
+            {
+              "seed": 1461028,
+              "side": 1,
+              "decisions": 71,
+              "moves_changed": 19,
+              "reward": 0.6593115531058366,
+              "win": false,
+              "plies": 323
+            },
+            {
+              "seed": 1461028,
+              "side": 2,
+              "decisions": 55,
+              "moves_changed": 16,
+              "reward": 0.6022471669095402,
+              "win": false,
+              "plies": 285
+            },
+            {
+              "seed": 1461029,
+              "side": 1,
+              "decisions": 58,
+              "moves_changed": 21,
+              "reward": 0.6123416451146533,
+              "win": false,
+              "plies": 304
+            },
+            {
+              "seed": 1461029,
+              "side": 2,
+              "decisions": 58,
+              "moves_changed": 16,
+              "reward": 0.7286895760889031,
+              "win": true,
+              "plies": 312
+            },
+            {
+              "seed": 1461030,
+              "side": 1,
+              "decisions": 67,
+              "moves_changed": 15,
+              "reward": 0.7389630423689976,
+              "win": false,
+              "plies": 316
+            },
+            {
+              "seed": 1461030,
+              "side": 2,
+              "decisions": 51,
+              "moves_changed": 15,
+              "reward": 0.7202870682728166,
+              "win": true,
+              "plies": 313
+            },
+            {
+              "seed": 1461031,
+              "side": 1,
+              "decisions": 73,
+              "moves_changed": 15,
+              "reward": 0.7689075171287345,
+              "win": false,
+              "plies": 297
+            },
+            {
+              "seed": 1461031,
+              "side": 2,
+              "decisions": 56,
+              "moves_changed": 14,
+              "reward": 0.5811002711645196,
+              "win": true,
+              "plies": 336
+            }
+          ],
+          "utility": 0.6764809800192502,
+          "win_rate": 0.375
+        }
+      },
+      {
+        "source": {
+          "games": [
+            {
+              "seed": 1461032,
+              "side": 1,
+              "decisions": 60,
+              "moves_changed": 22,
+              "reward": 0.5430946767326013,
+              "win": false,
+              "plies": 279
+            },
+            {
+              "seed": 1461032,
+              "side": 2,
+              "decisions": 61,
+              "moves_changed": 11,
+              "reward": 0.6519125171944342,
+              "win": true,
+              "plies": 298
+            },
+            {
+              "seed": 1461033,
+              "side": 1,
+              "decisions": 61,
+              "moves_changed": 20,
+              "reward": 0.6172921935311859,
+              "win": false,
+              "plies": 312
+            },
+            {
+              "seed": 1461033,
+              "side": 2,
+              "decisions": 49,
+              "moves_changed": 7,
+              "reward": 0.6089646791991986,
+              "win": false,
+              "plies": 291
+            },
+            {
+              "seed": 1461034,
+              "side": 1,
+              "decisions": 63,
+              "moves_changed": 21,
+              "reward": 0.6339717915892288,
+              "win": false,
+              "plies": 304
+            },
+            {
+              "seed": 1461034,
+              "side": 2,
+              "decisions": 54,
+              "moves_changed": 16,
+              "reward": 0.667444828657573,
+              "win": true,
+              "plies": 294
+            },
+            {
+              "seed": 1461035,
+              "side": 1,
+              "decisions": 59,
+              "moves_changed": 8,
+              "reward": 0.716128283773486,
+              "win": false,
+              "plies": 306
+            },
+            {
+              "seed": 1461035,
+              "side": 2,
+              "decisions": 53,
+              "moves_changed": 11,
+              "reward": 0.7090722222152213,
+              "win": false,
+              "plies": 273
+            }
+          ],
+          "utility": 0.6434851491116161,
+          "win_rate": 0.25
+        },
+        "cold": {
+          "games": [
+            {
+              "seed": 1461032,
+              "side": 1,
+              "decisions": 56,
+              "moves_changed": 34,
+              "reward": 0.5786418551992913,
+              "win": false,
+              "plies": 292
+            },
+            {
+              "seed": 1461032,
+              "side": 2,
+              "decisions": 69,
+              "moves_changed": 13,
+              "reward": 0.6616424613831627,
+              "win": true,
+              "plies": 320
+            },
+            {
+              "seed": 1461033,
+              "side": 1,
+              "decisions": 58,
+              "moves_changed": 23,
+              "reward": 0.6917788755776721,
+              "win": true,
+              "plies": 276
+            },
+            {
+              "seed": 1461033,
+              "side": 2,
+              "decisions": 51,
+              "moves_changed": 11,
+              "reward": 0.6466364975544586,
+              "win": true,
+              "plies": 292
+            },
+            {
+              "seed": 1461034,
+              "side": 1,
+              "decisions": 64,
+              "moves_changed": 3,
+              "reward": 0.65789913540469,
+              "win": true,
+              "plies": 328
+            },
+            {
+              "seed": 1461034,
+              "side": 2,
+              "decisions": 66,
+              "moves_changed": 24,
+              "reward": 0.6133290072471165,
+              "win": false,
+              "plies": 321
+            },
+            {
+              "seed": 1461035,
+              "side": 1,
+              "decisions": 70,
+              "moves_changed": 19,
+              "reward": 0.7535717155498172,
+              "win": false,
+              "plies": 322
+            },
+            {
+              "seed": 1461035,
+              "side": 2,
+              "decisions": 56,
+              "moves_changed": 12,
+              "reward": 0.7392243777086656,
+              "win": true,
+              "plies": 278
+            }
+          ],
+          "utility": 0.6678404907031092,
+          "win_rate": 0.625
+        },
+        "greedy": {
+          "games": [
+            {
+              "seed": 1461032,
+              "side": 1,
+              "decisions": 71,
+              "moves_changed": 32,
+              "reward": 0.5809186324379446,
+              "win": true,
+              "plies": 293
+            },
+            {
+              "seed": 1461032,
+              "side": 2,
+              "decisions": 59,
+              "moves_changed": 14,
+              "reward": 0.5771152796881888,
+              "win": true,
+              "plies": 301
+            },
+            {
+              "seed": 1461033,
+              "side": 1,
+              "decisions": 57,
+              "moves_changed": 15,
+              "reward": 0.6341448358710531,
+              "win": false,
+              "plies": 286
+            },
+            {
+              "seed": 1461033,
+              "side": 2,
+              "decisions": 74,
+              "moves_changed": 16,
+              "reward": 0.6810666230568226,
+              "win": false,
+              "plies": 302
+            },
+            {
+              "seed": 1461034,
+              "side": 1,
+              "decisions": 55,
+              "moves_changed": 20,
+              "reward": 0.6437639605184944,
+              "win": false,
+              "plies": 294
+            },
+            {
+              "seed": 1461034,
+              "side": 2,
+              "decisions": 73,
+              "moves_changed": 29,
+              "reward": 0.6561058688986837,
+              "win": false,
+              "plies": 301
+            },
+            {
+              "seed": 1461035,
+              "side": 1,
+              "decisions": 61,
+              "moves_changed": 15,
+              "reward": 0.6582934072144365,
+              "win": false,
+              "plies": 304
+            },
+            {
+              "seed": 1461035,
+              "side": 2,
+              "decisions": 53,
+              "moves_changed": 13,
+              "reward": 0.6550736507673245,
+              "win": false,
+              "plies": 287
+            }
+          ],
+          "utility": 0.6358102823066185,
+          "win_rate": 0.25
+        }
+      },
+      {
+        "source": {
+          "games": [
+            {
+              "seed": 1461036,
+              "side": 1,
+              "decisions": 51,
+              "moves_changed": 18,
+              "reward": 0.5942870820589364,
+              "win": true,
+              "plies": 279
+            },
+            {
+              "seed": 1461036,
+              "side": 2,
+              "decisions": 56,
+              "moves_changed": 17,
+              "reward": 0.6864494023183926,
+              "win": true,
+              "plies": 266
+            },
+            {
+              "seed": 1461037,
+              "side": 1,
+              "decisions": 58,
+              "moves_changed": 10,
+              "reward": 0.7486658314583359,
+              "win": false,
+              "plies": 281
+            },
+            {
+              "seed": 1461037,
+              "side": 2,
+              "decisions": 60,
+              "moves_changed": 15,
+              "reward": 0.5969906523775516,
+              "win": true,
+              "plies": 288
+            },
+            {
+              "seed": 1461038,
+              "side": 1,
+              "decisions": 64,
+              "moves_changed": 20,
+              "reward": 0.615085755529922,
+              "win": false,
+              "plies": 298
+            },
+            {
+              "seed": 1461038,
+              "side": 2,
+              "decisions": 61,
+              "moves_changed": 31,
+              "reward": 0.5297261672835218,
+              "win": false,
+              "plies": 281
+            },
+            {
+              "seed": 1461039,
+              "side": 1,
+              "decisions": 42,
+              "moves_changed": 10,
+              "reward": 0.5704509922452919,
+              "win": true,
+              "plies": 287
+            },
+            {
+              "seed": 1461039,
+              "side": 2,
+              "decisions": 69,
+              "moves_changed": 21,
+              "reward": 0.7708626867207816,
+              "win": false,
+              "plies": 331
+            }
+          ],
+          "utility": 0.6390648212490917,
+          "win_rate": 0.5
+        },
+        "cold": {
+          "games": [
+            {
+              "seed": 1461036,
+              "side": 1,
+              "decisions": 57,
+              "moves_changed": 16,
+              "reward": 0.6436220333797399,
+              "win": true,
+              "plies": 301
+            },
+            {
+              "seed": 1461036,
+              "side": 2,
+              "decisions": 63,
+              "moves_changed": 26,
+              "reward": 0.7021863327751939,
+              "win": true,
+              "plies": 275
+            },
+            {
+              "seed": 1461037,
+              "side": 1,
+              "decisions": 58,
+              "moves_changed": 13,
+              "reward": 0.7765104150759624,
+              "win": false,
+              "plies": 284
+            },
+            {
+              "seed": 1461037,
+              "side": 2,
+              "decisions": 55,
+              "moves_changed": 19,
+              "reward": 0.6742232325024101,
+              "win": true,
+              "plies": 292
+            },
+            {
+              "seed": 1461038,
+              "side": 1,
+              "decisions": 56,
+              "moves_changed": 18,
+              "reward": 0.6241122676762121,
+              "win": false,
+              "plies": 287
+            },
+            {
+              "seed": 1461038,
+              "side": 2,
+              "decisions": 63,
+              "moves_changed": 9,
+              "reward": 0.6335257177133816,
+              "win": true,
+              "plies": 299
+            },
+            {
+              "seed": 1461039,
+              "side": 1,
+              "decisions": 56,
+              "moves_changed": 17,
+              "reward": 0.6555196959750736,
+              "win": true,
+              "plies": 326
+            },
+            {
+              "seed": 1461039,
+              "side": 2,
+              "decisions": 58,
+              "moves_changed": 20,
+              "reward": 0.610615838050279,
+              "win": true,
+              "plies": 292
+            }
+          ],
+          "utility": 0.6650394416435316,
+          "win_rate": 0.75
+        },
+        "greedy": {
+          "games": [
+            {
+              "seed": 1461036,
+              "side": 1,
+              "decisions": 62,
+              "moves_changed": 16,
+              "reward": 0.5566462394648864,
+              "win": false,
+              "plies": 318
+            },
+            {
+              "seed": 1461036,
+              "side": 2,
+              "decisions": 63,
+              "moves_changed": 22,
+              "reward": 0.639029633114467,
+              "win": false,
+              "plies": 303
+            },
+            {
+              "seed": 1461037,
+              "side": 1,
+              "decisions": 52,
+              "moves_changed": 11,
+              "reward": 0.7164332421289111,
+              "win": true,
+              "plies": 278
+            },
+            {
+              "seed": 1461037,
+              "side": 2,
+              "decisions": 63,
+              "moves_changed": 19,
+              "reward": 0.7269556864642418,
+              "win": true,
+              "plies": 346
+            },
+            {
+              "seed": 1461038,
+              "side": 1,
+              "decisions": 60,
+              "moves_changed": 22,
+              "reward": 0.7031364743707044,
+              "win": true,
+              "plies": 293
+            },
+            {
+              "seed": 1461038,
+              "side": 2,
+              "decisions": 65,
+              "moves_changed": 18,
+              "reward": 0.6260184394131212,
+              "win": true,
+              "plies": 318
+            },
+            {
+              "seed": 1461039,
+              "side": 1,
+              "decisions": 44,
+              "moves_changed": 12,
+              "reward": 0.657052103144713,
+              "win": true,
+              "plies": 307
+            },
+            {
+              "seed": 1461039,
+              "side": 2,
+              "decisions": 58,
+              "moves_changed": 13,
+              "reward": 0.7333580190143469,
+              "win": false,
+              "plies": 291
+            }
+          ],
+          "utility": 0.669828729639424,
+          "win_rate": 0.625
+        }
+      },
+      {
+        "source": {
+          "games": [
+            {
+              "seed": 1461040,
+              "side": 1,
+              "decisions": 54,
+              "moves_changed": 24,
+              "reward": 0.653653902295125,
+              "win": true,
+              "plies": 282
+            },
+            {
+              "seed": 1461040,
+              "side": 2,
+              "decisions": 60,
+              "moves_changed": 13,
+              "reward": 0.6508884924001282,
+              "win": false,
+              "plies": 293
+            },
+            {
+              "seed": 1461041,
+              "side": 1,
+              "decisions": 66,
+              "moves_changed": 26,
+              "reward": 0.6465748267046066,
+              "win": true,
+              "plies": 288
+            },
+            {
+              "seed": 1461041,
+              "side": 2,
+              "decisions": 67,
+              "moves_changed": 26,
+              "reward": 0.6030647645362853,
+              "win": false,
+              "plies": 301
+            },
+            {
+              "seed": 1461042,
+              "side": 1,
+              "decisions": 56,
+              "moves_changed": 15,
+              "reward": 0.666617864179989,
+              "win": true,
+              "plies": 305
+            },
+            {
+              "seed": 1461042,
+              "side": 2,
+              "decisions": 61,
+              "moves_changed": 15,
+              "reward": 0.70630264487032,
+              "win": true,
+              "plies": 276
+            },
+            {
+              "seed": 1461043,
+              "side": 1,
+              "decisions": 71,
+              "moves_changed": 26,
+              "reward": 0.6588402683532609,
+              "win": false,
+              "plies": 345
+            },
+            {
+              "seed": 1461043,
+              "side": 2,
+              "decisions": 57,
+              "moves_changed": 16,
+              "reward": 0.7146010801959992,
+              "win": false,
+              "plies": 302
+            }
+          ],
+          "utility": 0.6625679804419643,
+          "win_rate": 0.5
+        },
+        "cold": {
+          "games": [
+            {
+              "seed": 1461040,
+              "side": 1,
+              "decisions": 43,
+              "moves_changed": 3,
+              "reward": 0.6513866368924648,
+              "win": true,
+              "plies": 278
+            },
+            {
+              "seed": 1461040,
+              "side": 2,
+              "decisions": 74,
+              "moves_changed": 15,
+              "reward": 0.7348760766278379,
+              "win": true,
+              "plies": 319
+            },
+            {
+              "seed": 1461041,
+              "side": 1,
+              "decisions": 71,
+              "moves_changed": 26,
+              "reward": 0.6337903815591515,
+              "win": false,
+              "plies": 300
+            },
+            {
+              "seed": 1461041,
+              "side": 2,
+              "decisions": 74,
+              "moves_changed": 17,
+              "reward": 0.6430310107260744,
+              "win": false,
+              "plies": 314
+            },
+            {
+              "seed": 1461042,
+              "side": 1,
+              "decisions": 56,
+              "moves_changed": 11,
+              "reward": 0.6445926329637099,
+              "win": false,
+              "plies": 276
+            },
+            {
+              "seed": 1461042,
+              "side": 2,
+              "decisions": 61,
+              "moves_changed": 23,
+              "reward": 0.6880299663536128,
+              "win": false,
+              "plies": 282
+            },
+            {
+              "seed": 1461043,
+              "side": 1,
+              "decisions": 57,
+              "moves_changed": 21,
+              "reward": 0.5519684424702193,
+              "win": false,
+              "plies": 296
+            },
+            {
+              "seed": 1461043,
+              "side": 2,
+              "decisions": 54,
+              "moves_changed": 13,
+              "reward": 0.6387662176551285,
+              "win": true,
+              "plies": 339
+            }
+          ],
+          "utility": 0.6483051706560249,
+          "win_rate": 0.375
+        },
+        "greedy": {
+          "games": [
+            {
+              "seed": 1461040,
+              "side": 1,
+              "decisions": 60,
+              "moves_changed": 10,
+              "reward": 0.754245125452023,
+              "win": false,
+              "plies": 314
+            },
+            {
+              "seed": 1461040,
+              "side": 2,
+              "decisions": 52,
+              "moves_changed": 10,
+              "reward": 0.7320792599970019,
+              "win": true,
+              "plies": 291
+            },
+            {
+              "seed": 1461041,
+              "side": 1,
+              "decisions": 52,
+              "moves_changed": 12,
+              "reward": 0.7226801160057653,
+              "win": true,
+              "plies": 267
+            },
+            {
+              "seed": 1461041,
+              "side": 2,
+              "decisions": 57,
+              "moves_changed": 22,
+              "reward": 0.6270595644202381,
+              "win": true,
+              "plies": 317
+            },
+            {
+              "seed": 1461042,
+              "side": 1,
+              "decisions": 61,
+              "moves_changed": 14,
+              "reward": 0.5694236483255029,
+              "win": false,
+              "plies": 292
+            },
+            {
+              "seed": 1461042,
+              "side": 2,
+              "decisions": 59,
+              "moves_changed": 19,
+              "reward": 0.6690970665874381,
+              "win": true,
+              "plies": 321
+            },
+            {
+              "seed": 1461043,
+              "side": 1,
+              "decisions": 49,
+              "moves_changed": 19,
+              "reward": 0.6896666621243133,
+              "win": true,
+              "plies": 259
+            },
+            {
+              "seed": 1461043,
+              "side": 2,
+              "decisions": 50,
+              "moves_changed": 15,
+              "reward": 0.7041410499734287,
+              "win": true,
+              "plies": 305
+            }
+          ],
+          "utility": 0.6835490616107139,
+          "win_rate": 0.75
+        }
+      },
+      {
+        "source": {
+          "games": [
+            {
+              "seed": 1461044,
+              "side": 1,
+              "decisions": 46,
+              "moves_changed": 19,
+              "reward": 0.6532972636007569,
+              "win": true,
+              "plies": 311
+            },
+            {
+              "seed": 1461044,
+              "side": 2,
+              "decisions": 62,
+              "moves_changed": 14,
+              "reward": 0.6166727677983922,
+              "win": true,
+              "plies": 267
+            },
+            {
+              "seed": 1461045,
+              "side": 1,
+              "decisions": 65,
+              "moves_changed": 16,
+              "reward": 0.7288692038819787,
+              "win": false,
+              "plies": 293
+            },
+            {
+              "seed": 1461045,
+              "side": 2,
+              "decisions": 57,
+              "moves_changed": 18,
+              "reward": 0.7026317520085235,
+              "win": true,
+              "plies": 288
+            },
+            {
+              "seed": 1461046,
+              "side": 1,
+              "decisions": 49,
+              "moves_changed": 7,
+              "reward": 0.6834686619070623,
+              "win": false,
+              "plies": 272
+            },
+            {
+              "seed": 1461046,
+              "side": 2,
+              "decisions": 76,
+              "moves_changed": 15,
+              "reward": 0.612957086910923,
+              "win": true,
+              "plies": 307
+            },
+            {
+              "seed": 1461047,
+              "side": 1,
+              "decisions": 66,
+              "moves_changed": 24,
+              "reward": 0.6386973474960388,
+              "win": false,
+              "plies": 278
+            },
+            {
+              "seed": 1461047,
+              "side": 2,
+              "decisions": 59,
+              "moves_changed": 17,
+              "reward": 0.62090091351575,
+              "win": false,
+              "plies": 296
+            }
+          ],
+          "utility": 0.6571868746399282,
+          "win_rate": 0.5
+        },
+        "cold": {
+          "games": [
+            {
+              "seed": 1461044,
+              "side": 1,
+              "decisions": 63,
+              "moves_changed": 14,
+              "reward": 0.6421857341247006,
+              "win": true,
+              "plies": 308
+            },
+            {
+              "seed": 1461044,
+              "side": 2,
+              "decisions": 53,
+              "moves_changed": 15,
+              "reward": 0.5986784483567912,
+              "win": false,
+              "plies": 299
+            },
+            {
+              "seed": 1461045,
+              "side": 1,
+              "decisions": 59,
+              "moves_changed": 12,
+              "reward": 0.7302437527564236,
+              "win": false,
+              "plies": 284
+            },
+            {
+              "seed": 1461045,
+              "side": 2,
+              "decisions": 75,
+              "moves_changed": 18,
+              "reward": 0.7466210379475546,
+              "win": false,
+              "plies": 355
+            },
+            {
+              "seed": 1461046,
+              "side": 1,
+              "decisions": 56,
+              "moves_changed": 10,
+              "reward": 0.7081951085037212,
+              "win": true,
+              "plies": 263
+            },
+            {
+              "seed": 1461046,
+              "side": 2,
+              "decisions": 69,
+              "moves_changed": 17,
+              "reward": 0.7217361113622132,
+              "win": false,
+              "plies": 289
+            },
+            {
+              "seed": 1461047,
+              "side": 1,
+              "decisions": 57,
+              "moves_changed": 20,
+              "reward": 0.614582578750416,
+              "win": false,
+              "plies": 298
+            },
+            {
+              "seed": 1461047,
+              "side": 2,
+              "decisions": 70,
+              "moves_changed": 30,
+              "reward": 0.607671870655388,
+              "win": true,
+              "plies": 329
+            }
+          ],
+          "utility": 0.6712393303071511,
+          "win_rate": 0.375
+        },
+        "greedy": {
+          "games": [
+            {
+              "seed": 1461044,
+              "side": 1,
+              "decisions": 60,
+              "moves_changed": 16,
+              "reward": 0.6173917161352688,
+              "win": false,
+              "plies": 281
+            },
+            {
+              "seed": 1461044,
+              "side": 2,
+              "decisions": 64,
+              "moves_changed": 15,
+              "reward": 0.6301223307956296,
+              "win": false,
+              "plies": 299
+            },
+            {
+              "seed": 1461045,
+              "side": 1,
+              "decisions": 52,
+              "moves_changed": 16,
+              "reward": 0.7841910386354158,
+              "win": false,
+              "plies": 308
+            },
+            {
+              "seed": 1461045,
+              "side": 2,
+              "decisions": 59,
+              "moves_changed": 24,
+              "reward": 0.6168051390757386,
+              "win": true,
+              "plies": 286
+            },
+            {
+              "seed": 1461046,
+              "side": 1,
+              "decisions": 63,
+              "moves_changed": 22,
+              "reward": 0.6438124890877452,
+              "win": false,
+              "plies": 312
+            },
+            {
+              "seed": 1461046,
+              "side": 2,
+              "decisions": 59,
+              "moves_changed": 18,
+              "reward": 0.647203350130816,
+              "win": true,
+              "plies": 294
+            },
+            {
+              "seed": 1461047,
+              "side": 1,
+              "decisions": 65,
+              "moves_changed": 19,
+              "reward": 0.6667220622387966,
+              "win": false,
+              "plies": 301
+            },
+            {
+              "seed": 1461047,
+              "side": 2,
+              "decisions": 74,
+              "moves_changed": 22,
+              "reward": 0.6051674225383895,
+              "win": true,
+              "plies": 340
+            }
+          ],
+          "utility": 0.6514269435797251,
+          "win_rate": 0.375
+        }
+      },
+      {
+        "source": {
+          "games": [
+            {
+              "seed": 1461048,
+              "side": 1,
+              "decisions": 63,
+              "moves_changed": 23,
+              "reward": 0.6907839174945627,
+              "win": true,
+              "plies": 333
+            },
+            {
+              "seed": 1461048,
+              "side": 2,
+              "decisions": 56,
+              "moves_changed": 20,
+              "reward": 0.5682427621234513,
+              "win": true,
+              "plies": 295
+            },
+            {
+              "seed": 1461049,
+              "side": 1,
+              "decisions": 52,
+              "moves_changed": 16,
+              "reward": 0.6812987907990892,
+              "win": true,
+              "plies": 311
+            },
+            {
+              "seed": 1461049,
+              "side": 2,
+              "decisions": 54,
+              "moves_changed": 13,
+              "reward": 0.6433851668478963,
+              "win": false,
+              "plies": 295
+            },
+            {
+              "seed": 1461050,
+              "side": 1,
+              "decisions": 57,
+              "moves_changed": 5,
+              "reward": 0.6573437267143089,
+              "win": true,
+              "plies": 290
+            },
+            {
+              "seed": 1461050,
+              "side": 2,
+              "decisions": 62,
+              "moves_changed": 12,
+              "reward": 0.7098034017452335,
+              "win": true,
+              "plies": 303
+            },
+            {
+              "seed": 1461051,
+              "side": 1,
+              "decisions": 58,
+              "moves_changed": 14,
+              "reward": 0.6834519739756587,
+              "win": false,
+              "plies": 302
+            },
+            {
+              "seed": 1461051,
+              "side": 2,
+              "decisions": 51,
+              "moves_changed": 13,
+              "reward": 0.7190837523595409,
+              "win": false,
+              "plies": 317
+            }
+          ],
+          "utility": 0.6691741865074676,
+          "win_rate": 0.625
+        },
+        "cold": {
+          "games": [
+            {
+              "seed": 1461048,
+              "side": 1,
+              "decisions": 67,
+              "moves_changed": 33,
+              "reward": 0.6388504667968556,
+              "win": false,
+              "plies": 322
+            },
+            {
+              "seed": 1461048,
+              "side": 2,
+              "decisions": 64,
+              "moves_changed": 26,
+              "reward": 0.5551730166302546,
+              "win": false,
+              "plies": 323
+            },
+            {
+              "seed": 1461049,
+              "side": 1,
+              "decisions": 70,
+              "moves_changed": 18,
+              "reward": 0.6131944709072539,
+              "win": false,
+              "plies": 309
+            },
+            {
+              "seed": 1461049,
+              "side": 2,
+              "decisions": 66,
+              "moves_changed": 8,
+              "reward": 0.651797802036609,
+              "win": false,
+              "plies": 307
+            },
+            {
+              "seed": 1461050,
+              "side": 1,
+              "decisions": 54,
+              "moves_changed": 12,
+              "reward": 0.6134177710242386,
+              "win": false,
+              "plies": 276
+            },
+            {
+              "seed": 1461050,
+              "side": 2,
+              "decisions": 58,
+              "moves_changed": 12,
+              "reward": 0.791019126019447,
+              "win": true,
+              "plies": 317
+            },
+            {
+              "seed": 1461051,
+              "side": 1,
+              "decisions": 54,
+              "moves_changed": 17,
+              "reward": 0.6406025104180555,
+              "win": false,
+              "plies": 301
+            },
+            {
+              "seed": 1461051,
+              "side": 2,
+              "decisions": 50,
+              "moves_changed": 10,
+              "reward": 0.70297914112689,
+              "win": true,
+              "plies": 298
+            }
+          ],
+          "utility": 0.6508792881199505,
+          "win_rate": 0.25
+        },
+        "greedy": {
+          "games": [
+            {
+              "seed": 1461048,
+              "side": 1,
+              "decisions": 68,
+              "moves_changed": 29,
+              "reward": 0.6282744727172233,
+              "win": false,
+              "plies": 325
+            },
+            {
+              "seed": 1461048,
+              "side": 2,
+              "decisions": 58,
+              "moves_changed": 20,
+              "reward": 0.6078957140744008,
+              "win": true,
+              "plies": 295
+            },
+            {
+              "seed": 1461049,
+              "side": 1,
+              "decisions": 64,
+              "moves_changed": 15,
+              "reward": 0.7267118180067375,
+              "win": false,
+              "plies": 303
+            },
+            {
+              "seed": 1461049,
+              "side": 2,
+              "decisions": 69,
+              "moves_changed": 21,
+              "reward": 0.6208236672297656,
+              "win": true,
+              "plies": 294
+            },
+            {
+              "seed": 1461050,
+              "side": 1,
+              "decisions": 70,
+              "moves_changed": 12,
+              "reward": 0.7193854083653356,
+              "win": false,
+              "plies": 328
+            },
+            {
+              "seed": 1461050,
+              "side": 2,
+              "decisions": 66,
+              "moves_changed": 11,
+              "reward": 0.7104170634182407,
+              "win": false,
+              "plies": 281
+            },
+            {
+              "seed": 1461051,
+              "side": 1,
+              "decisions": 60,
+              "moves_changed": 13,
+              "reward": 0.6964073438625165,
+              "win": true,
+              "plies": 296
+            },
+            {
+              "seed": 1461051,
+              "side": 2,
+              "decisions": 56,
+              "moves_changed": 14,
+              "reward": 0.6923641583778412,
+              "win": false,
+              "plies": 281
+            }
+          ],
+          "utility": 0.6752849557565076,
+          "win_rate": 0.375
+        }
+      },
+      {
+        "source": {
+          "games": [
+            {
+              "seed": 1461052,
+              "side": 1,
+              "decisions": 65,
+              "moves_changed": 20,
+              "reward": 0.601513876548315,
+              "win": true,
+              "plies": 316
+            },
+            {
+              "seed": 1461052,
+              "side": 2,
+              "decisions": 55,
+              "moves_changed": 17,
+              "reward": 0.5575088099841334,
+              "win": false,
+              "plies": 279
+            },
+            {
+              "seed": 1461053,
+              "side": 1,
+              "decisions": 43,
+              "moves_changed": 12,
+              "reward": 0.7137555294402752,
+              "win": false,
+              "plies": 266
+            },
+            {
+              "seed": 1461053,
+              "side": 2,
+              "decisions": 59,
+              "moves_changed": 17,
+              "reward": 0.5805887395313268,
+              "win": true,
+              "plies": 305
+            },
+            {
+              "seed": 1461054,
+              "side": 1,
+              "decisions": 61,
+              "moves_changed": 9,
+              "reward": 0.7711917722610978,
+              "win": false,
+              "plies": 313
+            },
+            {
+              "seed": 1461054,
+              "side": 2,
+              "decisions": 65,
+              "moves_changed": 16,
+              "reward": 0.6498458032667817,
+              "win": true,
+              "plies": 296
+            },
+            {
+              "seed": 1461055,
+              "side": 1,
+              "decisions": 66,
+              "moves_changed": 20,
+              "reward": 0.6311113754178288,
+              "win": true,
+              "plies": 342
+            },
+            {
+              "seed": 1461055,
+              "side": 2,
+              "decisions": 54,
+              "moves_changed": 6,
+              "reward": 0.699171654230706,
+              "win": false,
+              "plies": 306
+            }
+          ],
+          "utility": 0.6505859450850581,
+          "win_rate": 0.5
+        },
+        "cold": {
+          "games": [
+            {
+              "seed": 1461052,
+              "side": 1,
+              "decisions": 64,
+              "moves_changed": 14,
+              "reward": 0.7179725098144557,
+              "win": true,
+              "plies": 296
+            },
+            {
+              "seed": 1461052,
+              "side": 2,
+              "decisions": 45,
+              "moves_changed": 13,
+              "reward": 0.6762317259672562,
+              "win": false,
+              "plies": 257
+            },
+            {
+              "seed": 1461053,
+              "side": 1,
+              "decisions": 70,
+              "moves_changed": 16,
+              "reward": 0.5919982536318432,
+              "win": false,
+              "plies": 301
+            },
+            {
+              "seed": 1461053,
+              "side": 2,
+              "decisions": 66,
+              "moves_changed": 17,
+              "reward": 0.5898660516383019,
+              "win": false,
+              "plies": 301
+            },
+            {
+              "seed": 1461054,
+              "side": 1,
+              "decisions": 58,
+              "moves_changed": 19,
+              "reward": 0.6449077027856472,
+              "win": false,
+              "plies": 289
+            },
+            {
+              "seed": 1461054,
+              "side": 2,
+              "decisions": 53,
+              "moves_changed": 16,
+              "reward": 0.626046351295113,
+              "win": true,
+              "plies": 290
+            },
+            {
+              "seed": 1461055,
+              "side": 1,
+              "decisions": 61,
+              "moves_changed": 23,
+              "reward": 0.6405596848434404,
+              "win": false,
+              "plies": 319
+            },
+            {
+              "seed": 1461055,
+              "side": 2,
+              "decisions": 58,
+              "moves_changed": 20,
+              "reward": 0.6680675052162628,
+              "win": true,
+              "plies": 308
+            }
+          ],
+          "utility": 0.64445622314904,
+          "win_rate": 0.375
+        },
+        "greedy": {
+          "games": [
+            {
+              "seed": 1461052,
+              "side": 1,
+              "decisions": 63,
+              "moves_changed": 15,
+              "reward": 0.6158070407092379,
+              "win": true,
+              "plies": 345
+            },
+            {
+              "seed": 1461052,
+              "side": 2,
+              "decisions": 61,
+              "moves_changed": 23,
+              "reward": 0.6643763778273191,
+              "win": false,
+              "plies": 293
+            },
+            {
+              "seed": 1461053,
+              "side": 1,
+              "decisions": 48,
+              "moves_changed": 8,
+              "reward": 0.6951918277320259,
+              "win": true,
+              "plies": 269
+            },
+            {
+              "seed": 1461053,
+              "side": 2,
+              "decisions": 57,
+              "moves_changed": 25,
+              "reward": 0.6677678728469548,
+              "win": false,
+              "plies": 297
+            },
+            {
+              "seed": 1461054,
+              "side": 1,
+              "decisions": 64,
+              "moves_changed": 16,
+              "reward": 0.5895118665506907,
+              "win": true,
+              "plies": 330
+            },
+            {
+              "seed": 1461054,
+              "side": 2,
+              "decisions": 58,
+              "moves_changed": 13,
+              "reward": 0.7687506768115675,
+              "win": true,
+              "plies": 270
+            },
+            {
+              "seed": 1461055,
+              "side": 1,
+              "decisions": 69,
+              "moves_changed": 22,
+              "reward": 0.6726059505494509,
+              "win": true,
+              "plies": 305
+            },
+            {
+              "seed": 1461055,
+              "side": 2,
+              "decisions": 56,
+              "moves_changed": 26,
+              "reward": 0.6774683427206762,
+              "win": false,
+              "plies": 303
+            }
+          ],
+          "utility": 0.6689349944684904,
+          "win_rate": 0.625
+        }
+      },
+      {
+        "source": {
+          "games": [
+            {
+              "seed": 1461056,
+              "side": 1,
+              "decisions": 63,
+              "moves_changed": 14,
+              "reward": 0.7199176990170335,
+              "win": false,
+              "plies": 308
+            },
+            {
+              "seed": 1461056,
+              "side": 2,
+              "decisions": 55,
+              "moves_changed": 10,
+              "reward": 0.6441892465846351,
+              "win": true,
+              "plies": 331
+            },
+            {
+              "seed": 1461057,
+              "side": 1,
+              "decisions": 63,
+              "moves_changed": 17,
+              "reward": 0.7240824798000828,
+              "win": false,
+              "plies": 297
+            },
+            {
+              "seed": 1461057,
+              "side": 2,
+              "decisions": 60,
+              "moves_changed": 19,
+              "reward": 0.7082479689538719,
+              "win": false,
+              "plies": 295
+            },
+            {
+              "seed": 1461058,
+              "side": 1,
+              "decisions": 63,
+              "moves_changed": 10,
+              "reward": 0.6245114780344806,
+              "win": false,
+              "plies": 296
+            },
+            {
+              "seed": 1461058,
+              "side": 2,
+              "decisions": 58,
+              "moves_changed": 24,
+              "reward": 0.6149817088205108,
+              "win": false,
+              "plies": 307
+            },
+            {
+              "seed": 1461059,
+              "side": 1,
+              "decisions": 58,
+              "moves_changed": 16,
+              "reward": 0.6426914571811182,
+              "win": true,
+              "plies": 269
+            },
+            {
+              "seed": 1461059,
+              "side": 2,
+              "decisions": 67,
+              "moves_changed": 14,
+              "reward": 0.6407733332872639,
+              "win": true,
+              "plies": 304
+            }
+          ],
+          "utility": 0.6649244214598746,
+          "win_rate": 0.375
+        },
+        "cold": {
+          "games": [
+            {
+              "seed": 1461056,
+              "side": 1,
+              "decisions": 69,
+              "moves_changed": 20,
+              "reward": 0.6749498622631072,
+              "win": false,
+              "plies": 333
+            },
+            {
+              "seed": 1461056,
+              "side": 2,
+              "decisions": 54,
+              "moves_changed": 16,
+              "reward": 0.7096327203935068,
+              "win": true,
+              "plies": 293
+            },
+            {
+              "seed": 1461057,
+              "side": 1,
+              "decisions": 63,
+              "moves_changed": 14,
+              "reward": 0.7338033697848171,
+              "win": true,
+              "plies": 292
+            },
+            {
+              "seed": 1461057,
+              "side": 2,
+              "decisions": 60,
+              "moves_changed": 19,
+              "reward": 0.7082479689538719,
+              "win": false,
+              "plies": 295
+            },
+            {
+              "seed": 1461058,
+              "side": 1,
+              "decisions": 66,
+              "moves_changed": 21,
+              "reward": 0.6550517464659277,
+              "win": false,
+              "plies": 303
+            },
+            {
+              "seed": 1461058,
+              "side": 2,
+              "decisions": 56,
+              "moves_changed": 19,
+              "reward": 0.6680202657826675,
+              "win": false,
+              "plies": 301
+            },
+            {
+              "seed": 1461059,
+              "side": 1,
+              "decisions": 73,
+              "moves_changed": 28,
+              "reward": 0.5357411895453384,
+              "win": false,
+              "plies": 302
+            },
+            {
+              "seed": 1461059,
+              "side": 2,
+              "decisions": 63,
+              "moves_changed": 15,
+              "reward": 0.6293983442648476,
+              "win": false,
+              "plies": 323
+            }
+          ],
+          "utility": 0.6643556834317605,
+          "win_rate": 0.25
+        },
+        "greedy": {
+          "games": [
+            {
+              "seed": 1461056,
+              "side": 1,
+              "decisions": 59,
+              "moves_changed": 11,
+              "reward": 0.6209219688018317,
+              "win": true,
+              "plies": 378
+            },
+            {
+              "seed": 1461056,
+              "side": 2,
+              "decisions": 53,
+              "moves_changed": 9,
+              "reward": 0.6102883718988603,
+              "win": false,
+              "plies": 291
+            },
+            {
+              "seed": 1461057,
+              "side": 1,
+              "decisions": 65,
+              "moves_changed": 30,
+              "reward": 0.6477583142030034,
+              "win": false,
+              "plies": 302
+            },
+            {
+              "seed": 1461057,
+              "side": 2,
+              "decisions": 69,
+              "moves_changed": 23,
+              "reward": 0.6790849810549368,
+              "win": false,
+              "plies": 295
+            },
+            {
+              "seed": 1461058,
+              "side": 1,
+              "decisions": 55,
+              "moves_changed": 20,
+              "reward": 0.7448797805499592,
+              "win": true,
+              "plies": 287
+            },
+            {
+              "seed": 1461058,
+              "side": 2,
+              "decisions": 71,
+              "moves_changed": 22,
+              "reward": 0.6011483821812068,
+              "win": false,
+              "plies": 307
+            },
+            {
+              "seed": 1461059,
+              "side": 1,
+              "decisions": 60,
+              "moves_changed": 11,
+              "reward": 0.6662215050490452,
+              "win": true,
+              "plies": 308
+            },
+            {
+              "seed": 1461059,
+              "side": 2,
+              "decisions": 64,
+              "moves_changed": 14,
+              "reward": 0.700924326200902,
+              "win": false,
+              "plies": 295
+            }
+          ],
+          "utility": 0.6589034537424682,
+          "win_rate": 0.375
+        }
+      },
+      {
+        "source": {
+          "games": [
+            {
+              "seed": 1461060,
+              "side": 1,
+              "decisions": 66,
+              "moves_changed": 21,
+              "reward": 0.639184059530916,
+              "win": false,
+              "plies": 290
+            },
+            {
+              "seed": 1461060,
+              "side": 2,
+              "decisions": 67,
+              "moves_changed": 19,
+              "reward": 0.676295047131997,
+              "win": false,
+              "plies": 315
+            },
+            {
+              "seed": 1461061,
+              "side": 1,
+              "decisions": 64,
+              "moves_changed": 16,
+              "reward": 0.5947654008609049,
+              "win": true,
+              "plies": 285
+            },
+            {
+              "seed": 1461061,
+              "side": 2,
+              "decisions": 48,
+              "moves_changed": 18,
+              "reward": 0.633005629588567,
+              "win": true,
+              "plies": 259
+            },
+            {
+              "seed": 1461062,
+              "side": 1,
+              "decisions": 70,
+              "moves_changed": 15,
+              "reward": 0.6834041238296543,
+              "win": true,
+              "plies": 313
+            },
+            {
+              "seed": 1461062,
+              "side": 2,
+              "decisions": 58,
+              "moves_changed": 18,
+              "reward": 0.7386128980396288,
+              "win": true,
+              "plies": 308
+            },
+            {
+              "seed": 1461063,
+              "side": 1,
+              "decisions": 56,
+              "moves_changed": 16,
+              "reward": 0.6785580200211745,
+              "win": true,
+              "plies": 299
+            },
+            {
+              "seed": 1461063,
+              "side": 2,
+              "decisions": 61,
+              "moves_changed": 23,
+              "reward": 0.6718107551853422,
+              "win": true,
+              "plies": 276
+            }
+          ],
+          "utility": 0.6644544917735231,
+          "win_rate": 0.75
+        },
+        "cold": {
+          "games": [
+            {
+              "seed": 1461060,
+              "side": 1,
+              "decisions": 57,
+              "moves_changed": 19,
+              "reward": 0.6903438424505638,
+              "win": false,
+              "plies": 272
+            },
+            {
+              "seed": 1461060,
+              "side": 2,
+              "decisions": 62,
+              "moves_changed": 14,
+              "reward": 0.6784927735504536,
+              "win": true,
+              "plies": 299
+            },
+            {
+              "seed": 1461061,
+              "side": 1,
+              "decisions": 59,
+              "moves_changed": 14,
+              "reward": 0.6645323778591476,
+              "win": false,
+              "plies": 295
+            },
+            {
+              "seed": 1461061,
+              "side": 2,
+              "decisions": 58,
+              "moves_changed": 28,
+              "reward": 0.6041679693623275,
+              "win": false,
+              "plies": 281
+            },
+            {
+              "seed": 1461062,
+              "side": 1,
+              "decisions": 62,
+              "moves_changed": 18,
+              "reward": 0.6742245453247085,
+              "win": false,
+              "plies": 304
+            },
+            {
+              "seed": 1461062,
+              "side": 2,
+              "decisions": 69,
+              "moves_changed": 26,
+              "reward": 0.7012780719861887,
+              "win": false,
+              "plies": 295
+            },
+            {
+              "seed": 1461063,
+              "side": 1,
+              "decisions": 66,
+              "moves_changed": 20,
+              "reward": 0.6766520826520466,
+              "win": false,
+              "plies": 328
+            },
+            {
+              "seed": 1461063,
+              "side": 2,
+              "decisions": 51,
+              "moves_changed": 28,
+              "reward": 0.564484583127853,
+              "win": false,
+              "plies": 265
+            }
+          ],
+          "utility": 0.6567720307891611,
+          "win_rate": 0.125
+        },
+        "greedy": {
+          "games": [
+            {
+              "seed": 1461060,
+              "side": 1,
+              "decisions": 59,
+              "moves_changed": 16,
+              "reward": 0.626057861722384,
+              "win": true,
+              "plies": 302
+            },
+            {
+              "seed": 1461060,
+              "side": 2,
+              "decisions": 64,
+              "moves_changed": 15,
+              "reward": 0.7163476999057086,
+              "win": true,
+              "plies": 297
+            },
+            {
+              "seed": 1461061,
+              "side": 1,
+              "decisions": 55,
+              "moves_changed": 17,
+              "reward": 0.6920108566116404,
+              "win": true,
+              "plies": 313
+            },
+            {
+              "seed": 1461061,
+              "side": 2,
+              "decisions": 49,
+              "moves_changed": 20,
+              "reward": 0.6554919808238036,
+              "win": true,
+              "plies": 268
+            },
+            {
+              "seed": 1461062,
+              "side": 1,
+              "decisions": 76,
+              "moves_changed": 24,
+              "reward": 0.7248388682461608,
+              "win": false,
+              "plies": 344
+            },
+            {
+              "seed": 1461062,
+              "side": 2,
+              "decisions": 45,
+              "moves_changed": 12,
+              "reward": 0.627528342371238,
+              "win": false,
+              "plies": 281
+            },
+            {
+              "seed": 1461063,
+              "side": 1,
+              "decisions": 50,
+              "moves_changed": 12,
+              "reward": 0.5675219438573017,
+              "win": false,
+              "plies": 290
+            },
+            {
+              "seed": 1461063,
+              "side": 2,
+              "decisions": 59,
+              "moves_changed": 18,
+              "reward": 0.6661382574477044,
+              "win": true,
+              "plies": 308
+            }
+          ],
+          "utility": 0.6594919763732426,
+          "win_rate": 0.625
+        }
+      }
+    ]
+  }
+}

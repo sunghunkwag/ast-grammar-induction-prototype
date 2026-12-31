@@ -1,0 +1,953 @@
+{
+  "upstream": "bbf62bc062c414a93d293769867ca0a9adfae2ae",
+  "settings": {
+    "visits": 8,
+    "teacher": 48,
+    "stride": 5,
+    "games": 12,
+    "pairs": 8,
+    "generations": 12,
+    "width": 24,
+    "inventor_rounds": 12,
+    "panels": 8,
+    "workers": 2,
+    "select_descendants": true
+  },
+  "training_runs": 8,
+  "comparisons": {
+    "direct_vs_ancestor": {
+      "wins": 1,
+      "losses": 4,
+      "ties": 3,
+      "mean_delta": -14.125,
+      "sign_p": 0.375
+    },
+    "nested_vs_ancestor": {
+      "wins": 2,
+      "losses": 1,
+      "ties": 5,
+      "mean_delta": -18.0,
+      "sign_p": 1.0
+    },
+    "direct_vs_fixed": {
+      "wins": 0,
+      "losses": 1,
+      "ties": 7,
+      "mean_delta": -19.75,
+      "sign_p": 1.0
+    },
+    "nested_vs_fixed": {
+      "wins": 0,
+      "losses": 1,
+      "ties": 7,
+      "mean_delta": -5.375,
+      "sign_p": 1.0
+    },
+    "nested_vs_unedited": {
+      "wins": 4,
+      "losses": 1,
+      "ties": 3,
+      "mean_delta": 17.5,
+      "sign_p": 0.375
+    },
+    "match_wins_vs_fixed": {
+      "wins": 0,
+      "losses": 1,
+      "ties": 7,
+      "mean_delta": -0.5,
+      "sign_p": 1.0
+    }
+  },
+  "runs": [
+    {
+      "seed": 751000,
+      "changes": {
+        "recursive": [
+          {
+            "round": 1,
+            "author": "noise",
+            "expression": "reward",
+            "score": 2995
+          }
+        ],
+        "fixed": [
+          {
+            "round": 1,
+            "author": "noise",
+            "expression": "reward",
+            "score": 2995
+          }
+        ]
+      },
+      "authors": {
+        "ancestor": "noise",
+        "fixed": "reward",
+        "recursive": "reward"
+      },
+      "panel_scores": {
+        "ancestor": {
+          "direct": [
+            354,
+            493,
+            644,
+            572,
+            323,
+            508,
+            677,
+            458
+          ],
+          "nested": [
+            544,
+            493,
+            644,
+            572,
+            323,
+            508,
+            677,
+            458
+          ]
+        },
+        "fixed": {
+          "direct": [
+            354,
+            473,
+            618,
+            614,
+            323,
+            508,
+            677,
+            458
+          ],
+          "nested": [
+            354,
+            493,
+            632,
+            614,
+            323,
+            508,
+            677,
+            458
+          ]
+        },
+        "recursive": {
+          "direct": [
+            354,
+            473,
+            618,
+            614,
+            323,
+            508,
+            677,
+            458
+          ],
+          "nested": [
+            354,
+            493,
+            632,
+            614,
+            323,
+            508,
+            677,
+            458
+          ]
+        }
+      },
+      "deltas": {
+        "direct_vs_ancestor": -4,
+        "nested_vs_ancestor": -160,
+        "direct_vs_fixed": 0,
+        "nested_vs_fixed": 0,
+        "nested_vs_unedited": 30
+      },
+      "deployed_rule": "visits",
+      "changed_moves": 0,
+      "record": {
+        "win": 8,
+        "loss": 8,
+        "unresolved": 0
+      },
+      "fixed_rule": "visits",
+      "fixed_wins": 8,
+      "recursive_only_wins": 0,
+      "fixed_only_wins": 0
+    },
+    {
+      "seed": 752000,
+      "changes": {
+        "recursive": [
+          {
+            "round": 1,
+            "author": "noise",
+            "expression": "breadth",
+            "score": 2719
+          },
+          {
+            "round": 2,
+            "author": "breadth",
+            "expression": "breadth * untried",
+            "score": 2729
+          },
+          {
+            "round": 10,
+            "author": "breadth * untried",
+            "expression": "breadth * (untried - noise)",
+            "score": 2768
+          }
+        ],
+        "fixed": [
+          {
+            "round": 1,
+            "author": "noise",
+            "expression": "breadth",
+            "score": 2719
+          },
+          {
+            "round": 2,
+            "author": "noise",
+            "expression": "reward",
+            "score": 2729
+          },
+          {
+            "round": 3,
+            "author": "noise",
+            "expression": "compact",
+            "score": 2744
+          },
+          {
+            "round": 6,
+            "author": "noise",
+            "expression": "compact + untried",
+            "score": 2745
+          },
+          {
+            "round": 11,
+            "author": "noise",
+            "expression": "compact - noise + untried",
+            "score": 2768
+          }
+        ]
+      },
+      "authors": {
+        "ancestor": "noise",
+        "fixed": "compact - noise + untried",
+        "recursive": "breadth * (untried - noise)"
+      },
+      "panel_scores": {
+        "ancestor": {
+          "direct": [
+            478,
+            411,
+            381,
+            491,
+            521,
+            685,
+            612,
+            707
+          ],
+          "nested": [
+            478,
+            411,
+            381,
+            491,
+            521,
+            685,
+            610,
+            707
+          ]
+        },
+        "fixed": {
+          "direct": [
+            478,
+            411,
+            391,
+            615,
+            475,
+            636,
+            612,
+            707
+          ],
+          "nested": [
+            478,
+            411,
+            381,
+            491,
+            564,
+            685,
+            612,
+            707
+          ]
+        },
+        "recursive": {
+          "direct": [
+            478,
+            430,
+            391,
+            491,
+            528,
+            532,
+            610,
+            707
+          ],
+          "nested": [
+            478,
+            411,
+            381,
+            491,
+            521,
+            685,
+            612,
+            707
+          ]
+        }
+      },
+      "deltas": {
+        "direct_vs_ancestor": -119,
+        "nested_vs_ancestor": 2,
+        "direct_vs_fixed": -158,
+        "nested_vs_fixed": -43,
+        "nested_vs_unedited": 0
+      },
+      "deployed_rule": "visits - visits + prior",
+      "changed_moves": 244,
+      "record": {
+        "win": 4,
+        "loss": 12,
+        "unresolved": 0
+      },
+      "fixed_rule": "visits",
+      "fixed_wins": 8,
+      "recursive_only_wins": 1,
+      "fixed_only_wins": 5
+    },
+    {
+      "seed": 753000,
+      "changes": {
+        "recursive": [
+          {
+            "round": 1,
+            "author": "noise",
+            "expression": "breadth",
+            "score": 3530
+          }
+        ],
+        "fixed": [
+          {
+            "round": 1,
+            "author": "noise",
+            "expression": "breadth",
+            "score": 3530
+          }
+        ]
+      },
+      "authors": {
+        "ancestor": "noise",
+        "fixed": "breadth",
+        "recursive": "breadth"
+      },
+      "panel_scores": {
+        "ancestor": {
+          "direct": [
+            545,
+            462,
+            520,
+            568,
+            584,
+            453,
+            635,
+            477
+          ],
+          "nested": [
+            545,
+            462,
+            520,
+            568,
+            584,
+            453,
+            635,
+            477
+          ]
+        },
+        "fixed": {
+          "direct": [
+            545,
+            462,
+            511,
+            542,
+            584,
+            436,
+            635,
+            483
+          ],
+          "nested": [
+            545,
+            462,
+            520,
+            568,
+            584,
+            453,
+            635,
+            477
+          ]
+        },
+        "recursive": {
+          "direct": [
+            545,
+            462,
+            511,
+            542,
+            584,
+            436,
+            635,
+            483
+          ],
+          "nested": [
+            545,
+            462,
+            520,
+            568,
+            584,
+            453,
+            635,
+            477
+          ]
+        }
+      },
+      "deltas": {
+        "direct_vs_ancestor": -46,
+        "nested_vs_ancestor": 0,
+        "direct_vs_fixed": 0,
+        "nested_vs_fixed": 0,
+        "nested_vs_unedited": 0
+      },
+      "deployed_rule": "visits * prior",
+      "changed_moves": 39,
+      "record": {
+        "win": 6,
+        "loss": 10,
+        "unresolved": 0
+      },
+      "fixed_rule": "visits * prior",
+      "fixed_wins": 6,
+      "recursive_only_wins": 0,
+      "fixed_only_wins": 0
+    },
+    {
+      "seed": 754000,
+      "changes": {
+        "recursive": [],
+        "fixed": []
+      },
+      "authors": {
+        "ancestor": "noise",
+        "fixed": "noise",
+        "recursive": "noise"
+      },
+      "panel_scores": {
+        "ancestor": {
+          "direct": [
+            525,
+            570,
+            465,
+            406,
+            331,
+            693,
+            532,
+            553
+          ],
+          "nested": [
+            525,
+            570,
+            590,
+            406,
+            331,
+            693,
+            532,
+            553
+          ]
+        },
+        "fixed": {
+          "direct": [
+            525,
+            570,
+            465,
+            406,
+            331,
+            693,
+            532,
+            553
+          ],
+          "nested": [
+            525,
+            570,
+            590,
+            406,
+            331,
+            693,
+            532,
+            553
+          ]
+        },
+        "recursive": {
+          "direct": [
+            525,
+            570,
+            465,
+            406,
+            331,
+            693,
+            532,
+            553
+          ],
+          "nested": [
+            525,
+            570,
+            590,
+            406,
+            331,
+            693,
+            532,
+            553
+          ]
+        }
+      },
+      "deltas": {
+        "direct_vs_ancestor": 0,
+        "nested_vs_ancestor": 0,
+        "direct_vs_fixed": 0,
+        "nested_vs_fixed": 0,
+        "nested_vs_unedited": 125
+      },
+      "deployed_rule": "prior + prior",
+      "changed_moves": 240,
+      "record": {
+        "win": 6,
+        "loss": 10,
+        "unresolved": 0
+      },
+      "fixed_rule": "prior + prior",
+      "fixed_wins": 6,
+      "recursive_only_wins": 0,
+      "fixed_only_wins": 0
+    },
+    {
+      "seed": 755000,
+      "changes": {
+        "recursive": [
+          {
+            "round": 1,
+            "author": "noise",
+            "expression": "compact",
+            "score": 2760
+          }
+        ],
+        "fixed": [
+          {
+            "round": 1,
+            "author": "noise",
+            "expression": "compact",
+            "score": 2760
+          }
+        ]
+      },
+      "authors": {
+        "ancestor": "noise",
+        "fixed": "compact",
+        "recursive": "compact"
+      },
+      "panel_scores": {
+        "ancestor": {
+          "direct": [
+            499,
+            450,
+            516,
+            572,
+            444,
+            421,
+            329,
+            556
+          ],
+          "nested": [
+            499,
+            450,
+            516,
+            572,
+            464,
+            421,
+            329,
+            556
+          ]
+        },
+        "fixed": {
+          "direct": [
+            513,
+            450,
+            531,
+            572,
+            464,
+            337,
+            329,
+            529
+          ],
+          "nested": [
+            513,
+            450,
+            516,
+            572,
+            464,
+            421,
+            329,
+            556
+          ]
+        },
+        "recursive": {
+          "direct": [
+            513,
+            450,
+            531,
+            572,
+            464,
+            337,
+            329,
+            529
+          ],
+          "nested": [
+            513,
+            450,
+            516,
+            572,
+            464,
+            421,
+            329,
+            556
+          ]
+        }
+      },
+      "deltas": {
+        "direct_vs_ancestor": -62,
+        "nested_vs_ancestor": 14,
+        "direct_vs_fixed": 0,
+        "nested_vs_fixed": 0,
+        "nested_vs_unedited": 34
+      },
+      "deployed_rule": "visits",
+      "changed_moves": 0,
+      "record": {
+        "win": 8,
+        "loss": 8,
+        "unresolved": 0
+      },
+      "fixed_rule": "visits",
+      "fixed_wins": 8,
+      "recursive_only_wins": 0,
+      "fixed_only_wins": 0
+    },
+    {
+      "seed": 756000,
+      "changes": {
+        "recursive": [
+          {
+            "round": 1,
+            "author": "noise",
+            "expression": "noise - noise",
+            "score": 2746
+          }
+        ],
+        "fixed": [
+          {
+            "round": 1,
+            "author": "noise",
+            "expression": "noise - noise",
+            "score": 2746
+          }
+        ]
+      },
+      "authors": {
+        "ancestor": "noise",
+        "fixed": "noise - noise",
+        "recursive": "noise - noise"
+      },
+      "panel_scores": {
+        "ancestor": {
+          "direct": [
+            283,
+            509,
+            562,
+            442,
+            417,
+            470,
+            336,
+            455
+          ],
+          "nested": [
+            283,
+            509,
+            562,
+            441,
+            365,
+            470,
+            336,
+            455
+          ]
+        },
+        "fixed": {
+          "direct": [
+            320,
+            509,
+            562,
+            441,
+            365,
+            533,
+            394,
+            468
+          ],
+          "nested": [
+            283,
+            509,
+            562,
+            441,
+            365,
+            470,
+            336,
+            455
+          ]
+        },
+        "recursive": {
+          "direct": [
+            320,
+            509,
+            562,
+            441,
+            365,
+            533,
+            394,
+            468
+          ],
+          "nested": [
+            283,
+            509,
+            562,
+            441,
+            365,
+            470,
+            336,
+            455
+          ]
+        }
+      },
+      "deltas": {
+        "direct_vs_ancestor": 118,
+        "nested_vs_ancestor": 0,
+        "direct_vs_fixed": 0,
+        "nested_vs_fixed": 0,
+        "nested_vs_unedited": -53
+      },
+      "deployed_rule": "visits - urgency",
+      "changed_moves": 59,
+      "record": {
+        "win": 9,
+        "loss": 7,
+        "unresolved": 0
+      },
+      "fixed_rule": "visits - urgency",
+      "fixed_wins": 9,
+      "recursive_only_wins": 0,
+      "fixed_only_wins": 0
+    },
+    {
+      "seed": 757000,
+      "changes": {
+        "recursive": [],
+        "fixed": []
+      },
+      "authors": {
+        "ancestor": "noise",
+        "fixed": "noise",
+        "recursive": "noise"
+      },
+      "panel_scores": {
+        "ancestor": {
+          "direct": [
+            722,
+            757,
+            424,
+            539,
+            526,
+            532,
+            635,
+            834
+          ],
+          "nested": [
+            722,
+            761,
+            424,
+            539,
+            526,
+            532,
+            635,
+            834
+          ]
+        },
+        "fixed": {
+          "direct": [
+            722,
+            757,
+            424,
+            539,
+            526,
+            532,
+            635,
+            834
+          ],
+          "nested": [
+            722,
+            761,
+            424,
+            539,
+            526,
+            532,
+            635,
+            834
+          ]
+        },
+        "recursive": {
+          "direct": [
+            722,
+            757,
+            424,
+            539,
+            526,
+            532,
+            635,
+            834
+          ],
+          "nested": [
+            722,
+            761,
+            424,
+            539,
+            526,
+            532,
+            635,
+            834
+          ]
+        }
+      },
+      "deltas": {
+        "direct_vs_ancestor": 0,
+        "nested_vs_ancestor": 0,
+        "direct_vs_fixed": 0,
+        "nested_vs_fixed": 0,
+        "nested_vs_unedited": 4
+      },
+      "deployed_rule": "prior - urgency * prior",
+      "changed_moves": 249,
+      "record": {
+        "win": 9,
+        "loss": 7,
+        "unresolved": 0
+      },
+      "fixed_rule": "prior - urgency * prior",
+      "fixed_wins": 9,
+      "recursive_only_wins": 0,
+      "fixed_only_wins": 0
+    },
+    {
+      "seed": 758000,
+      "changes": {
+        "recursive": [],
+        "fixed": []
+      },
+      "authors": {
+        "ancestor": "noise",
+        "fixed": "noise",
+        "recursive": "noise"
+      },
+      "panel_scores": {
+        "ancestor": {
+          "direct": [
+            393,
+            614,
+            690,
+            624,
+            415,
+            621,
+            431,
+            576
+          ],
+          "nested": [
+            393,
+            614,
+            690,
+            624,
+            415,
+            621,
+            431,
+            576
+          ]
+        },
+        "fixed": {
+          "direct": [
+            393,
+            614,
+            690,
+            624,
+            415,
+            621,
+            431,
+            576
+          ],
+          "nested": [
+            393,
+            614,
+            690,
+            624,
+            415,
+            621,
+            431,
+            576
+          ]
+        },
+        "recursive": {
+          "direct": [
+            393,
+            614,
+            690,
+            624,
+            415,
+            621,
+            431,
+            576
+          ],
+          "nested": [
+            393,
+            614,
+            690,
+            624,
+            415,
+            621,
+            431,
+            576
+          ]
+        }
+      },
+      "deltas": {
+        "direct_vs_ancestor": 0,
+        "nested_vs_ancestor": 0,
+        "direct_vs_fixed": 0,
+        "nested_vs_fixed": 0,
+        "nested_vs_unedited": 0
+      },
+      "deployed_rule": "visits",
+      "changed_moves": 0,
+      "record": {
+        "win": 8,
+        "loss": 8,
+        "unresolved": 0
+      },
+      "fixed_rule": "visits",
+      "fixed_wins": 8,
+      "recursive_only_wins": 0,
+      "fixed_only_wins": 0
+    }
+  ]
+}

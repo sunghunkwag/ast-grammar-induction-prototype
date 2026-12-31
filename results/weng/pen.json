@@ -1,0 +1,1229 @@
+{
+  "scope": "Published pose edit, synthetic replay and paired CPU MuJoCo simulation. No learning.",
+  "targets": 176,
+  "changed_targets": 62,
+  "one_step_changes": 55,
+  "max_abs_radians": 0.042,
+  "matched_observations": 576,
+  "distinct_control_loops": 48,
+  "edits_joint_pose_steps_zero_based": [
+    [
+      0,
+      1,
+      -1
+    ],
+    [
+      0,
+      6,
+      -1
+    ],
+    [
+      0,
+      7,
+      -1
+    ],
+    [
+      1,
+      4,
+      1
+    ],
+    [
+      1,
+      6,
+      -1
+    ],
+    [
+      1,
+      7,
+      -1
+    ],
+    [
+      2,
+      0,
+      1
+    ],
+    [
+      2,
+      6,
+      -1
+    ],
+    [
+      3,
+      0,
+      2
+    ],
+    [
+      3,
+      1,
+      2
+    ],
+    [
+      3,
+      7,
+      1
+    ],
+    [
+      5,
+      1,
+      -1
+    ],
+    [
+      5,
+      2,
+      -1
+    ],
+    [
+      5,
+      5,
+      1
+    ],
+    [
+      5,
+      6,
+      2
+    ],
+    [
+      5,
+      7,
+      1
+    ],
+    [
+      6,
+      1,
+      -1
+    ],
+    [
+      6,
+      2,
+      -1
+    ],
+    [
+      6,
+      3,
+      -1
+    ],
+    [
+      6,
+      4,
+      -1
+    ],
+    [
+      6,
+      5,
+      -1
+    ],
+    [
+      7,
+      1,
+      1
+    ],
+    [
+      7,
+      3,
+      -1
+    ],
+    [
+      7,
+      4,
+      1
+    ],
+    [
+      8,
+      1,
+      -1
+    ],
+    [
+      9,
+      1,
+      -1
+    ],
+    [
+      10,
+      2,
+      1
+    ],
+    [
+      10,
+      3,
+      1
+    ],
+    [
+      11,
+      0,
+      1
+    ],
+    [
+      11,
+      3,
+      1
+    ],
+    [
+      12,
+      0,
+      1
+    ],
+    [
+      12,
+      1,
+      1
+    ],
+    [
+      13,
+      6,
+      -1
+    ],
+    [
+      14,
+      2,
+      1
+    ],
+    [
+      14,
+      3,
+      -1
+    ],
+    [
+      14,
+      4,
+      -1
+    ],
+    [
+      14,
+      5,
+      -1
+    ],
+    [
+      14,
+      6,
+      -1
+    ],
+    [
+      15,
+      0,
+      1
+    ],
+    [
+      15,
+      1,
+      1
+    ],
+    [
+      16,
+      4,
+      -1
+    ],
+    [
+      17,
+      2,
+      1
+    ],
+    [
+      17,
+      3,
+      1
+    ],
+    [
+      17,
+      5,
+      1
+    ],
+    [
+      17,
+      6,
+      3
+    ],
+    [
+      17,
+      7,
+      1
+    ],
+    [
+      18,
+      0,
+      -2
+    ],
+    [
+      18,
+      3,
+      1
+    ],
+    [
+      18,
+      4,
+      -1
+    ],
+    [
+      18,
+      6,
+      -1
+    ],
+    [
+      18,
+      7,
+      -1
+    ],
+    [
+      19,
+      1,
+      -1
+    ],
+    [
+      19,
+      4,
+      2
+    ],
+    [
+      19,
+      5,
+      1
+    ],
+    [
+      20,
+      0,
+      -1
+    ],
+    [
+      20,
+      4,
+      -1
+    ],
+    [
+      20,
+      5,
+      -1
+    ],
+    [
+      20,
+      6,
+      -1
+    ],
+    [
+      20,
+      7,
+      -1
+    ],
+    [
+      21,
+      0,
+      -1
+    ],
+    [
+      21,
+      5,
+      -1
+    ],
+    [
+      21,
+      7,
+      -2
+    ]
+  ],
+  "upstream": "bbf62bc062c414a93d293769867ca0a9adfae2ae",
+  "simulation": {
+    "diameter_mm": 17.6,
+    "trials": 128,
+    "first_seed": 845230,
+    "baseline_passes": 113,
+    "edited_passes": 118,
+    "gains": 10,
+    "losses": 5,
+    "results": [
+      {
+        "seed": 845230,
+        "baseline_pass": true,
+        "baseline_turns": 30.75,
+        "edited_pass": true,
+        "edited_turns": 30.73
+      },
+      {
+        "seed": 845231,
+        "baseline_pass": true,
+        "baseline_turns": 30.75,
+        "edited_pass": true,
+        "edited_turns": 30.72
+      },
+      {
+        "seed": 845232,
+        "baseline_pass": true,
+        "baseline_turns": 30.76,
+        "edited_pass": true,
+        "edited_turns": 30.72
+      },
+      {
+        "seed": 845233,
+        "baseline_pass": true,
+        "baseline_turns": 30.8,
+        "edited_pass": true,
+        "edited_turns": 30.79
+      },
+      {
+        "seed": 845234,
+        "baseline_pass": true,
+        "baseline_turns": 30.78,
+        "edited_pass": true,
+        "edited_turns": 30.73
+      },
+      {
+        "seed": 845235,
+        "baseline_pass": true,
+        "baseline_turns": 30.81,
+        "edited_pass": true,
+        "edited_turns": 30.83
+      },
+      {
+        "seed": 845236,
+        "baseline_pass": true,
+        "baseline_turns": 30.76,
+        "edited_pass": true,
+        "edited_turns": 30.75
+      },
+      {
+        "seed": 845237,
+        "baseline_pass": true,
+        "baseline_turns": 30.77,
+        "edited_pass": true,
+        "edited_turns": 30.75
+      },
+      {
+        "seed": 845238,
+        "baseline_pass": true,
+        "baseline_turns": 30.79,
+        "edited_pass": true,
+        "edited_turns": 30.75
+      },
+      {
+        "seed": 845239,
+        "baseline_pass": true,
+        "baseline_turns": 30.71,
+        "edited_pass": true,
+        "edited_turns": 30.7
+      },
+      {
+        "seed": 845240,
+        "baseline_pass": true,
+        "baseline_turns": 30.78,
+        "edited_pass": true,
+        "edited_turns": 30.78
+      },
+      {
+        "seed": 845241,
+        "baseline_pass": false,
+        "baseline_turns": 0.27,
+        "edited_pass": false,
+        "edited_turns": 0.03
+      },
+      {
+        "seed": 845242,
+        "baseline_pass": true,
+        "baseline_turns": 30.84,
+        "edited_pass": true,
+        "edited_turns": 30.82
+      },
+      {
+        "seed": 845243,
+        "baseline_pass": true,
+        "baseline_turns": 30.69,
+        "edited_pass": true,
+        "edited_turns": 30.7
+      },
+      {
+        "seed": 845244,
+        "baseline_pass": true,
+        "baseline_turns": 30.78,
+        "edited_pass": true,
+        "edited_turns": 30.73
+      },
+      {
+        "seed": 845245,
+        "baseline_pass": true,
+        "baseline_turns": 30.75,
+        "edited_pass": true,
+        "edited_turns": 30.72
+      },
+      {
+        "seed": 845246,
+        "baseline_pass": true,
+        "baseline_turns": 30.8,
+        "edited_pass": true,
+        "edited_turns": 30.74
+      },
+      {
+        "seed": 845247,
+        "baseline_pass": true,
+        "baseline_turns": 30.77,
+        "edited_pass": true,
+        "edited_turns": 30.72
+      },
+      {
+        "seed": 845248,
+        "baseline_pass": true,
+        "baseline_turns": 30.85,
+        "edited_pass": true,
+        "edited_turns": 30.79
+      },
+      {
+        "seed": 845249,
+        "baseline_pass": true,
+        "baseline_turns": 30.79,
+        "edited_pass": true,
+        "edited_turns": 30.78
+      },
+      {
+        "seed": 845250,
+        "baseline_pass": true,
+        "baseline_turns": 30.69,
+        "edited_pass": true,
+        "edited_turns": 30.7
+      },
+      {
+        "seed": 845251,
+        "baseline_pass": true,
+        "baseline_turns": 30.73,
+        "edited_pass": true,
+        "edited_turns": 30.71
+      },
+      {
+        "seed": 845252,
+        "baseline_pass": true,
+        "baseline_turns": 30.77,
+        "edited_pass": true,
+        "edited_turns": 30.74
+      },
+      {
+        "seed": 845253,
+        "baseline_pass": false,
+        "baseline_turns": 0.12,
+        "edited_pass": false,
+        "edited_turns": 0.1
+      },
+      {
+        "seed": 845254,
+        "baseline_pass": true,
+        "baseline_turns": 30.74,
+        "edited_pass": true,
+        "edited_turns": 30.71
+      },
+      {
+        "seed": 845255,
+        "baseline_pass": true,
+        "baseline_turns": 30.83,
+        "edited_pass": true,
+        "edited_turns": 30.81
+      },
+      {
+        "seed": 845256,
+        "baseline_pass": true,
+        "baseline_turns": 30.8,
+        "edited_pass": true,
+        "edited_turns": 30.76
+      },
+      {
+        "seed": 845257,
+        "baseline_pass": true,
+        "baseline_turns": 30.8,
+        "edited_pass": true,
+        "edited_turns": 30.77
+      },
+      {
+        "seed": 845258,
+        "baseline_pass": true,
+        "baseline_turns": 30.77,
+        "edited_pass": true,
+        "edited_turns": 30.74
+      },
+      {
+        "seed": 845259,
+        "baseline_pass": true,
+        "baseline_turns": 30.78,
+        "edited_pass": true,
+        "edited_turns": 30.75
+      },
+      {
+        "seed": 845260,
+        "baseline_pass": true,
+        "baseline_turns": 30.76,
+        "edited_pass": true,
+        "edited_turns": 30.72
+      },
+      {
+        "seed": 845261,
+        "baseline_pass": true,
+        "baseline_turns": 30.77,
+        "edited_pass": true,
+        "edited_turns": 30.77
+      },
+      {
+        "seed": 845262,
+        "baseline_pass": true,
+        "baseline_turns": 30.78,
+        "edited_pass": true,
+        "edited_turns": 30.74
+      },
+      {
+        "seed": 845263,
+        "baseline_pass": true,
+        "baseline_turns": 30.81,
+        "edited_pass": true,
+        "edited_turns": 30.8
+      },
+      {
+        "seed": 845264,
+        "baseline_pass": true,
+        "baseline_turns": 30.71,
+        "edited_pass": true,
+        "edited_turns": 30.7
+      },
+      {
+        "seed": 845265,
+        "baseline_pass": false,
+        "baseline_turns": 14.21,
+        "edited_pass": true,
+        "edited_turns": 30.74
+      },
+      {
+        "seed": 845266,
+        "baseline_pass": true,
+        "baseline_turns": 30.77,
+        "edited_pass": true,
+        "edited_turns": 30.75
+      },
+      {
+        "seed": 845267,
+        "baseline_pass": true,
+        "baseline_turns": 30.74,
+        "edited_pass": true,
+        "edited_turns": 30.75
+      },
+      {
+        "seed": 845268,
+        "baseline_pass": false,
+        "baseline_turns": 0.34,
+        "edited_pass": true,
+        "edited_turns": 30.74
+      },
+      {
+        "seed": 845269,
+        "baseline_pass": true,
+        "baseline_turns": 30.79,
+        "edited_pass": true,
+        "edited_turns": 30.74
+      },
+      {
+        "seed": 845270,
+        "baseline_pass": false,
+        "baseline_turns": 0.22,
+        "edited_pass": true,
+        "edited_turns": 30.75
+      },
+      {
+        "seed": 845271,
+        "baseline_pass": true,
+        "baseline_turns": 30.79,
+        "edited_pass": true,
+        "edited_turns": 30.76
+      },
+      {
+        "seed": 845272,
+        "baseline_pass": true,
+        "baseline_turns": 30.81,
+        "edited_pass": true,
+        "edited_turns": 30.79
+      },
+      {
+        "seed": 845273,
+        "baseline_pass": true,
+        "baseline_turns": 30.8,
+        "edited_pass": true,
+        "edited_turns": 30.8
+      },
+      {
+        "seed": 845274,
+        "baseline_pass": true,
+        "baseline_turns": 30.8,
+        "edited_pass": true,
+        "edited_turns": 30.77
+      },
+      {
+        "seed": 845275,
+        "baseline_pass": false,
+        "baseline_turns": 0.04,
+        "edited_pass": true,
+        "edited_turns": 30.77
+      },
+      {
+        "seed": 845276,
+        "baseline_pass": true,
+        "baseline_turns": 30.71,
+        "edited_pass": true,
+        "edited_turns": 30.69
+      },
+      {
+        "seed": 845277,
+        "baseline_pass": true,
+        "baseline_turns": 30.77,
+        "edited_pass": true,
+        "edited_turns": 30.77
+      },
+      {
+        "seed": 845278,
+        "baseline_pass": true,
+        "baseline_turns": 30.75,
+        "edited_pass": true,
+        "edited_turns": 30.72
+      },
+      {
+        "seed": 845279,
+        "baseline_pass": true,
+        "baseline_turns": 30.83,
+        "edited_pass": true,
+        "edited_turns": 30.8
+      },
+      {
+        "seed": 845280,
+        "baseline_pass": true,
+        "baseline_turns": 30.77,
+        "edited_pass": true,
+        "edited_turns": 30.74
+      },
+      {
+        "seed": 845281,
+        "baseline_pass": true,
+        "baseline_turns": 30.82,
+        "edited_pass": true,
+        "edited_turns": 30.83
+      },
+      {
+        "seed": 845282,
+        "baseline_pass": true,
+        "baseline_turns": 30.78,
+        "edited_pass": true,
+        "edited_turns": 30.74
+      },
+      {
+        "seed": 845283,
+        "baseline_pass": false,
+        "baseline_turns": 0.03,
+        "edited_pass": true,
+        "edited_turns": 30.79
+      },
+      {
+        "seed": 845284,
+        "baseline_pass": true,
+        "baseline_turns": 30.74,
+        "edited_pass": true,
+        "edited_turns": 30.73
+      },
+      {
+        "seed": 845285,
+        "baseline_pass": true,
+        "baseline_turns": 30.8,
+        "edited_pass": true,
+        "edited_turns": 30.78
+      },
+      {
+        "seed": 845286,
+        "baseline_pass": true,
+        "baseline_turns": 30.79,
+        "edited_pass": true,
+        "edited_turns": 30.71
+      },
+      {
+        "seed": 845287,
+        "baseline_pass": true,
+        "baseline_turns": 30.78,
+        "edited_pass": true,
+        "edited_turns": 30.78
+      },
+      {
+        "seed": 845288,
+        "baseline_pass": false,
+        "baseline_turns": 0.39,
+        "edited_pass": false,
+        "edited_turns": 0.02
+      },
+      {
+        "seed": 845289,
+        "baseline_pass": true,
+        "baseline_turns": 30.79,
+        "edited_pass": true,
+        "edited_turns": 30.8
+      },
+      {
+        "seed": 845290,
+        "baseline_pass": true,
+        "baseline_turns": 30.8,
+        "edited_pass": true,
+        "edited_turns": 30.77
+      },
+      {
+        "seed": 845291,
+        "baseline_pass": true,
+        "baseline_turns": 30.73,
+        "edited_pass": true,
+        "edited_turns": 30.72
+      },
+      {
+        "seed": 845292,
+        "baseline_pass": true,
+        "baseline_turns": 30.87,
+        "edited_pass": true,
+        "edited_turns": 30.84
+      },
+      {
+        "seed": 845293,
+        "baseline_pass": true,
+        "baseline_turns": 30.75,
+        "edited_pass": true,
+        "edited_turns": 30.72
+      },
+      {
+        "seed": 845294,
+        "baseline_pass": true,
+        "baseline_turns": 30.81,
+        "edited_pass": true,
+        "edited_turns": 30.8
+      },
+      {
+        "seed": 845295,
+        "baseline_pass": true,
+        "baseline_turns": 30.78,
+        "edited_pass": true,
+        "edited_turns": 30.76
+      },
+      {
+        "seed": 845296,
+        "baseline_pass": true,
+        "baseline_turns": 30.78,
+        "edited_pass": true,
+        "edited_turns": 30.77
+      },
+      {
+        "seed": 845297,
+        "baseline_pass": true,
+        "baseline_turns": 30.75,
+        "edited_pass": true,
+        "edited_turns": 30.71
+      },
+      {
+        "seed": 845298,
+        "baseline_pass": true,
+        "baseline_turns": 30.77,
+        "edited_pass": false,
+        "edited_turns": 28.98
+      },
+      {
+        "seed": 845299,
+        "baseline_pass": true,
+        "baseline_turns": 30.74,
+        "edited_pass": true,
+        "edited_turns": 30.79
+      },
+      {
+        "seed": 845300,
+        "baseline_pass": false,
+        "baseline_turns": 0.01,
+        "edited_pass": false,
+        "edited_turns": 0.52
+      },
+      {
+        "seed": 845301,
+        "baseline_pass": true,
+        "baseline_turns": 30.83,
+        "edited_pass": true,
+        "edited_turns": 30.81
+      },
+      {
+        "seed": 845302,
+        "baseline_pass": true,
+        "baseline_turns": 30.77,
+        "edited_pass": true,
+        "edited_turns": 30.77
+      },
+      {
+        "seed": 845303,
+        "baseline_pass": false,
+        "baseline_turns": 0.0,
+        "edited_pass": true,
+        "edited_turns": 30.79
+      },
+      {
+        "seed": 845304,
+        "baseline_pass": true,
+        "baseline_turns": 30.79,
+        "edited_pass": true,
+        "edited_turns": 30.75
+      },
+      {
+        "seed": 845305,
+        "baseline_pass": true,
+        "baseline_turns": 30.79,
+        "edited_pass": true,
+        "edited_turns": 30.77
+      },
+      {
+        "seed": 845306,
+        "baseline_pass": true,
+        "baseline_turns": 30.72,
+        "edited_pass": false,
+        "edited_turns": 0.34
+      },
+      {
+        "seed": 845307,
+        "baseline_pass": true,
+        "baseline_turns": 30.76,
+        "edited_pass": true,
+        "edited_turns": 30.73
+      },
+      {
+        "seed": 845308,
+        "baseline_pass": true,
+        "baseline_turns": 30.78,
+        "edited_pass": true,
+        "edited_turns": 30.76
+      },
+      {
+        "seed": 845309,
+        "baseline_pass": true,
+        "baseline_turns": 30.77,
+        "edited_pass": true,
+        "edited_turns": 30.72
+      },
+      {
+        "seed": 845310,
+        "baseline_pass": true,
+        "baseline_turns": 30.75,
+        "edited_pass": true,
+        "edited_turns": 30.73
+      },
+      {
+        "seed": 845311,
+        "baseline_pass": true,
+        "baseline_turns": 30.8,
+        "edited_pass": true,
+        "edited_turns": 30.81
+      },
+      {
+        "seed": 845312,
+        "baseline_pass": true,
+        "baseline_turns": 30.79,
+        "edited_pass": true,
+        "edited_turns": 30.74
+      },
+      {
+        "seed": 845313,
+        "baseline_pass": true,
+        "baseline_turns": 30.8,
+        "edited_pass": true,
+        "edited_turns": 30.78
+      },
+      {
+        "seed": 845314,
+        "baseline_pass": true,
+        "baseline_turns": 30.75,
+        "edited_pass": true,
+        "edited_turns": 30.73
+      },
+      {
+        "seed": 845315,
+        "baseline_pass": true,
+        "baseline_turns": 30.79,
+        "edited_pass": true,
+        "edited_turns": 30.78
+      },
+      {
+        "seed": 845316,
+        "baseline_pass": false,
+        "baseline_turns": 0.13,
+        "edited_pass": true,
+        "edited_turns": 30.76
+      },
+      {
+        "seed": 845317,
+        "baseline_pass": true,
+        "baseline_turns": 30.82,
+        "edited_pass": true,
+        "edited_turns": 30.81
+      },
+      {
+        "seed": 845318,
+        "baseline_pass": true,
+        "baseline_turns": 30.76,
+        "edited_pass": true,
+        "edited_turns": 30.74
+      },
+      {
+        "seed": 845319,
+        "baseline_pass": false,
+        "baseline_turns": 0.01,
+        "edited_pass": false,
+        "edited_turns": 0.01
+      },
+      {
+        "seed": 845320,
+        "baseline_pass": false,
+        "baseline_turns": 0.1,
+        "edited_pass": true,
+        "edited_turns": 30.71
+      },
+      {
+        "seed": 845321,
+        "baseline_pass": true,
+        "baseline_turns": 30.71,
+        "edited_pass": false,
+        "edited_turns": 0.06
+      },
+      {
+        "seed": 845322,
+        "baseline_pass": true,
+        "baseline_turns": 30.76,
+        "edited_pass": true,
+        "edited_turns": 30.75
+      },
+      {
+        "seed": 845323,
+        "baseline_pass": true,
+        "baseline_turns": 30.81,
+        "edited_pass": false,
+        "edited_turns": 0.44
+      },
+      {
+        "seed": 845324,
+        "baseline_pass": true,
+        "baseline_turns": 30.81,
+        "edited_pass": true,
+        "edited_turns": 30.75
+      },
+      {
+        "seed": 845325,
+        "baseline_pass": true,
+        "baseline_turns": 30.75,
+        "edited_pass": true,
+        "edited_turns": 30.75
+      },
+      {
+        "seed": 845326,
+        "baseline_pass": false,
+        "baseline_turns": 4.2,
+        "edited_pass": true,
+        "edited_turns": 30.8
+      },
+      {
+        "seed": 845327,
+        "baseline_pass": true,
+        "baseline_turns": 30.8,
+        "edited_pass": true,
+        "edited_turns": 30.74
+      },
+      {
+        "seed": 845328,
+        "baseline_pass": true,
+        "baseline_turns": 30.75,
+        "edited_pass": true,
+        "edited_turns": 30.72
+      },
+      {
+        "seed": 845329,
+        "baseline_pass": true,
+        "baseline_turns": 30.81,
+        "edited_pass": true,
+        "edited_turns": 30.75
+      },
+      {
+        "seed": 845330,
+        "baseline_pass": true,
+        "baseline_turns": 30.77,
+        "edited_pass": true,
+        "edited_turns": 30.75
+      },
+      {
+        "seed": 845331,
+        "baseline_pass": true,
+        "baseline_turns": 30.79,
+        "edited_pass": true,
+        "edited_turns": 30.75
+      },
+      {
+        "seed": 845332,
+        "baseline_pass": true,
+        "baseline_turns": 30.78,
+        "edited_pass": true,
+        "edited_turns": 30.75
+      },
+      {
+        "seed": 845333,
+        "baseline_pass": true,
+        "baseline_turns": 30.76,
+        "edited_pass": true,
+        "edited_turns": 30.74
+      },
+      {
+        "seed": 845334,
+        "baseline_pass": true,
+        "baseline_turns": 30.79,
+        "edited_pass": true,
+        "edited_turns": 30.76
+      },
+      {
+        "seed": 845335,
+        "baseline_pass": true,
+        "baseline_turns": 30.71,
+        "edited_pass": true,
+        "edited_turns": 30.7
+      },
+      {
+        "seed": 845336,
+        "baseline_pass": true,
+        "baseline_turns": 30.74,
+        "edited_pass": true,
+        "edited_turns": 30.73
+      },
+      {
+        "seed": 845337,
+        "baseline_pass": true,
+        "baseline_turns": 30.77,
+        "edited_pass": true,
+        "edited_turns": 30.73
+      },
+      {
+        "seed": 845338,
+        "baseline_pass": true,
+        "baseline_turns": 30.74,
+        "edited_pass": true,
+        "edited_turns": 30.71
+      },
+      {
+        "seed": 845339,
+        "baseline_pass": true,
+        "baseline_turns": 30.78,
+        "edited_pass": true,
+        "edited_turns": 30.79
+      },
+      {
+        "seed": 845340,
+        "baseline_pass": true,
+        "baseline_turns": 30.8,
+        "edited_pass": true,
+        "edited_turns": 30.78
+      },
+      {
+        "seed": 845341,
+        "baseline_pass": true,
+        "baseline_turns": 30.75,
+        "edited_pass": true,
+        "edited_turns": 30.73
+      },
+      {
+        "seed": 845342,
+        "baseline_pass": true,
+        "baseline_turns": 30.77,
+        "edited_pass": true,
+        "edited_turns": 30.77
+      },
+      {
+        "seed": 845343,
+        "baseline_pass": true,
+        "baseline_turns": 30.72,
+        "edited_pass": true,
+        "edited_turns": 30.72
+      },
+      {
+        "seed": 845344,
+        "baseline_pass": true,
+        "baseline_turns": 30.76,
+        "edited_pass": true,
+        "edited_turns": 30.75
+      },
+      {
+        "seed": 845345,
+        "baseline_pass": true,
+        "baseline_turns": 30.78,
+        "edited_pass": true,
+        "edited_turns": 30.72
+      },
+      {
+        "seed": 845346,
+        "baseline_pass": true,
+        "baseline_turns": 30.75,
+        "edited_pass": true,
+        "edited_turns": 30.75
+      },
+      {
+        "seed": 845347,
+        "baseline_pass": true,
+        "baseline_turns": 30.79,
+        "edited_pass": true,
+        "edited_turns": 30.78
+      },
+      {
+        "seed": 845348,
+        "baseline_pass": true,
+        "baseline_turns": 30.75,
+        "edited_pass": true,
+        "edited_turns": 30.74
+      },
+      {
+        "seed": 845349,
+        "baseline_pass": true,
+        "baseline_turns": 30.78,
+        "edited_pass": true,
+        "edited_turns": 30.76
+      },
+      {
+        "seed": 845350,
+        "baseline_pass": true,
+        "baseline_turns": 30.81,
+        "edited_pass": true,
+        "edited_turns": 30.78
+      },
+      {
+        "seed": 845351,
+        "baseline_pass": true,
+        "baseline_turns": 30.78,
+        "edited_pass": true,
+        "edited_turns": 30.76
+      },
+      {
+        "seed": 845352,
+        "baseline_pass": true,
+        "baseline_turns": 30.82,
+        "edited_pass": true,
+        "edited_turns": 30.81
+      },
+      {
+        "seed": 845353,
+        "baseline_pass": true,
+        "baseline_turns": 30.79,
+        "edited_pass": true,
+        "edited_turns": 30.77
+      },
+      {
+        "seed": 845354,
+        "baseline_pass": true,
+        "baseline_turns": 30.73,
+        "edited_pass": true,
+        "edited_turns": 30.71
+      },
+      {
+        "seed": 845355,
+        "baseline_pass": true,
+        "baseline_turns": 30.79,
+        "edited_pass": false,
+        "edited_turns": 0.15
+      },
+      {
+        "seed": 845356,
+        "baseline_pass": false,
+        "baseline_turns": 0.19,
+        "edited_pass": true,
+        "edited_turns": 30.75
+      },
+      {
+        "seed": 845357,
+        "baseline_pass": true,
+        "baseline_turns": 30.78,
+        "edited_pass": true,
+        "edited_turns": 30.78
+      }
+    ]
+  }
+}
