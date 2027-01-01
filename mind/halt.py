@@ -20,8 +20,11 @@ def stop():
         handle=os.pidfd_open(pid)
         try:
             args=(root/"cmdline").read_bytes().split(b"\0")
+            drivers = {b"fusion.intervene", b"fusion.run", b"fusion.screen", b"birth.screen",
+                       b"lens.screen", b"lens.run", b"trust.run", b"trust.screen",
+                       b"hiring.run", b"judge.foreign", b"judge.reallocate"}
             if ((root/"cwd").resolve()!=Path.cwd() or
-                (b"fusion.run" not in args and b"fusion.screen" not in args and b"birth.screen" not in args and b"lens.screen" not in args and b"lens.run" not in args and b"trust.run" not in args and b"trust.screen" not in args and b"hiring.run" not in args and b"judge.foreign" not in args and b"judge.reallocate" not in args and
+                (not drivers.intersection(args) and
                  not any(Path(os.fsdecode(a)).name in ("compare.py","lifetime.py") for a in args))):
                 raise RuntimeError("Driver identity mismatch")
             signal.pidfd_send_signal(handle, signal.SIGTERM)
