@@ -1,0 +1,20 @@
+{
+  "verified_births": {
+    "pool": "51df88e658254bd4d6a3092d245b6e9f0f7bcacd9462cc8646404b895016f9b4",
+    "joint": "9ef74efe196fdea6c18d5fbfa85a8e06303f348d165158ad174ab93c0419ac8f"
+  },
+  "branch": "refs/heads/mind/coupled-state",
+  "commit": "dbaa54a5f6ba84d3d2e6c3ed22d3a3b9f10403a1",
+  "checkpoint_sha256": "1d037fd634082b496e0917eb2fa2d9dd6a376e3f01167b595689a39f0c9eae77",
+  "checkpoint_bytes": 279191,
+  "seed": 16,
+  "matched_donor_states": 4,
+  "matched_home_visits": 36,
+  "state_sha256": "5f157c292e7016025008a3a1137e824600fd02aebe5c3e4e074c9e220da0fe4f",
+  "state_bytes": 6931584,
+  "next_predictions": 512,
+  "after_sha256": "ab675838560557e830d06e118b062f1c28f6c5aac711b12908f4097874143812",
+  "identical_state": true,
+  "steps": 2596864,
+  "cpu_seconds": 11.408877263
+}
