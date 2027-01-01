@@ -56,3 +56,23 @@ build/hiring_rate: $(HIRING) tests/hiring_rate.c $(HIRING_HEADERS) | build
 .PHONY: hiring-speed
 hiring-speed: build/rate build/hiring_rate
 	python3 -m hiring.speed
+
+TRUST = $(HIRING) trust/gate.c trust/twin.c
+TRUST_FLAGS = $(CFLAGS) -Ihiring -Itrust
+TRUST_HEADERS = $(HIRING_HEADERS) trust/gate.h trust/twin.h
+build/trust: $(TRUST) trust/worker.c $(TRUST_HEADERS) | build
+	$(CC) $(TRUST_FLAGS) $(TRUST) trust/worker.c -lm -o $@
+build/trust_test: $(TRUST) tests/trust_test.c $(TRUST_HEADERS) | build
+	$(CC) $(TRUST_FLAGS) $(TRUST) tests/trust_test.c -lm -o $@
+build/trust_rate: $(TRUST) tests/trust_rate.c $(TRUST_HEADERS) | build
+	$(CC) $(TRUST_FLAGS) $(TRUST) tests/trust_rate.c -lm -o $@
+
+.PHONY: trust-screen trust-prove trust-run trust-speed
+trust-screen: build/trace
+	python3 -m trust.screen
+trust-prove: build/trust build/trust_test build/trace
+	python3 -m trust.controls
+trust-run: build/trust
+	python3 -m trust.run
+trust-speed: build/trust_rate build/hiring_rate
+	python3 -m trust.speed
