@@ -1,0 +1,15 @@
+# Can changing the proposed pairs rescue the model?
+
+Register after observing the [acceptance bound](results/VETO.md) in 5eac29a and the [order sensitivity](results/ORDER.md). Perfect accept or reject decisions cannot recover much from the greedy proposals. Remove the proposal restriction to isolate a different bottleneck. This is an exploratory capacity analysis with no new learner, eligibility test or exposure.
+
+## Enlarged class
+
+Keep all nine primary queries and 16 seed visits. Give hindsight access to the whole query. For each of 32 widths, at each of the six boundaries, permit any disjoint matching of the 4s original contexts. Allow contexts that were unobserved or unqualified, and allow every vertex to remain alone. The chosen pairing lasts until the next boundary or query end. Use the original counts, timing and half-count estimator without resetting individual histories. Before tick 256 all contexts remain separate. Never treat the resulting hindsight witnesses as candidate policies.
+
+Compute each pair's exact whole-block wire saving against separate counts from the primary bank. Unmatched contexts contribute zero. Solve a relaxation and also construct feasible witnesses. Use the best of the previous unrestricted acceptance path at each block, a descending edge-weight greedy matching with lexicographic ties, and an optimal matching restricted to undirected edges of a maximizing assignment's cycles. Resolve cycle ties deterministically. Reprice every selected path. Compare each query's best fixed width and the uniformly started Bayesian mixture of all 32 constructed solutions with the best whole query from 0–69, giving free fallback. Include all single-home omissions.
+
+## Integer certificate
+
+Replace negative gains by zero. Round each edge gain up to the next multiple of 2⁻²⁰ bit with exact integers. Relax an undirected matching to a directed permutation with self loops, assigning both directions to every selected pair. Its upper gain is half the maximum directed assignment objective. Use SciPy for a proposed assignment and independently verify feasible integer prices u and v such that u[i]+v[j] covers every matrix entry. Subtract half their total in grid units from separate loss to get a lower bound. Require exact equality between the directed primal and dual sums. Record cycle counts, witness gaps and work. Verify against brute force on small instances including a strict odd-cycle gap.
+
+The best possible fixed member bounds the ideal likelihood of a Bayesian mixture with arbitrary initial weights. Use the [same one-unit allowance](VETO.md), recomputing the minimum assigned code over every possible partner and separate counts at each tick, plus the same 0.001-bit precision margin. Verify fixed and mixed witness prices against this ceiling. Report a charged upper bound and a feasible lower estimate using exact comparisons to 2%. If the interval crosses 2% without a witness, call it unresolved. Results cover disjoint pairs at the fixed clock, not changes to contexts, timing or update equations. Publish only compact aggregates and digests. Replay runs under the comparison lock.
