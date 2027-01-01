@@ -1,0 +1,9 @@
+# Joint address recurrence
+
+**The 2% charged opportunity test failed.** A single ideal pair selected in hindsight saved 0.47331% [0.43386%, 0.51282%] over the best single address or untouched pool. The raw improvement was 2.68403% of the original prediction loss. Only the paid figure determines eligibility. This family has no new deployed learner.
+
+Unlike the earlier dense products, the pair chosen on a preceding fragment retained a benefit of 0.37379% [0.31302%, 0.43460%] over the choice made from the smaller set. This is a within-home check on an adjacent fragment. It says little about independent kinds. Pairing with a 64-tick-old second address gave similar results. The live advantage was 0.03421% [−0.00262%, 0.07096%] in hindsight and 0.02435% [−0.02370%, 0.07229%] on the later fragment. The intervals express seed uncertainty conditional on the nine homes.
+
+The [registration](SCREEN.md) counted earlier matches only. The [scorer](../judge/recall.py) uses a stable ordering within groups, excludes the current outcome and discards all counts after the visit. Direct counter and changed-suffix tests are in [test_recall.py](../tests/test_recall.py). A selected pair would need a slot identifier and up to 16,384 cells for two 7-bit addresses. Two 16-bit counters per cell would use 64 KiB per recipient before any indexing overhead. This unpriced storage makes the screen optimistic.
+
+Across 288 fragments there were 74,016 candidate paths including the neutral predictor, with 29,491,200 physical neuron steps on shared trajectories and independent references. Judge search is included in 146.47 CPU seconds and 49.83 elapsed seconds. Run `make -f recall/Makefile recall-screen` after the [coupled study](../coupled/REPRODUCE.md). The [full losses](results/losses.csv.gz) use column 0 for neutral, 1–16 for single slots, 17–136 for lexicographic pairs and 137–256 for the delayed pairs. See [all comparisons](results/summary.json).

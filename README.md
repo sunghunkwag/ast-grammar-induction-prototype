@@ -4,6 +4,12 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Conditional interactions between neurons
+
+**All three causal rules failed the transfer wall at 0 of 16 qualifying seeds.** The [home diagnostic](mind/interaction/README.md) gave 3.27% fitted opportunity. At the fourth generation the strongest live rule reduced raw loss by 1.64% against pooling, but its extra benefit over the own-only control was inconclusive. Delayed partner activity beat the live signals in every seed. It also failed the wall. The added policy cost outweighed the short-task savings. The [findings](mind/coupled/README.md), [learning curves and controls](mind/coupled/results/RESULTS.md), [reproduction](mind/coupled/REPRODUCE.md) and [remote checkpoint verification](mind/coupled/results/restore.json) preserve the negative result.
+
+Follow-ups on [speaker-regulated memory](mind/writegate/README.md), [joint address recurrence](mind/recall/README.md) and [timing](mind/lagcheck/README.md) each missed the 2% paid opportunity threshold. The [research ledger](mind/CONTINUE_RESEARCH.md) records the next test. Both exam panels remain sealed.
+
 ### Preserving previously learned programs
 
 **The preservation screen missed the 2% cutoff.** Keeping any subset of the previous generation’s addresses could save at most 0.125% of charged bits on the measured home continuations. See [the controlled intervention](mind/protect/README.md) and [the transfer learning curves](mind/fusion/results/learning.png).

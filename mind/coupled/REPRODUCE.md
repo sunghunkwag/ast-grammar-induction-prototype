@@ -42,3 +42,16 @@ Only a qualifying interaction screen and passed causal checks enable the trainin
 From the original published checkout with the same build, published proofs, verified inputs and Git origin, use `python3 -m coupled.restore`. This fetches the [separate checkpoint](https://github.com/sunghunkwag/ast-grammar-induction-prototype/tree/mind/coupled-state) without replacing local files, reconstructs seed 16 from birth, checks four state hashes, and compares 512 additional donor predictions and two fresh recipient trajectories. Publication mode is restricted to creating a new ref. The [wake receipt](results/restore.json) records the verified remote commit.
 
 The two independent exam panels remain sealed. These instructions exercise development data only.
+
+## Two follow-up screens
+
+Run the receipt checks in the original archive without refitting. The recall screen uses the original fusion donor snapshots and the timing check uses the newer coupled donors.
+
+```sh
+make -f recall/Makefile build/recall
+make -f lagcheck/Makefile build/lagcheck
+python3 -c 'from recall.screen import verify; print(verify()["decision"])'
+python3 -c 'from lagcheck.screen import verify; print(verify()["decision"])'
+```
+
+To remeasure both in a separate worktree containing all sixteen checkpoints of each kind, run `make -f recall/Makefile recall-screen` and `make -f lagcheck/Makefile lagcheck-screen`. The original receipt used the published evidence file as a dependency. Neither screen reads fresh development newcomers or independent exam data.
