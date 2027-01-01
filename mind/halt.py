@@ -20,7 +20,7 @@ def stop():
         handle=os.pidfd_open(pid)
         try:
             args=(root/"cmdline").read_bytes().split(b"\0")
-            drivers = {b"writegate.screen", b"interaction.screen", b"protect.screen", b"fusion.intervene", b"fusion.run", b"fusion.screen", b"birth.screen",
+            drivers = {b"coupled.controls", b"coupled.run", b"writegate.screen", b"interaction.screen", b"protect.screen", b"fusion.intervene", b"fusion.run", b"fusion.screen", b"birth.screen",
                        b"lens.screen", b"lens.run", b"trust.run", b"trust.screen",
                        b"hiring.run", b"judge.foreign", b"judge.reallocate"}
             if ((root/"cwd").resolve()!=Path.cwd() or
