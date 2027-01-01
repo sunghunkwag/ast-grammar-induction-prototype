@@ -78,10 +78,15 @@ def _schedules(a):
 
     for w in range(9):
         for phase in (0,1):
-            prices,by_schedule,by_prior,optima = {},{},{},{}
+            prices,by_schedule,by_prior,optima,native = {},{},{},{},{}
             for s in range(16):
                 key = (s,w,phase)
                 costs,hashes = a["costs"][key],a["hashes"][key]
+                for trace,slots in ((0,slice(0,4)),(2,slice(4,6))):
+                    packet = (trace,a["states"][key][trace])
+                    columns = tuple(hashes[slots])
+                    check(native.setdefault(packet,columns)==columns,
+                          "Repeated native packet changed its selected slots")
                 for path,loss in zip(hashes,costs,strict=True):
                     check(np.array_equal(prices.setdefault(path,loss),loss),
                           "Same wire predictions have different prices")
