@@ -132,7 +132,8 @@ def _work(doc, costs, hashes, states, scales):
     # arithmetic for the frozen group beyond the 200-bit boundary.
     check(doc["fits"] == 2*VISITS and doc["fit_rows"] == 2*VISITS*8*2*(512-64)
           and doc["shadow_predictions"] == 2*VISITS*1600*168
-          and doc["coefficient_updates"] == 2*VISITS*65*(144*1600+24*200),
+          and doc["evaluated_coordinates"] == 2*VISITS*65*168*1600
+          and doc["enabled_coordinate_updates"] == 2*VISITS*65*(144*1600+24*200),
           "Unexpected fit, prediction or update counts")
     wake = doc["wake"]
     check(wake["seed"] == 16 and wake["matched"] is True and wake["next_predictions"] == 119*8
