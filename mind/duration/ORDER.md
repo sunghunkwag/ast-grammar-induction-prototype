@@ -1,0 +1,3 @@
+# Sensitivity to the order of history
+
+Apply the [prior order protocol](../merging/ORDER.md) to the duration experiment without changing its schedule, thresholds or tie rules. Replace the merge mask with the age mask and use the new archived query traces. The corresponding private, never and local comparisons are the private mixture over masks, the age-independent estimator and the destination-trained rule (83, 77 and 86). Report the chronological curve first and the results for all 2,520 schedules. Keep the last-pair and initial-pair comparisons. Include the final window against private and local training under every single omission, especially the changed weather period. No order selects a rule for subsequent use. Apply the [registered interpretation](SCREEN.md).
