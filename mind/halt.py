@@ -21,7 +21,7 @@ def stop():
         try:
             args=(root/"cmdline").read_bytes().split(b"\0")
             if ((root/"cwd").resolve()!=Path.cwd() or
-                (b"judge.foreign" not in args and
+                (b"judge.foreign" not in args and b"judge.reallocate" not in args and
                  not any(Path(os.fsdecode(a)).name in ("compare.py","lifetime.py") for a in args))):
                 raise RuntimeError("Driver identity mismatch")
             signal.pidfd_send_signal(handle, signal.SIGTERM)

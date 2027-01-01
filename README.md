@@ -8,9 +8,11 @@ The sandboxed learner receives each bit only after the external judge has scored
 
 **The transfer test fell short.** From the first donor pass to the second, 10 of 16 seeds improved on average across six development newcomers. The mean saving was 0.0362 bits per byte, with a paired 95% interval of [−0.0080, +0.0804]. Shared programs hurt on source code, machine code and sonar. See [losses and costs](mind/results/RESULTS.md) and [all paired observations](mind/results/paired.csv).
 
+A [lone learner given all historical steps](mind/results/REALLOCATION.md) nearly closed the remaining gap. Generation 2 saved 0.0079 bits per byte against solo replay, with a paired 95% interval of [−0.0815, +0.0973]. Including donor program charges split over six newcomers raised the shared cost to 27.6041 bits per byte against 12.2520 for solo replay. The [work ledger](mind/results/work.json) includes search, evaluation and diagnostics.
+
 The judge rejected all 100 no-op panels and passed 100 suffix checks. The latest kernel benchmark reached a median 13.40 million resident-plus-challenger steps per CPU-second. The separate per-bit judge was slower. A [remote restore](mind/results/comparison-wake.json) reproduced the following 512 predictions and the whole updated state.
 
-Even a perfect choice of one previous donor saved only 1.06% on home data, below the 2% cutoff. No seed could pay for an extra dense resident upfront in the first pass. [The follow-up analysis](mind/results/FINDINGS.md) covers both negative results, the [two rounds across 24 development worlds](mind/results/lifetime.csv) and [a second verified restore](mind/results/continued-wake.json). See [build and recovery instructions](mind/README.md). The 12 exam kinds and 12 replication kinds remain unopened.
+Even a perfect choice of one previous donor saved only 1.06% on home data, below the 2% cutoff. No seed could pay for an extra dense resident upfront in the first pass. [The follow-up analysis](mind/results/FINDINGS.md) covers both negative results, the [two rounds across 24 development worlds](mind/results/lifetime.csv) and [a second verified restore](mind/results/continued-wake.json). An [uninterrupted replay from birth](mind/results/from-birth.json) reproduced the state after every visit. The current mutation rule cannot propose odd offsets above 11. See [build and recovery instructions](mind/README.md). The 12 exam kinds and 12 replication kinds remain unopened.
 
 ## Earlier AST prototypes
 
