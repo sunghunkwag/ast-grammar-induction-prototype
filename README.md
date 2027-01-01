@@ -4,9 +4,19 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Can experience teach a new learner how long a pattern will last?
+
+**The first improvement came from learning to ignore run age.** A [16-seed study](mind/duration/README.md) tested whether the time since a bit last changed helps predict the next change. Average loss fell by 0.07599 bits per byte from round one to two. By then all nine destinations had dropped every age boundary. Two more rounds changed zero forecasts. Across [2,520 orders](mind/duration/results/ORDER.md) of the same experience, none improved at all three transitions.
+
+![Historical learning plateau and late losses against two local controls](mind/duration/results/curve.png)
+
+Even with perfect selection, all 256 rules together improved **0 of 144** home comparisons against the full reference. Allowing every possible boundary and separate choices at each position put the [upper bound at 0.11270%](mind/duration/results/PARTITION.md), below the 2% requirement. A [follow-up calculation](mind/duration/results/RATES.md) reproduced 78.24% of the observed decline in change rates after randomizing the order of changes within each position. The effect missed the registered checks for explaining the decline. These exploratory results leave transfer to new domains unverified.
+
+[Full results and controls](mind/duration/results/RESULTS.md) · [Reproduction and cost](mind/duration/REPRODUCE.md) · [Research ledger](mind/CONTINUE_RESEARCH.md)
+
 ### Did the learner improve as experience accumulated?
 
-**Only 12 of 2,520 acquisition orders produced three positive, nonshrinking gains.** The [latest experiment](mind/merging/README.md) asked whether histories that predict similar continuations could share a private state. In the original order, average loss across three query prefixes fell at every round. The third gain shrank by 78%, and prediction over the last 100 bytes worsened. Across [all orders of the same historical segments](mind/merging/results/ORDER.md), average prefix loss rose slightly at every round. These orders reuse the same nine homes.
+**Only 12 of 2,520 acquisition orders produced three positive, nonshrinking gains.** The [merging experiment](mind/merging/README.md) asked whether histories that predict similar continuations could share a private state. In the original order, average loss across three query prefixes fell at every round. The third gain shrank by 78%, and prediction over the last 100 bytes worsened. Across [all orders of the same historical segments](mind/merging/results/ORDER.md), average prefix loss rose slightly at every round. These orders reuse the same nine homes.
 
 ![Learning curve over four rounds, alongside private controls and the final 100 bytes](mind/merging/results/curve.png)
 
