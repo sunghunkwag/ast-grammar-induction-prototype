@@ -1,0 +1,15 @@
+{
+  "files": {
+    "merging/VETO.md": "f52050b8555d3001778510925bf6ececcba432a534c914f0bab1062fc4e325da",
+    "merging/veto.py": "f61508a635812312e8b12a11334703b3732e86d51a00914b9252e3b7bad568f8",
+    "merging/pairs.py": "9b595a85ec4a944f10caed1a025ceb9319820c7e78940fb3f88804edc495cc0f",
+    "carry/prior.py": "2aca28ab8fd23d84965293699c052e6e524d30285307514d2a66c240f656e097",
+    "tests/test_merging_veto.py": "eb8ef93f5b774177eb5b5076c235200af12e13f07c3f6c932277fa2ba97b2da2",
+    "tests/test_merging_pairs.py": "5f9ab5f2be5baa47c91c42268fa59eb175cd5482fe820c7ef4a19d9d59a20561",
+    "merging/results/paths.npz": "68216e7d7aaa95ffc8598d6662a7db6c73fdd4e56ac636f93c3bf7508a0b631d",
+    "merging/results/summary.json": "97364a2eca264fb81fb5d7a9efac64a24dbe5f3e77e94d17dfc3243e26707a9d"
+  },
+  "sha256": "0e9d7f3d86f151b0917e95eb11789f2678a326a3c8d13831bbf341ff82e64718",
+  "elapsed_s": 21.766051852013334,
+  "cpu_s": 53.910681725
+}
