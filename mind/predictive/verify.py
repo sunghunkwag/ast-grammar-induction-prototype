@@ -43,7 +43,7 @@ def verify():
     check(states==wake["reconstructed"] and wake["identical_state"] and wake["matched_home_visits"]==36
           and wake["matched_donor_states"]==4 and wake["next_predictions"]==952 and
           wake["final_sha256"]==sample["final_sha256"] and wake["baseline"]==sample["baseline"] and
-          wake["steps"]==2440960, "Incomplete restart")
+          wake["steps"]==2492160 and wake["cache_size"]==64, "Incomplete restart")
     check(all(r["decision"]=="refine" for r in d["attempts"][:-1]) and
           d["attempts"][-1]=={k:d[k] for k in ("steps","decision","evaluations","fits")} and
           d["total_steps"]==d["steps"]*len(d["attempts"])+wake["steps"], "Unmatched search accounting")

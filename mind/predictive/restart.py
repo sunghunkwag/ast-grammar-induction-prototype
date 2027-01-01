@@ -2,6 +2,7 @@
 from hashlib import sha256
 from struct import Struct
 import time
+import subprocess
 
 from compare import cpu, digest
 from coupled.run import path
@@ -45,21 +46,39 @@ def verify_wake(state, metadata, streams, record):
         middle = live.snapshot()
         uninterrupted = live.score(data[SPLIT:], 9, trace=True)
         final = live.snapshot()
+        live.start(9)
+        synchronized = live.snapshot()
     with CoupledSession(SEED, middle) as restored:
         check(restored.snapshot() == middle, "Restart altered the support state")
         suffix = restored.score(data[SPLIT:], 9, trace=True)
         check(suffix == uninterrupted and restored.snapshot() == final,
               "Restart changed subsequent forecasts or state")
+        restored.start(9)
+        check(restored.snapshot()==synchronized, "Sync changed restart equivalence")
+    with CoupledSession(SEED,rebuilt,arm="pool") as unsplit:
+        single=unsplit.score(data,9,trace=True)
+        original=unsplit.snapshot()
+        unsplit.start(9)
+        check(unsplit.snapshot()==synchronized,"Equivalent save points differ")
+        steps+=single["steps"]
+    off,size,source=map(int,subprocess.check_output(["build/predictive_layout"]).split())
+    check(size==64 and original[:off]==final[:off] and original[off+size:]==final[off+size:]
+          and final[off:off+size]==middle[source:source+size] and
+          synchronized[off:off+size]==original[source:source+size],
+          "Unexpected difference outside the active rule cache")
     steps += prefix["steps"] + uninterrupted["steps"] + suffix["steps"]
     packets = prefix["packets"] + suffix["packets"]
     trace = sha256(b"".join(PACKET.pack(*p) for p in packets)).hexdigest()
-    final_hash = sha256(final).hexdigest()
-    check(len(packets) == 1600 and trace == record["baseline"]
+    final_hash = sha256(original).hexdigest()
+    check(packets==single["packets"] and len(packets) == 1600 and trace == record["baseline"]
           and final_hash == record["final_sha256"], "Restart differs from unsplit observer")
-    check(steps == 256*(36*256+200+200-SPLIT), "Incorrect physical restart work")
+    check(steps == 256*(36*256+400+200-SPLIT), "Incorrect physical restart work")
     return dict(seed=SEED, checkpoint_sha256=checkpoint_hash, reconstructed=reconstructed,
                 state_sha256=reconstructed[-1], matched_donor_states=4, matched_home_visits=36,
                 support_offset=OFFSET, split_bytes=SPLIT, restart_sha256=sha256(middle).hexdigest(),
                 suffix_sha256=suffix["all_sha256"], next_predictions=len(suffix["packets"]),
                 baseline=trace, final_sha256=final_hash, identical_state=True, steps=steps,
+                split_sha256=sha256(final).hexdigest(), synchronized_sha256=sha256(synchronized).hexdigest(),
+                cache_offset=off, cache_size=size, active_offset=source,
+                cache_differences=sum(a!=b for a,b in zip(original[off:off+size],final[off:off+size])),
                 cpu_s=cpu()-used, elapsed_s=time.monotonic()-start)

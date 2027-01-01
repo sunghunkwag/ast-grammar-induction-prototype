@@ -24,7 +24,7 @@ from predictive.restart import verify_wake
 from predictive.score import ALL, summarize
 
 DEST=Path("predictive/results")
-FILES=("predictive/SCREEN.md","predictive/Makefile","predictive/maps.py","predictive/score.py",
+FILES=("predictive/SCREEN.md","predictive/layout.c","build/predictive_layout","predictive/Makefile","predictive/maps.py","predictive/score.py",
        "predictive/screen.py","predictive/observer.c","predictive/restart.py","build/predictive",
        "judge/predictive.py","tests/test_predictive.py","interaction/fit.py","coupled/results/states.csv",
        "coupled/results/evidence.json","worlds/manifest.tsv","build/coupled")
@@ -112,6 +112,8 @@ def main():
             if d["decision"]!="refine":
                 break
         row,=(r for r in rows if r["seed"]==16 and r["world"]==0 and r["phase"]=="support")
+        DEST.mkdir(exist_ok=True)
+        Path("local/predictive-attempt.json").write_text(json.dumps(rows))
         wake=verify_wake(*restore(16),streams(),row)
         check(files=={k:digest(Path(k)) for k in FILES},"Inputs changed")
         DEST.mkdir(exist_ok=True)
