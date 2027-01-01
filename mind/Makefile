@@ -37,3 +37,15 @@ compare: build/learner build/box_test
 	python3 compare.py
 stop:
 	python3 halt.py
+
+HIRING = $(BASE) hiring/router.c
+HIRING_HEADERS = $(HEADERS) hiring/router.h
+build/hired: $(HIRING) hiring/worker.c $(HIRING_HEADERS) | build
+	$(CC) $(CFLAGS) -Ihiring $(HIRING) hiring/worker.c -lm -o $@
+build/hiring_test: $(HIRING) tests/hiring_test.c $(HIRING_HEADERS) | build
+	$(CC) $(CFLAGS) -Ihiring $(HIRING) tests/hiring_test.c -lm -o $@
+.PHONY: hiring-prove hiring-run
+hiring-prove: build/learner build/hired build/hiring_test build/box_test
+	python3 -m hiring.controls
+hiring-run: build/hired
+	python3 -m hiring.run
