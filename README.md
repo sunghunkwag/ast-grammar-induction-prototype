@@ -4,6 +4,10 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Cross-domain address generation
+
+**The sustained transfer gate failed.** Three causal generators reached 0, 1 and 0 of the required 12 qualifying seeds. At the generation 4 endpoint, pooling prior experience saved 5.39% raw prediction loss over joint trust and 2.06% over the strongest local replay control on the six development streams. The new program cost exceeded the raw savings. The [findings](mind/fusion/FINDINGS.md), [full matched results](mind/fusion/results/RESULTS.md), [reproduction commands](mind/fusion/REPRODUCE.md) and [remote wake](mind/fusion/results/restore.json) preserve all outcomes. No sealed data was used.
+
 ### Which address programs should a neuron inherit?
 
 **The perfect birth choice missed the 2% cutoff.** Exhausting all 256 inheritance masks on 144 home visits saved 1.01% after charges. The [screen and all mask losses](mind/birth/README.md) cover 36,864 full learning trajectories. This family was skipped. The [research ledger](mind/CONTINUE_RESEARCH.md) records what to test next.

@@ -2,6 +2,8 @@
 
 **The transfer result was inconclusive.** [All losses and costs](results/RESULTS.md) include two development generations, 16 paired seeds and six newcomers. [Reallocating all donor steps to solo replay](results/REALLOCATION.md) also left the advantage uncertain. No sealed exam or replication family was opened. The historical `mind/seed` ref was unavailable. This study defines a try as one byte. Its losses cannot be directly compared with the historical ones.
 
+The [cross-domain generator](fusion/FINDINGS.md) improved fixed-budget endpoint prediction across the six public development streams. None of the three variants cleared the four-generation gate.
+
 The [inheritance screen](birth/README.md) found only 1.01% potential savings from choosing a subset of the previous donor’s addresses at birth.
 
 The [hidden representation experiment](lens/README.md) tested three causal rules. All three failed the [four-generation gate](lens/results/RESULTS.md).

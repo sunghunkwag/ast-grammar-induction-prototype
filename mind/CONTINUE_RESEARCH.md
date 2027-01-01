@@ -10,11 +10,11 @@ Keep the research on `mind/living-core`. Use English, C learners inside the exis
 * [Hidden representations](lens/README.md) — retrospective 3.47%, only 1, 3 and 2 of 16. Retired all three. Do not use another variation of the same per-slot voice interpolation.
 * [Birth intervention](birth/README.md) — 1.01106% charged ceiling for static last-donor address masks. Omit this family. Both sealed panels remain unopened.
 
+* [Cross-domain synthesis](fusion/FINDINGS.md) — 3.31091% hindsight headroom, then 5.39% raw endpoint savings versus joint trust at 200 bytes. The first generation already held almost all of the benefit. Pool, agreement and residual variants reached only 0, 1 and 0 qualifying seeds. Retire this family as candidates. Keep the measured pooled control as a stronger reference.
+
 ## Next mechanism to investigate
 
-Generate new addresses from transferable experience. Each donor currently overwrites all eight addresses, and the draw used for mutation excludes odd offsets above eleven. Test whether combining evidence across donors can generate useful combinations of taps that the last parent never offered. Favor a continuous learned proposal distribution over tap positions, conditioned on learned private vectors and relative past performance. Maintain one persistent, fixed-size proposal rule. After a trial has accumulated future losses against an equal-age local challenger, use only those disclosed outcomes for the next proposal. Never import the underlying observations. Rewrites must form genuine new address programs. Avoid a catalogue of hand-coded masks.
-
-Screen this separately before implementing a learner. Compare with unbiased uniform mutations, original mutations, a frozen proposal, a fresh local proposal and an ablation that removes the transferable evidence. Match the number and age of shadows and charge proposal and evaluation work. Keep the previous causal reference and strong solo schedule in view. If this mechanism fails, diagnose the failure and design a materially different one. Preserve negative findings and all registered decisions.
+Test retention of useful program combinations across generations. A small change in the pooled proposal distribution still changed about five out of seven nonconstant programs in generation 4. Measure how much protecting earlier conjunctions can save before implementing a causal consolidation rule.
 
 ## Rules for the next round
 

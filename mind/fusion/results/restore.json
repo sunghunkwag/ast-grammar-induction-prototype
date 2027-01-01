@@ -1,0 +1,21 @@
+{
+  "verified_births": {
+    "pool": "61a59e6b8349e9c8eff3b9f58880599ff65e7563fb59b607910d5947c767271a",
+    "agree": "51515e2eb9be51a2e61c2cd3fbda72beff9f145665544f3752135445e4f99441",
+    "residual": "866561360f75b9fe28297d39b360b8533efe921639fa88436209e2e8c0fe65c1"
+  },
+  "branch": "refs/heads/mind/fusion-state",
+  "commit": "f2b6ee23533283c99bc25bd54a44601ab95cdb61",
+  "checkpoint_sha256": "bd2e9b81608ab97073f462f39e362761a669f52bb3ca2c0f002fbffea5f87201",
+  "checkpoint_bytes": 211244,
+  "seed": 16,
+  "matched_donor_states": 4,
+  "matched_home_visits": 36,
+  "state_sha256": "9de2c94c706a87239a9f3cde5052bc61807785938c45423702915b60f0c5d0d3",
+  "state_bytes": 6699728,
+  "next_predictions": 512,
+  "after_sha256": "8334bbbed26fb9dad776d337115f416493bbf213f06e052d31f4af1b1bfa9a75",
+  "identical_state": true,
+  "steps": 2699264,
+  "cpu_seconds": 4.957123305
+}
