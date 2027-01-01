@@ -4,6 +4,14 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Learning from prediction errors
+
+**Both home screens missed the 2% cutoff.** The [reversible prediction study](mind/innovation/README.md) found only 0.000585% charged opportunity. A filter learned from other homes made fewer errors at greater depth, but the private network spent more bits predicting those errors. Keeping raw inputs and [calibrating confidence from disagreement](mind/calibration/README.md) gave 0.014839% in hindsight and increased cost by 0.00850% when choosing on earlier support.
+
+The [disjoint windows](mind/innovation/results/WINDOWS.md) show why early savings alone can mislead. Transferred filters beat unchanged input initially in three of nine home means and trailed by the last window. Local filters had access to earlier destination training data and beat transferred filters in all three aggregate windows. No new learner qualified for newcomer testing. See the [reproduction guide](mind/innovation/REPRODUCE.md) and [research ledger](mind/CONTINUE_RESEARCH.md).
+
+![Raw savings by disjoint observation window, including paired uncertainty](mind/innovation/results/windows.png)
+
 ### Shared knowledge and private specialization
 
 **The [whole-bank comparison](mind/specialize/README.md) missed the 2% implementation cutoff.** On nine familiar streams and 16 paired seeds, choosing a shared forecast, a private bank or a private frequency estimate by recent competition gave at most 0.228% charged savings for the registered tree. A rule fitted on the other eight homes increased cost by 0.121% against the pool. Adding local updates increased the gap to 0.288%. The [individual decisions](mind/graft/README.md) offered 3.201% raw savings in hindsight, equivalent to **0.556% charged**. Random contexts came close. Previous-block updates reduced the gap to the pool but still increased cost by 0.046%. Both measurements used fresh home fragments and kept the evaluation panels closed.

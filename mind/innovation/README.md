@@ -38,6 +38,12 @@ The diagnostic then used the first 256, 512, 768 and 1,024 bytes of each other h
 
 The one-lag sign never changed. Deeper filters changed signs without sustained improvement. Each destination had one deterministic sequence per depth. This intervention measured the count alone. The [calibration follow-up](../calibration/SCREEN.md) keeps raw inputs intact and asks whether disagreement predicts unreliable forecasts.
 
+## When the difference appeared
+
+A [post hoc comparison](WINDOWS.md) retained the frozen support choices and decomposed the cumulative losses into three [nonoverlapping windows](results/WINDOWS.md). Transferred filters saved 0.10845 bits per byte versus untransformed fresh workers over the initial 25 bytes. Only three of nine home means improved. Omitting one home at a time gave a range from −0.05791 to +0.16149. By bytes 101–200 the same comparison cost an extra 0.15231 bits per byte. The local alternative used 1,024 earlier bytes from that destination. It beat the transferred filters in each aggregate window. These results do not imply that a newcomer already has that local history.
+
+![Comparison on three disjoint windows](results/windows.png)
+
 ## Work and evidence
 
 The main run used 290 fits over 2,227,200 rows and 4,609,600 switch decisions. It priced 6,912 trajectories, 6,764 distinct within fragments. Both byte-81 restarts reproduced 952 remaining packets each. Including those checks, the run used **177,212,928 neuron steps**, 822.70 CPU seconds and 284.55 elapsed seconds.
