@@ -4,6 +4,16 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Can another domain teach a learner when to reuse memory?
+
+**Reusing private memory helped. The transferred rule still lost to private adaptation in all three prediction windows.** A [16-seed study](mind/regimes/README.md) let a recipient reopen earlier patterns of change. In the last 100 bytes, the transferred rule saved 0.32470 bits per byte over denying access and 0.04500 over fitting on the same volume of local history. It cost 0.02714 more than learning online from the recipient's own stream. The full comparison found **zero additional charged savings** across 144 visits.
+
+![Chronological loss and paired prediction differences against local controls](mind/regimes/results/curve.png)
+
+An [independent replay of 14,776 profile returns](mind/regimes/results/CARRYOVER.md) found that keeping earlier counts increased the benefit of reading a profile by 0.24464 bits per byte. The [combined saving fell from 0.43238 to 0.04921](mind/regimes/results/OMISSIONS.md) when EEG and microscopy were omitted. Even allowing ideal read decisions after seeing each group gave an [upper bound of 0.45364%](mind/regimes/results/BOUND.md) for this fixed archive. Only [23 of 2,520 orders](mind/regimes/results/ORDER.md) produced three positive nonshrinking gains. This home study missed the 2% requirement for a new native learner.
+
+[All comparisons](mind/regimes/results/RESULTS.md) · [Costs and reproducibility](mind/regimes/REPRODUCE.md) · [Research ledger](mind/CONTINUE_RESEARCH.md)
+
 ### Can experience teach a new learner how long a pattern will last?
 
 **The first improvement came from learning to ignore run age.** A [16-seed study](mind/duration/README.md) tested whether the time since a bit last changed helps predict the next change. Average loss fell by 0.07599 bits per byte from round one to two. By then all nine destinations had dropped every age boundary. Two more rounds changed zero forecasts. Across [2,520 orders](mind/duration/results/ORDER.md) of the same experience, none improved at all three transitions.
