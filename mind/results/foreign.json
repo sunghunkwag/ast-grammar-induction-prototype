@@ -1,0 +1,162 @@
+{
+  "ordinary_charged_bits": 381904.43148852355,
+  "oracle_charged_bits": 377872.76845761354,
+  "savings_bits": 4031.6630309100146,
+  "charged_ceiling_pct": 1.0556732780491886,
+  "raw_ceiling_pct": 1.7201657202923275,
+  "paired_seed_pct": {
+    "mean": 1.0518781411909504,
+    "lower": 0.8203194308841119,
+    "upper": 1.2834368514977887,
+    "wins": 16,
+    "pairs": [
+      0.365288627472208,
+      1.7311575886581279,
+      0.8934626310482988,
+      0.5474502960347839,
+      0.4918809267288551,
+      1.3420983188942477,
+      1.2264884991636957,
+      1.1677882011822025,
+      1.3812505854334782,
+      1.5244963551320567,
+      0.29159942823782103,
+      1.0765802708789827,
+      1.3522453018639997,
+      1.3666371512471878,
+      1.2335140703110667,
+      0.8381120067681926
+    ]
+  },
+  "dense_child_bits": 16512,
+  "max_possible_foreign_bits": 13749.342867520601,
+  "omit_bundle_selection": true,
+  "omit_upfront_dense_birth": true,
+  "trajectories": 720,
+  "all_diagnostic_steps": 23592960,
+  "steps_per_selected_arm": 4718592,
+  "seeds": [
+    {
+      "seed": 1,
+      "ordinary": 23726.053720161413,
+      "oracle": 23639.385144173717,
+      "max_foreign_bits": 13269.284668260516,
+      "can_afford": false
+    },
+    {
+      "seed": 2,
+      "ordinary": 24335.431566742,
+      "oracle": 23914.14689644164,
+      "max_foreign_bits": 13749.342867520601,
+      "can_afford": false
+    },
+    {
+      "seed": 3,
+      "ordinary": 23662.581017128985,
+      "oracle": 23451.16469819941,
+      "max_foreign_bits": 13284.332450920056,
+      "can_afford": false
+    },
+    {
+      "seed": 4,
+      "ordinary": 23590.61984245069,
+      "oracle": 23461.472924286754,
+      "max_foreign_bits": 13225.79070650638,
+      "can_afford": false
+    },
+    {
+      "seed": 5,
+      "ordinary": 23128.849652080997,
+      "oracle": 23015.083252070617,
+      "max_foreign_bits": 12753.799366615849,
+      "can_afford": false
+    },
+    {
+      "seed": 6,
+      "ordinary": 24279.023977539655,
+      "oracle": 23953.175604893164,
+      "max_foreign_bits": 13641.440045892634,
+      "can_afford": false
+    },
+    {
+      "seed": 7,
+      "ordinary": 24189.716205972625,
+      "oracle": 23893.032118726034,
+      "max_foreign_bits": 13534.687522266466,
+      "can_afford": false
+    },
+    {
+      "seed": 8,
+      "ordinary": 23797.553322179185,
+      "oracle": 23519.648302312733,
+      "max_foreign_bits": 13437.081033787294,
+      "can_afford": false
+    },
+    {
+      "seed": 9,
+      "ordinary": 23787.98226633221,
+      "oracle": 23459.410622015683,
+      "max_foreign_bits": 13403.044832760037,
+      "can_afford": false
+    },
+    {
+      "seed": 10,
+      "ordinary": 24044.598779210297,
+      "oracle": 23678.03974721511,
+      "max_foreign_bits": 13570.555011595192,
+      "can_afford": false
+    },
+    {
+      "seed": 11,
+      "ordinary": 23649.802772547297,
+      "oracle": 23580.840082883176,
+      "max_foreign_bits": 13200.434587708787,
+      "can_afford": false
+    },
+    {
+      "seed": 12,
+      "ordinary": 24240.171553110333,
+      "oracle": 23979.206648542327,
+      "max_foreign_bits": 13614.027312069624,
+      "can_afford": false
+    },
+    {
+      "seed": 13,
+      "ordinary": 24060.861280864407,
+      "oracle": 23735.499414605903,
+      "max_foreign_bits": 13525.481825607949,
+      "can_afford": false
+    },
+    {
+      "seed": 14,
+      "ordinary": 24075.0053242012,
+      "oracle": 23745.987357275928,
+      "max_foreign_bits": 13516.119637003467,
+      "can_afford": false
+    },
+    {
+      "seed": 15,
+      "ordinary": 23463.295393793283,
+      "oracle": 23173.872343752195,
+      "max_foreign_bits": 13132.353229823,
+      "can_afford": false
+    },
+    {
+      "seed": 16,
+      "ordinary": 23872.88481420897,
+      "oracle": 23672.803300219144,
+      "max_foreign_bits": 13400.522407366157,
+      "can_afford": false
+    }
+  ],
+  "wall_seconds": 59.457458130000305,
+  "cpu_seconds": 41.079024228,
+  "verified_snapshots": 16,
+  "verified_shared_rows": 144,
+  "verified_empty_rows": 144,
+  "binary": "aa4c43c42f33735eda57ba585ee99ea1b3677e79e95a4ad1763cc27924f06b74",
+  "plan": "2d955cd9bc428d0e552db875556b93512d48dc66262be7cbb274aeff243e46d9",
+  "script": "329a1ec5c2ffc2b57f792d9e61f6d44c23421f86abcc246c166356d5590648b6",
+  "donor_minus_one": "empty birth",
+  "csv_sha256": "34c6011ccbdf2896f657dce18f01c5aed7c7ee0a1cedae857fa63a029eecc11e"
+}

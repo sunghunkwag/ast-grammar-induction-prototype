@@ -1,14 +1,16 @@
 # Intelligence Research Project
 
-The new [mind](mind/) branch experiment trains a network of locally learning C neurons directly on real bit streams. It shares address programs across worlds and keeps learned observations private. The [development plan](mind/PLAN.md) fixes the charges, comparisons and failures that prevent a transfer claim. The [input manifest](mind/worlds/manifest.tsv) identifies public observations by digest.
+The [mind experiment](mind/README.md) trains a network of locally learning C neurons directly on real bit streams. It shares address programs across worlds and keeps learned observations private. The [development plan](mind/PLAN.md) fixes the charges, comparisons and failures that prevent a transfer claim. The [input manifest](mind/worlds/manifest.tsv) identifies public observations by digest.
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
 ### First results
 
-**The transfer test fell short.** After two donor passes, 10 of 16 seeds improved on six development newcomers. The mean saving was 0.0362 bits per byte, with a paired 95% interval of [−0.0080, +0.0804]. Shared programs hurt on source code, machine code and sonar. See [losses and costs](mind/results/RESULTS.md) and [all paired observations](mind/results/paired.csv).
+**The transfer test fell short.** From the first donor pass to the second, 10 of 16 seeds improved on average across six development newcomers. The mean saving was 0.0362 bits per byte, with a paired 95% interval of [−0.0080, +0.0804]. Shared programs hurt on source code, machine code and sonar. See [losses and costs](mind/results/RESULTS.md) and [all paired observations](mind/results/paired.csv).
 
 The judge rejected all 100 no-op panels and passed 100 suffix checks. The latest kernel benchmark reached a median 13.40 million resident-plus-challenger steps per CPU-second. The separate per-bit judge was slower. A [remote restore](mind/results/comparison-wake.json) reproduced the following 512 predictions and the whole updated state.
+
+Even a perfect choice of one previous donor saved only 1.06% on home data, below the 2% cutoff. No seed could pay for an extra dense resident upfront in the first pass. [The follow-up analysis](mind/results/FINDINGS.md) covers both negative results, the [two rounds across 24 development worlds](mind/results/lifetime.csv) and [a second verified restore](mind/results/continued-wake.json). See [build and recovery instructions](mind/README.md). The 12 exam kinds and 12 replication kinds remain unopened.
 
 ## Earlier AST prototypes
 
