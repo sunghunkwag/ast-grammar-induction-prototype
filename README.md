@@ -4,6 +4,16 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Does a transferred learning rule keep helping as evidence arrives?
+
+**The learned dependency graph helped in the first 100 bytes and gave back the gain in the last 100.** Compared with learning the same rule privately, it saved 0.0727 bits per byte in the first 25, saved 0.0428 in the next 75, then cost 0.0505 in the last 100. In a [fixed-width test](mind/edges/results/PERSISTENCE.md), only 2.73% of the gain from fitting on one fragment persisted on the next.
+
+The [graph search](mind/edges/README.md) offered **0.28724%** additional charged headroom. A second study [learned how far a change spreads across positions](mind/span/README.md) and improved **0 of 144** comparisons against its full reference. Even allowing a different optimal transition matrix for every width and query gave a [conservative upper bound of 1.32959%](mind/span/results/CAPACITY.md) against uniform quartiles under the unrounded model. A fixed order control accounted for the observed improvement over the previous menu, almost entirely on one stream.
+
+Both 16-seed home screens missed the 2% threshold. Neither showed three successive improvements. No new native training or independent exam qualified. See the [selection breakdown](mind/edges/results/CHOICES.md), [cost and replay guide](mind/edges/REPRODUCE.md) and [research ledger](mind/CONTINUE_RESEARCH.md).
+
+![Early transfer and later reversal against private learning, with gains by destination](mind/edges/results/transfer.png)
+
 ### Can a better starting point produce sustained transfer?
 
 **Changing the starting weights alone cannot reach the 2% target on these two sets of predictions.** With the predictors and Bayesian update fixed, even allowing a different optimal prior for each entire query gives [upper bounds](mind/carry/results/PRIOR.md) of 0.05660% for switching and 0.11362% for one-bit recurrences over equal weights. The calculation includes rounding and checks 259,200 forecasts against exact posterior ratios. It leaves open methods that change what the recipient learns as new bits arrive.
