@@ -19,10 +19,12 @@ Keep the research on `mind/living-core`. Use English, C learners inside the exis
 * [Timing partitions](cycle/README.md) — phase or phase crossed with a past bit gave 0.98414% hindsight headroom. Applying a same-home support identity to the next fragment retained 0.97808%. Selecting on eight other homes lost 0.30363%. Excluding periods divisible by eight removed the entire gain. Omit fixed cycle partitions. Both screens and their diagnostic replays are complete. No transfer run was authorized. All original coupled donors remain available.
 * [Private context trees](specialize/README.md) — 0.22817% charged opportunity. With the destination support excluded, recent competition lost 0.12061% to pool across homes. Updating from previous blocks lost 0.28848%. Omit this tree family. Receipt, complete home panel and checkpoint verification published.
 * [Resident specialization](graft/README.md) — 0.55559% charged, 3.20053% raw. Random contexts nearly matched competition. Updating a cross-home assignment beat local updates on all 16 seed means, but still lost to pool on 12. Omit conditional resident masks.
+* [Shared distance and private episodes](neighborhood/README.md) — 0.27862% more headroom from the shared metric. In forward use, historical choices saved 0.35008% over the same procedure using only reference options and 0.26006% over an equal search with shuffled weights. These are external comparisons with costly retrieval. Omit this metric family.
+* [History intervention](neighborhood/FINDINGS.md) — the four-generation pooled prior is exactly identical across the 16 seeds at each generation. At fixed private histories the isolated metric worsened from 6.02085 to 6.04886 bits per byte averaged over prefixes. The last update moved 2 of 256 weight units. A useful learned prior still lacks evidence for compounding improvements.
 
 ## Next mechanism to investigate
 
-Check the [private memory and transferred distance study](neighborhood/SCREEN.md) first, on home offsets 4,425 to 4,825 exclusive. Avoid overlapping work under the comparison lock.
+Check the [selective sharing study](coalition/SCREEN.md) first. Its implementation is frozen at 610ab32. It excludes the destination’s original training visits from every proposed foreign metric. The new fragments finish at offset 5,225 exclusive. Avoid overlapping work under the comparison lock.
 
 Avoid attempting to pass by changing how random seeds couple across generations. Systematic growth should result from accumulating transferable skills. If a new mechanism fails the opportunity test or its three variants fail the gate, use the measured limitation to propose and test a different mechanism.
 
