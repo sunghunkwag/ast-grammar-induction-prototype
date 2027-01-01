@@ -1,0 +1,17 @@
+# Trust in transferred knowledge · feasibility screen
+
+The question is whether to rely on a transferred prediction or to rely on a learner that has seen the same local prefix without imports. The [earlier hiring study](../hiring/README.md) transfers both address programs and a learned scoring matrix. A narrower diagnostic will isolate trust in the matrix. This protocol precedes the screen. No adaptive trust mechanism will be built before the decision.
+
+## Fixed paths
+
+Start from c87fb004af9b226cd8128a3055df398553aa5a89. Use only the nine original home streams, ascending order, first 256 bytes each, paired seeds 1–16. Include the first world even though it has nothing to inherit. Replay the original first-generation full learner. Require identical forecast digests, losses and final checkpoint hashes to the published hiring study. For every world fork a matched eight-neuron cold learner with no address import and a zero scoring matrix. Also fork a local learner that keeps address imports but starts its scoring matrix at zero. Both update from the identical local prefix. Only the full path continues across worlds. No lookahead is available to any predictor. No development newcomers or sealed data are involved.
+
+## One decision
+
+At each bit, in the judge only, take the smaller log loss of **full and cold** after both issued forecasts. This is the exact minimum over every convex blend of these two forecasts with arbitrary hindsight on fixed paths. Grant perfect routing and a free fallback to get an optimistic ceiling. Use the prior common tariff of 1,536 bits per world and 1/65,536 bit per neuron step for 32,768 steps per world in both scores. The primary statistic is 100 times the total saved bits divided by total charged full bits across all nine worlds and 16 seeds. Use the unrounded value. At or above 2% implement a causal trust learner and run the pre-registered four-generation transfer test with 16 matched seeds. Below 2% omit it. No other diagnostic can override this decision.
+
+Publish raw savings, per-world results, seed percentages and paired 95% Student intervals. Also report the ceiling when the second path pays its own program and compute. Report actual diagnostic steps separately. This ceiling does not predict attainable gains or bound methods that alter the component trajectories.
+
+## Is there information available before the outcome?
+
+Calculate two diagnostics that cannot authorize implementation. First, repeat the hindsight calculation for full versus local to isolate the inherited matrix. Second, group observations using only information present before the next bit. Use the sign of the exponentially weighted cold minus full squared prediction error (update rate 1/32, starting at zero per world), the sign of cold minus full within-coalition voter variance, and whether the absolute difference of the two forecast probabilities is at least 1/16. For each of these eight groups report both paths' losses, frequency and hindsight savings. Estimate the optimistic benefit of always using the better path for each group in hindsight, pooled over homes. Group assignments must use the previous error state and the current eight individual predictions. Reproduce the underlying original aggregate forecast at every tick with each vote observer. This restricted diagnostic is in-sample and cannot be presented as a causal policy. Do not transmit any hindsight choices, tables or fitted weights to the learner.
