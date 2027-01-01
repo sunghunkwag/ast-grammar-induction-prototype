@@ -1,4 +1,10 @@
-# ast-grammar-induction-prototype
+# Intelligence Research Project
+
+The new [mind](mind/) branch experiment trains a network of locally learning C neurons directly on real bit streams. It shares address programs across worlds and keeps learned observations private. The [development plan](mind/PLAN.md) fixes the charges, comparisons and failures that prevent a transfer claim. The [input manifest](mind/worlds/manifest.tsv) identifies public observations by digest.
+
+The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
+
+## Earlier AST prototypes
 
 > **Research Note**: This is a single-file recursive self-improvement engine. It is highly fragile and tends to converge on trivial solutions or collapse into syntax errors. It is an exploration of whether statistical grammar learning can rescue a random search process.
 

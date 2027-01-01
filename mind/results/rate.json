@@ -1,0 +1,34 @@
+{
+  "input_sha256": "b6cf06cdf0f4de85bfda16349de8dd29a16dad0771779cdcb46e58994e4e3e82",
+  "trials": [
+    {
+      "cpu_s": 0.860694,
+      "wall_s": 1.132936153000628,
+      "steps": 8388608,
+      "state_changes": 4258,
+      "checksum": 16961270413,
+      "steps_per_cpu_s": 9746330,
+      "steps_per_wall_s": 7404308
+    },
+    {
+      "cpu_s": 0.626137,
+      "wall_s": 0.7961367610005254,
+      "steps": 8388608,
+      "state_changes": 4258,
+      "checksum": 16961270413,
+      "steps_per_cpu_s": 13397400,
+      "steps_per_wall_s": 10536642
+    },
+    {
+      "cpu_s": 0.4371959999999999,
+      "wall_s": 0.6099243440003193,
+      "steps": 8388608,
+      "state_changes": 4258,
+      "checksum": 16961270413,
+      "steps_per_cpu_s": 19187294,
+      "steps_per_wall_s": 13753522
+    }
+  ],
+  "median_steps_per_cpu_s": 13397400,
+  "median_steps_per_wall_s": 10536642
+}
