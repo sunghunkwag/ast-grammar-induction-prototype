@@ -26,3 +26,11 @@ The primary query pool cost 168,772.78 raw bits and 961,461.28 charged bits. The
 A completed run on four workers made 144 transition estimates, 3,456 bounded fits, 228,080 solver evaluations and 2,304 forward scores. Eight fits did not signal convergence. The reported decision uses bounds that include unresolved optimization error. Including reconstruction this run used 46,728,960 physical neuron steps, 342.81 CPU seconds and 115.49 seconds elapsed. The [earlier restart failure and diagnosis](RESTART.md) added 46,780,160 steps. Its exact CPU cost was unavailable. All four seed-16 donor states, 36 home visits and 952 post-restart packets were reproduced. A redundant cache refresh explains why an extra stream entry changed a snapshot digest.
 
 [Registration](SCREEN.md) · [All scalar results](results/visits.csv) · [Every seed and home](results/summary.json) · [Independent bound audit](verify.py) · [Restart evidence](restart.py)
+
+## Follow-up on the apparent 10.11% internal improvement
+
+A [registered post-result test](NULL.md) replicated the voice digests, final states, transition hashes and original squared errors on all 288 support and query visits. One learned scalar coefficient trained on the other eight supports reduced error by **13.52%**, beating the rank-two matrix on every seed mean. Simply multiplying the current difference by −0.5 reduced error by **12.62%**. Even when training levels were shuffled before differencing, the same matrix estimator still saved 9.09%. Compared with shuffled training, real order added 1.02 percentage points [0.49, 1.52]. Compared with the single learned coefficient the rank-two model lost 3.41 points [3.02, 3.76].
+
+Differencing reuses the middle measurement with opposite signs. Even independent levels can give predictable changes. These controls show why a reduction versus zero change alone is weak evidence for transferable temporal knowledge. This analysis used the original fragments and did not affect eligibility. It consumed another 29,491,200 steps and 226.80 CPU seconds in 76.62 seconds.
+
+[All controls](results/null.json) · [Per-visit residual errors](results/null.csv) · [Reproduction commands](REPRODUCE.md)

@@ -4,6 +4,10 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Compact temporal state and recurring memory addresses
+
+**Both mechanisms fell below the 2% charged opportunity threshold.** The [compact state](mind/predictive/README.md) saved at most 0.001006%. A single coefficient predicted the internal changes better. [Grouping observations by recurring time patterns](mind/cycle/README.md) offered 0.984% in hindsight. Choosing a rule on the same home's earlier fragment saved 0.978%, while choosing on the other eight homes increased cost by 0.304%. All timing gains depended on periods divisible by eight. No independent exam kind was opened. The [work ledger and reproduction commands](mind/predictive/REPRODUCE.md) include the [restart discrepancy](mind/predictive/RESTART.md) and its verification.
+
 ### Conditional interactions between neurons
 
 **All three causal rules failed the transfer wall at 0 of 16 qualifying seeds.** The [home diagnostic](mind/interaction/README.md) gave 3.27% fitted opportunity. At the fourth generation the strongest live rule reduced raw loss by 1.64% against pooling, but its extra benefit over the own-only control was inconclusive. Delayed partner activity beat the live signals in every seed. It also failed the wall. The added policy cost outweighed the short-task savings. The [findings](mind/coupled/README.md), [learning curves and controls](mind/coupled/results/RESULTS.md), [reproduction](mind/coupled/REPRODUCE.md) and [remote checkpoint verification](mind/coupled/results/restore.json) preserve the negative result.
