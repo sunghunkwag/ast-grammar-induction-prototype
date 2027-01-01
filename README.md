@@ -10,6 +10,10 @@ The sandboxed learner receives each bit only after the external judge has scored
 
 [Private memory retrieval](mind/neighborhood/README.md) helped when the similarity measure came from other experience. The adaptive comparison saved 0.350% against its restricted control, but the additional hindsight opportunity over the full reference was only **0.279%**. The [generation intervention](mind/neighborhood/FINDINGS.md) found only one distinct sequence of distance weights across all 16 seeds. In isolation, generation four was worse than generation one.
 
+[Excluding the destination from the shared weights](mind/coalition/README.md) and testing all 255 nonempty subsets of the other eight sources gave **0.095%** additional opportunity. In retrieval alone, support-selected source combinations improved four homes, tied four and hurt one. All four screens stayed below the preregistered cutoff. The [reproduction guide](mind/specialize/REPRODUCE.md) includes compute, restart and verification details. The [research ledger](mind/CONTINUE_RESEARCH.md) records the next hypothesis.
+
+![Charged savings in four home studies and effect of generation on the isolated distance](mind/specialize/overview.png)
+
 ### Compact temporal state and recurring memory addresses
 
 **Both mechanisms fell below the 2% charged opportunity threshold.** The [compact state](mind/predictive/README.md) saved at most 0.001006%. A single coefficient predicted the internal changes better. [Grouping observations by recurring time patterns](mind/cycle/README.md) offered 0.984% in hindsight. Choosing a rule on the same home's earlier fragment saved 0.978%, while choosing on the other eight homes increased cost by 0.304%. All timing gains depended on periods divisible by eight. No independent exam kind was opened. The [work ledger and reproduction commands](mind/predictive/REPRODUCE.md) include the [restart discrepancy](mind/predictive/RESTART.md) and its verification.
