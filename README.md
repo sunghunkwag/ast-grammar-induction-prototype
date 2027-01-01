@@ -4,6 +4,14 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Does transfer help before private evidence accumulates?
+
+**The strongest early gain depended on the comparison.** A [prior learned over 513 small programs](mind/automata/README.md) saved 0.272 bits per byte over private refitting in the first 25 bytes. Its advantage over simple local counts was only 0.009 bits per byte, with a 95% donor-panel interval spanning zero. Over 200 bytes, counts won by 0.157 bits per byte. [Matching the probability range](mind/automata/results/RANGE.md) closed 42% of that gap.
+
+[Pooling observations across similar contexts](mind/pooling/README.md) offered **0.062337%** charged savings in hindsight. The program prior search offered **0.000485%**. Both missed the 2% threshold for a new native learner. Both used 16 paired seeds on nine familiar streams with eight distinct donor panels. Neither showed sustained growth across all four history rounds. The independent exams remain sealed. See [paired results](mind/automata/results/WINDOWS.md), [costs and reproduction](mind/automata/REPRODUCE.md) and the [research ledger](mind/CONTINUE_RESEARCH.md).
+
+![Paired savings across three disjoint query windows and the full query](mind/automata/results/windows.png)
+
 ### Can choosing the right donor close the transfer gap?
 
 **Even perfect donor selection left a gap on all nine familiar streams.** In a [matched comparison](mind/branching/results/SOURCES.md), 200 earlier destination bytes identified a best single source seven times. Correcting the remaining two choices could save 0.01650 bits per byte. Even then, the best donor would cost 0.39027 bits per byte more on average than a tree fitted on the same volume of historical destination data. A new recipient would lack that history.
