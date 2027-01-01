@@ -1,0 +1,5 @@
+# Protocol 1 supplement · lifetime continuity
+
+The predeclared last shared lifetime, seed 16, has already seen two 256-byte segments of each of nine donor streams. Its private state contains no newcomer evaluation data. Continue that state from disk for two 24-world rounds. Use the main and [extension](worlds/extension.tsv) development manifests. Start at byte 512 for donors, 200 for six development newcomers to skip their evaluation prefixes, and 0 for the nine new streams. Each visit consumes a fresh 512 bytes in ascending handle order. Never wrap or repeat exhausted streams. Record the original charges and checkpoint identities. These observations test lifetime continuity and resource usage only. They cannot open a gate.
+
+The earlier perfect hiring check used fixed predictions plus a free selector informed by the actual next bit. It met the 2% feasibility threshold. Before changing the credit or birth rules, estimate a narrower ceiling on the nine donors for that specific intervention. Leave it out if that estimate is below 2%. Do not transfer the selector or its answers.

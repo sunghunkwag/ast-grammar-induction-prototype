@@ -36,4 +36,4 @@ rate: build/rate
 compare: build/learner build/box_test
 	python3 compare.py
 stop:
-	python3 compare.py --stop
+	python3 halt.py

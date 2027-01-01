@@ -104,14 +104,13 @@ def entries(filename, ids):
 
 def write_atomic(path, data):
     path.parent.mkdir(exist_ok=True)
-    with NamedTemporaryFile(dir=path.parent, delete=False) as f:
-        tmp = Path(f.name)
-        try:
-            f.write(data)
-            f.close()
-            tmp.replace(path)
-        finally:
-            tmp.unlink(missing_ok=True)
+    tmp = NamedTemporaryFile(dir=path.parent, delete=False)
+    try:
+        with tmp:
+            tmp.write(data)
+        Path(tmp.name).replace(path)
+    finally:
+        Path(tmp.name).unlink(missing_ok=True)
 
 
 def download(url):
@@ -159,7 +158,9 @@ def main():
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--check", action="store_true", help="verify extracted files only")
     group.add_argument("--offline", action="store_true", help="rebuild from cached raw files only")
-    parser.add_argument("--extension", action="store_true", help="include development IDs 15–23")
+    parser.set_defaults(extension=False)
+    if (ROOT / "extension.tsv").exists():
+        parser.add_argument("--extension", action="store_true", help="include development IDs 15–23")
     parser.add_argument("ids", nargs="*", help="optional two-digit IDs, default all selected")
     args = parser.parse_args()
     jobs = [(row, decode) for row in entries("manifest.tsv", range(15))]

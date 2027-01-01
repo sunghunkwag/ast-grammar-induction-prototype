@@ -4,6 +4,12 @@ The new [mind](mind/) branch experiment trains a network of locally learning C n
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### First results
+
+**The transfer test fell short.** After two donor passes, 10 of 16 seeds improved on six development newcomers. The mean saving was 0.0362 bits per byte, with a paired 95% interval of [−0.0080, +0.0804]. Shared programs hurt on source code, machine code and sonar. See [losses and costs](mind/results/RESULTS.md) and [all paired observations](mind/results/paired.csv).
+
+The judge rejected all 100 no-op panels and passed 100 suffix checks. The latest kernel benchmark reached a median 13.40 million resident-plus-challenger steps per CPU-second. The separate per-bit judge was slower. A [remote restore](mind/results/comparison-wake.json) reproduced the following 512 predictions and the whole updated state.
+
 ## Earlier AST prototypes
 
 > **Research Note**: This is a single-file recursive self-improvement engine. It is highly fragile and tends to converge on trivial solutions or collapse into syntax errors. It is an exploration of whether statistical grammar learning can rescue a random search process.

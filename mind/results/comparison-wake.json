@@ -1,0 +1,12 @@
+{
+  "branch": "mind/live-state",
+  "commit": "49473e87d10ffffb6e8ecbd89db0def426cce64b",
+  "verified": true,
+  "checkpoint_sha256": "2f1a20544eb9b65a414fb4de93df3ef946206c5748c65514eb97d6d56c7ea3c8",
+  "state_sha256": "5a21ccd453ffc195b977121c8fc2317c5d140c4e3b8c68067ec79d7b32b88642",
+  "after_sha256": "9c082a28c68470db604b6280f33c7c76ac3a3e015a32c2aaa9d7550bf4a4c2ce",
+  "identical_next_predictions": 512,
+  "identical_after_state": true,
+  "state_bytes": 3258032,
+  "compressed_bytes": 97431
+}
