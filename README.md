@@ -4,6 +4,16 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Which past observations matter for transfer?
+
+**Removing lags divisible by eight was unusually costly on all nine familiar streams.** In [eight matched exclusions](mind/roles/results/ALIGNMENT.md), removing those positions raised loss by 1.113 bits per byte more than removing equally many other positions, with a 95% interval of [1.063, 1.163] across eight repeated donor panels. This could reflect encoding, periodic structure in the underlying data, or both.
+
+[Learning which predictive ranks to combine](mind/roles/README.md) offered **0.13123%** charged headroom. Even allowing a different choice after seeing each 128-bit block gave only 0.32247%. [Learning to form private phrases](mind/phrases/README.md) offered **0.00020%**. A [separate intervention](mind/phrases/results/HISTORY.md) attributed 86% of the phrase model’s deterioration across rounds to increasingly confident priors. Holding confidence fixed removed most of the decline without producing sustained improvement.
+
+Both 16-seed home studies missed the 2% threshold. The two independent exam panels remain sealed. See the [costs and reproduction guide](mind/roles/REPRODUCE.md) and [research ledger](mind/CONTINUE_RESEARCH.md).
+
+![Excluding equally many lags from a dynamic ranking](mind/roles/results/alignment.png)
+
 ### Does transfer help before private evidence accumulates?
 
 **The strongest early gain depended on the comparison.** A [prior learned over 513 small programs](mind/automata/README.md) saved 0.272 bits per byte over private refitting in the first 25 bytes. Its advantage over simple local counts was only 0.009 bits per byte, with a 95% donor-panel interval spanning zero. Over 200 bytes, counts won by 0.157 bits per byte. [Matching the probability range](mind/automata/results/RANGE.md) closed 42% of that gap.

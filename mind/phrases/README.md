@@ -6,7 +6,7 @@
 
 Each private parser extends its current phrase until a missing edge or a length limit. The previous completed phrase and the current prefix jointly index the recipient's next-bit counts. The instruction controls when a previously missing edge becomes available on a later visit. It can consider recurrence and disagreement between counts with and without the previous phrase. The recipient cannot revise a past boundary. The only foreign signal is a set of initial weights on 64 possible instructions fitted on the eight other homes.
 
-There were only **9 to 11 distinct standalone forecasts** among 64 masks per query. For the highest-weight foreign mask the 144 dictionaries promoted just 246 entries. All of those entries were used again, yet the mean longest completed phrase was only 1.82 bits. Frequent reuse here says little about useful abstraction.
+There were only **9 to 11 distinct standalone forecasts** among 64 masks per query. For the highest-weight foreign mask the 144 dictionaries promoted just 246 entries. All of those entries were used again, yet the mean longest completed phrase was only 1.82 bits. The [structural audit](results/ALIASES.md) shows why. The disagreement threshold is unreachable at the first occurrence. All 32 masks that admit then behave identically. Accounting for later redundancies gives an upper bound of 14 distinct behaviors. The most probable foreign rule gave exactly the same predictions as never adding a phrase on 106 of 144 visits. Removing the provably redundant masks from the retrospective search left its savings unchanged.
 
 ## What improved and what failed
 
@@ -27,7 +27,11 @@ The interpolated 24-depth suffix control cost 10.00717 bits per byte, worse than
 
 ## History and scope
 
-With an unchanged query the mean prefix cost increased on every step, from 7.03329 to 7.06545 bits per byte. The [separate history intervention](results/HISTORY.md) examines how much of this increase came from stronger prior weights. The [next registered experiment](../roles/SCREEN.md) uses all earlier observations, letting the recipient reassign the meaning of each selected lag rank.
+With an unchanged query the mean prefix cost increased on every step, from 7.03329 to 7.06545 bits per byte. The [separate history intervention](results/HISTORY.md) examines how much of this increase came from stronger prior weights.
+
+For the registered symmetric decomposition, stronger prior weights accounted for **0.02770 of the 0.03217 bits per byte increase (86.1%)**. Their contribution stayed positive after dropping any one home. The effective number of initially weighted masks fell from 25.65 to 2.19. Holding the evidence scale at its first value, the four rounds cost 7.03329, 7.03450, 7.03410 and 7.03314. This removes the large deterioration without establishing sustained gains. Sharing the starting mass equally among identical historical cost profiles still left confidence dominant, contributing 0.03699 of the 0.04084 increase. This secondary comparison was registered after seeing the primary decline.
+
+The [next registered experiment](../roles/SCREEN.md) uses all earlier observations, letting the recipient reassign the meaning of each selected lag rank.
 
 The nine familiar homes recur across all 16 seeds. Seeds eight apart reuse training panels. Comparisons are exploratory and no independent test was opened. Extra dictionary, support and search costs are waived in the optimistic opportunity decision. The screen used 44,369,664 native neuron steps including the successful checkpoint check, and 370.81 CPU seconds including external diagnostics. No new C learner qualified.
 
