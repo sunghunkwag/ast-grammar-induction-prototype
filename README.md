@@ -4,9 +4,17 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
-### What carries over to a fresh predictor?
+### Can choosing the right donor close the transfer gap?
 
-**Neither of the latest home experiments reached the 2% implementation threshold.** [Learning which weights to update fastest](mind/plasticity/README.md) gave **0.03220%** additional charged opportunity. Foreign rates helped a new predictor learn from early bits, but the gain reversed in the third round. [Learning how long to follow an imperfect match](mind/cursor/README.md) gave **0.02524%**. Private matching accounted for most of the forward benefit. Without native forecasts the transferred copy rule lost to private learning on every donor panel.
+**Even perfect donor selection left a gap on all nine familiar streams.** In a [matched comparison](mind/branching/results/SOURCES.md), 200 earlier destination bytes identified a best single source seven times. Correcting the remaining two choices could save 0.01650 bits per byte. Even then, the best donor would cost 0.39027 bits per byte more on average than a tree fitted on the same volume of historical destination data. A new recipient would lack that history.
+
+The [conditional question search](mind/branching/README.md) found 0.27037% charged headroom over optimal fixed sets with native fallback. Trying all possible [count reset schedules](mind/renewal/README.md) at 16-bit boundaries found 0.01897%. Both fell below the 2% implementation cutoff. These home comparisons used 16 matched native seeds with eight distinct donor panels. They did not open either independent exam. See the [results and reproduction guide](mind/renewal/REPRODUCE.md) and [research ledger](mind/CONTINUE_RESEARCH.md).
+
+![Extra cost of the selected donor compared with a destination-trained structure](mind/branching/results/donors.png)
+
+### Earlier tests of initial learning rates and sequence copying
+
+**Neither of these home experiments reached the 2% implementation threshold.** [Learning which weights to update fastest](mind/plasticity/README.md) gave **0.03220%** additional charged opportunity. Foreign rates helped a new predictor learn from early bits, but the gain reversed in the third round. [Learning how long to follow an imperfect match](mind/cursor/README.md) gave **0.02524%**. Private matching accounted for most of the forward benefit. Without native forecasts the transferred copy rule lost to private learning on every donor panel.
 
 Both screens used 16 paired seeds on nine familiar streams, with eight distinct panels of foreign data. Neither qualifies for training on newcomers. The chart isolates history in deterministic home comparisons, with each point measured against the previous round. See the [costs, checks and recovery instructions](mind/plasticity/REPRODUCE.md) and [research ledger](mind/CONTINUE_RESEARCH.md).
 
