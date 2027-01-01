@@ -4,6 +4,16 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Did the learner improve as experience accumulated?
+
+**Only 12 of 2,520 acquisition orders produced three positive, nonshrinking gains.** The [latest experiment](mind/merging/README.md) asked whether histories that predict similar continuations could share a private state. In the original order, average loss across three query prefixes fell at every round. The third gain shrank by 78%, and prediction over the last 100 bytes worsened. Across [all orders of the same historical segments](mind/merging/results/ORDER.md), average prefix loss rose slightly at every round. These orders reuse the same nine homes.
+
+![Learning curve over four rounds, alongside private controls and the final 100 bytes](mind/merging/results/curve.png)
+
+The best of 256 shared rules improved **0 of 144** visits against the full reference. Allowing a perfect decision on each proposed pair separately gave an [upper bound of 0.01936%](mind/merging/results/VETO.md). Allowing every possible disjoint pairing at the fixed decision times raised the [upper bound to 1.46788%](mind/merging/results/MATCHING.md), even with all answers available. Neither reached the 2% threshold for native implementation.
+
+[All 16 paired seeds and controls](mind/merging/results/RESULTS.md) · [Costs and reproduction](mind/merging/REPRODUCE.md) · [Research ledger](mind/CONTINUE_RESEARCH.md)
+
 ### Can experience teach a model when to add a new cause?
 
 **The transferred growth rule improved 0 of 144 home comparisons.** A model learned when to add a second latent cause from unexplained correlations in its own recent errors. After two rounds of donor experience it stopped adding causes entirely. The [16-seed study](mind/causes/README.md) missed the 2% threshold. No new native learner qualified.
