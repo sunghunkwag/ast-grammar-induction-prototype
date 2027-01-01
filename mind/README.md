@@ -2,6 +2,8 @@
 
 **The transfer result was inconclusive.** [All losses and costs](results/RESULTS.md) include two development generations, 16 paired seeds and six newcomers. [Reallocating all donor steps to solo replay](results/REALLOCATION.md) also left the advantage uncertain. No sealed exam or replication family was opened. The historical `mind/seed` ref was unavailable. This study defines a try as one byte. Its losses cannot be directly compared with the historical ones.
 
+The [trust experiment](trust/README.md) combines a transferred predictor and a local one using previous errors and current neuron disagreement. Its four-generation transfer test failed. The full measurements and controls are [published here](trust/results/RESULTS.md).
+
 The [causal hiring experiment](hiring/README.md) extends the same native neurons with a learned scoring rule. It failed the four-generation development gate. Its controls, evidence and checkpoint are separate from the earlier comparison below.
 
 ## What runs

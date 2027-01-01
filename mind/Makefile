@@ -16,10 +16,11 @@ build/box_test: core/box.c tests/box_test.c core/box.h | build
 	$(CC) $(CFLAGS) core/box.c tests/box_test.c -o $@
 data:
 	python3 worlds/fetch.py
-test: build/learner build/box_test build/invariants build/trace build/hired build/hiring_test
+test: build/learner build/box_test build/invariants build/trace build/hired build/hiring_test build/trust build/trust_test
 	build/box_test
 	python3 -c 'import pathlib, subprocess; subprocess.run(["build/invariants"],input=pathlib.Path("core/mind.c").read_bytes()[:512],stdout=subprocess.PIPE,check=True,timeout=10)'
 	python3 -c 'import pathlib, subprocess; subprocess.run(["build/hiring_test"],input=pathlib.Path("core/mind.c").read_bytes()[:512],stdout=subprocess.PIPE,check=True,timeout=10)'
+	python3 -c 'import subprocess; subprocess.run(["build/trust_test"],input=b"",stdout=subprocess.PIPE,check=True,timeout=10)'
 	python3 -m unittest discover -s tests -v
 clean:
 	rm -rf build

@@ -4,6 +4,12 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Learning when to trust transfer
+
+**The trust rule failed the four-generation gate.** Only 1 of 16 seeds qualified. The [home screen](mind/trust/SCREEN.md) found 5.97% potential savings with perfect hindsight. The causal implementation saved 0.87% on the same data at the same tariff. It improved raw prediction against always trusting the inherited predictor in every generation 4 seed, but added costs outweighed those savings. Error history alone was almost as effective, and the stronger solo replay comparison remained inconclusive.
+
+See [the study and reproduction commands](mind/trust/README.md), [registered decision rule](mind/trust/PLAN.md), [scores and negative results](mind/trust/results/RESULTS.md) and [remote restore](mind/trust/results/restore.json). The exam and replication worlds remain sealed.
+
 ### Causal hiring failed the transfer test
 
 Only 1 of 16 seeds produced three consecutive, nonshrinking improvements. The [learned C rule](mind/hiring/router.c) did save 0.01566 bits per byte against the original mixture at generation 4, with a paired 95% interval of [0.01081, 0.02051]. Its advantage over solo replay was inconclusive and its 512-bit cost exceeded its savings on these short targets. The earlier 24.17% ceiling depended on hindsight. The causal rule saved 0.0570% on the same first-generation home streams at the common tariff.
