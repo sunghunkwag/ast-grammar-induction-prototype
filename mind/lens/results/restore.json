@@ -1,0 +1,16 @@
+{
+  "branch": "refs/heads/mind/lens-state",
+  "commit": "2f1603c87aa0c4f7a2a085596f4d4df08c37e05f",
+  "checkpoint_sha256": "7c5dbf64182af6bd78a334ead064679fd1874b59901a7953c406fcf33f78c845",
+  "checkpoint_bytes": 197158,
+  "seed": 16,
+  "matched_donor_states": 4,
+  "matched_home_visits": 36,
+  "state_sha256": "2e5240488b11f56fce61b3520db52a68009c7e5c8b587005acb77d2a493af7bd",
+  "state_bytes": 6918400,
+  "next_predictions": 512,
+  "after_sha256": "b3716a66696aeb9048979bea142c08f817d84c7384bc33d67497edea96666b79",
+  "identical_state": true,
+  "steps": 2392064,
+  "cpu_seconds": 4.891753162999999
+}

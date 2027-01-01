@@ -4,6 +4,10 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Selecting hidden representations before decoding
+
+**Three selectors failed.** Perfect hindsight offered 3.47% on home streams. Geometry, recent credit and address memory reached 1, 3 and 2 qualifying seeds out of 16, below 12. Inheriting the memory selector helped against resetting its coefficients on all 16 seeds. Its prediction cost still exceeded the prior trust rule. See the [analysis and reproduction](mind/lens/README.md), [registered decision](mind/lens/PLAN.md), [all results](mind/lens/results/RESULTS.md) and [remote checkpoint verification](mind/lens/results/restore.json). These variants are retired. Both exam panels remain sealed.
+
 ### Learning when to trust transfer
 
 **The trust rule failed the four-generation gate.** Only 1 of 16 seeds qualified. The [home screen](mind/trust/SCREEN.md) found 5.97% potential savings with perfect hindsight. The causal implementation saved 0.87% on the same data at the same tariff. It improved raw prediction against always trusting the inherited predictor in every generation 4 seed, but added costs outweighed those savings. Error history alone was almost as effective, and the stronger solo replay comparison remained inconclusive.

@@ -1,0 +1,42 @@
+{
+  "input_sha256": "b6cf06cdf0f4de85bfda16349de8dd29a16dad0771779cdcb46e58994e4e3e82",
+  "bytes": 65536,
+  "binary_sha256": "f822ecd7c5736b5363e71e3d11a9ca0abec9aec08c5607dc925b87fdd9b96826",
+  "benchmark_sha256": "c2082348b7c4770955d41c0fe36c0469b6480bf173c90247d036d9ce86e973bc",
+  "trials": [
+    {
+      "cpu_s": 2.234775,
+      "wall_s": 2.2532057749995147,
+      "steps": 16777216,
+      "state_changes": 8516,
+      "checksum": 67848871229,
+      "steps_per_cpu_s": 7507340,
+      "steps_per_wall_s": 7445932,
+      "bytes_per_cpu_s": 29326,
+      "bytes_per_wall_s": 29086
+    },
+    {
+      "cpu_s": 2.386546,
+      "wall_s": 2.399602770994534,
+      "steps": 16777216,
+      "state_changes": 8516,
+      "checksum": 67848871229,
+      "steps_per_cpu_s": 7029915,
+      "steps_per_wall_s": 6991664,
+      "bytes_per_cpu_s": 27461,
+      "bytes_per_wall_s": 27311
+    },
+    {
+      "cpu_s": 2.103567,
+      "wall_s": 2.1181780410042848,
+      "steps": 16777216,
+      "state_changes": 8516,
+      "checksum": 67848871229,
+      "steps_per_cpu_s": 7975603,
+      "steps_per_wall_s": 7920588,
+      "bytes_per_cpu_s": 31155,
+      "bytes_per_wall_s": 30940
+    }
+  ],
+  "median_steps_per_cpu_s": 7507340
+}
