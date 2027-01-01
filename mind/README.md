@@ -2,6 +2,8 @@
 
 **The transfer result was inconclusive.** [All losses and costs](results/RESULTS.md) include two development generations, 16 paired seeds and six newcomers. [Reallocating all donor steps to solo replay](results/REALLOCATION.md) also left the advantage uncertain. No sealed exam or replication family was opened. The historical `mind/seed` ref was unavailable. This study defines a try as one byte. Its losses cannot be directly compared with the historical ones.
 
+The [causal hiring experiment](hiring/README.md) extends the same native neurons with a learned scoring rule. It failed the four-generation development gate. Its controls, evidence and checkpoint are separate from the earlier comparison below.
+
 ## What runs
 
 [Native neurons](core/mind.c) turn up to seven past bits and a gate on a speaker's learned vector into a private address. A cell stores a learned four-vector. Each neuron emits a vector and a probability. Each listener sends its own error signal back one hop. It never relays a received correction. Relative squared error updates the weight of each vote. Every 256 observations an incumbent can lose its place to a locally trained challenger with a rewritten address, connection or learning rule. Rewrites are bounded data interpreted by C.

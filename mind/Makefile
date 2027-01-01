@@ -16,9 +16,10 @@ build/box_test: core/box.c tests/box_test.c core/box.h | build
 	$(CC) $(CFLAGS) core/box.c tests/box_test.c -o $@
 data:
 	python3 worlds/fetch.py
-test: build/learner build/box_test build/invariants build/trace
+test: build/learner build/box_test build/invariants build/trace build/hired build/hiring_test
 	build/box_test
 	python3 -c 'import pathlib, subprocess; subprocess.run(["build/invariants"],input=pathlib.Path("core/mind.c").read_bytes()[:512],stdout=subprocess.PIPE,check=True,timeout=10)'
+	python3 -c 'import pathlib, subprocess; subprocess.run(["build/hiring_test"],input=pathlib.Path("core/mind.c").read_bytes()[:512],stdout=subprocess.PIPE,check=True,timeout=10)'
 	python3 -m unittest discover -s tests -v
 clean:
 	rm -rf build
@@ -49,3 +50,9 @@ hiring-prove: build/learner build/hired build/hiring_test build/box_test
 	python3 -m hiring.controls
 hiring-run: build/hired
 	python3 -m hiring.run
+build/hiring_rate: $(HIRING) tests/hiring_rate.c $(HIRING_HEADERS) | build
+	$(CC) $(CFLAGS) -Ihiring $(HIRING) tests/hiring_rate.c -lm -o $@
+
+.PHONY: hiring-speed
+hiring-speed: build/rate build/hiring_rate
+	python3 -m hiring.speed

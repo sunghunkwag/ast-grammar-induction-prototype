@@ -4,6 +4,12 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Causal hiring failed the transfer test
+
+Only 1 of 16 seeds produced three consecutive, nonshrinking improvements. The [learned C rule](mind/hiring/router.c) did save 0.01566 bits per byte against the original mixture at generation 4, with a paired 95% interval of [0.01081, 0.02051]. Its advantage over solo replay was inconclusive and its 512-bit cost exceeded its savings on these short targets. The earlier 24.17% ceiling depended on hindsight. The causal rule saved 0.0570% on the same first-generation home streams at the common tariff.
+
+See [the decision and reproduction guide](mind/hiring/README.md), [the registered plan](mind/hiring/PLAN.md), [all seven comparisons](mind/hiring/results/RESULTS.md) and [the separate remote checkpoint verification](mind/hiring/results/restore.json). No sealed worlds were used.
+
 ### First results
 
 **The transfer test fell short.** From the first donor pass to the second, 10 of 16 seeds improved on average across six development newcomers. The mean saving was 0.0362 bits per byte, with a paired 95% interval of [−0.0080, +0.0804]. Shared programs hurt on source code, machine code and sonar. See [losses and costs](mind/results/RESULTS.md) and [all paired observations](mind/results/paired.csv).
