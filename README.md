@@ -4,6 +4,16 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Can a better starting point produce sustained transfer?
+
+**Changing the starting weights alone cannot reach the 2% target on these two sets of predictions.** With the predictors and Bayesian update fixed, even allowing a different optimal prior for each entire query gives [upper bounds](mind/carry/results/PRIOR.md) of 0.05660% for switching and 0.11362% for one-bit recurrences over equal weights. The calculation includes rounding and checks 259,200 forecasts against exact posterior ratios. It leaves open methods that change what the recipient learns as new bits arrive.
+
+The [switching experiment](mind/interleave/README.md) saved 0.698 bits per byte over simple position counts at 200 bytes. Only 0.0065 came from initializing the same predictor with other domains’ experience. A seemingly large gain from selecting after each answer [can arise even when the private forecast is accurate](mind/interleave/results/HINDSIGHT.md).
+
+The two registered searches used broader menus and different references. They yielded **0.025805%** charged headroom for switching and **0.047717%** for [one-bit recurrences](mind/carry/README.md). Neither showed sustained improvement over four history rounds. Each used 16 paired seeds with eight distinct training panels on nine familiar streams. Both missed the threshold for a new native learner. The independent exams remain sealed. See the [reproduction and cost guide](mind/interleave/REPRODUCE.md) and [research ledger](mind/CONTINUE_RESEARCH.md).
+
+![Savings from ordered histories, private switching and the initial weights learned from other homes](mind/interleave/results/steps.png)
+
 ### Which past observations matter for transfer?
 
 **Removing lags divisible by eight was unusually costly on all nine familiar streams.** In [eight matched exclusions](mind/roles/results/ALIGNMENT.md), removing those positions raised loss by 1.113 bits per byte more than removing equally many other positions, with a 95% interval of [1.063, 1.163] across eight repeated donor panels. This could reflect encoding, periodic structure in the underlying data, or both.
