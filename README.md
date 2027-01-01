@@ -4,6 +4,14 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### What carries over to a fresh predictor?
+
+**Neither of the latest home experiments reached the 2% implementation threshold.** [Learning which weights to update fastest](mind/plasticity/README.md) gave **0.03220%** additional charged opportunity. Foreign rates helped a new predictor learn from early bits, but the gain reversed in the third round. [Learning how long to follow an imperfect match](mind/cursor/README.md) gave **0.02524%**. Private matching accounted for most of the forward benefit. Without native forecasts the transferred copy rule lost to private learning on every donor panel.
+
+Both screens used 16 paired seeds on nine familiar streams, with eight distinct panels of foreign data. Neither qualifies for training on newcomers. The chart isolates history in deterministic home comparisons, with each point measured against the previous round. See the [costs, checks and recovery instructions](mind/plasticity/REPRODUCE.md) and [research ledger](mind/CONTINUE_RESEARCH.md).
+
+![Successive changes in home prediction cost for the two transfer rules](mind/plasticity/results/rounds.png)
+
 ### Learning from prediction errors
 
 **Both home screens missed the 2% cutoff.** The [reversible prediction study](mind/innovation/README.md) found only 0.000585% charged opportunity. A filter learned from other homes made fewer errors at greater depth, but the private network spent more bits predicting those errors. Keeping raw inputs and [calibrating confidence from disagreement](mind/calibration/README.md) gave 0.014839% in hindsight and increased cost by 0.00850% when choosing on earlier support.

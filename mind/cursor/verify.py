@@ -14,7 +14,7 @@ import numpy as np
 
 from compare import digest
 from cursor.probe import history_summary
-from cursor.score import summarize
+from cursor.score import LABELS, summarize
 from cursor.screen import DEST, FIELDS, FILES, STEPS, work
 from hiring.controls import check
 
@@ -75,6 +75,8 @@ def _usage(a):
                  & (active+carried-both <= 1599)), "Inconsistent pointer usage")
     check(np.all(carried[..., [0, 7]] == 0) and np.all(mismatch[..., 1] == 0),
           "Forbidden carry or mismatch")
+    check(np.all(active[..., 0] <= active[..., 1]) and np.all(active[..., 1] <= active[..., 2])
+          and np.all(active[..., 7] <= active[..., 4]), "Expanding pointer eligibility lost active ticks")
     # Without an active carried pointer, choosing the best pointer has the
     # same probability as forcing the new one with the same reliability rule.
     for group, fresh in ((1, 0), (2, 0), (4, 7)):
@@ -128,6 +130,9 @@ def _decision(doc, costs):
     paid, gain = raw + VISITS*CHARGE, minima["base"]-minima["full"]
     totals = dict(pool_bits=raw, paid_bits=paid, ref_bits=minima["base"], oracle_bits=minima["full"],
                   gain_bits=gain, opportunity_pct=100*gain/paid)
+    for other in ("base", "null"):
+        totals[f"oracle_full_vs_{other}_pct"] = 100*(minima[other]-minima["full"])/paid
+        totals[f"forward_full_vs_{other}_pct"] = 100*(forward[other][-1]-forward["full"][-1])/paid
     for name, values in forward.items():
         for n, value in zip(PREFIXES, values, strict=True):
             totals[f"{name}_bpb{n}"] = value/(VISITS*n)
@@ -139,7 +144,7 @@ def _decision(doc, costs):
 
 def _work(doc, arrays):
     version = sha256(json.dumps(doc["files"], sort_keys=True).encode()).hexdigest()
-    check(len(doc["work"]) == 16 and len(doc["labels"]) == len(set(doc["labels"])) == 63,
+    check(len(doc["work"]) == 16 and doc["labels"] == list(LABELS) and len(set(LABELS)) == 63,
           "Missing seeds or path labels")
     check(doc["reused"] == sorted(set(doc["reused"])) and set(doc["reused"]) <= set(range(1, 17)),
           "Invalid reused seed inventory")

@@ -1,0 +1,15 @@
+{
+  "files": {
+    "cursor/replay.py": "1198ecdab8c0089d60ecfad8ad0830d659709f109482362030d102c43d0e7a8c",
+    "cursor/results/summary.json": "63248ce8d45fc341bff9fe31dfdebfd5ef19e248f146c9739060b89170b02391",
+    "cursor/results/paths.npz": "5ef2dc0cf4b92a2856877ad77cd07da5a8219711e52781ac1bebbb62f0f74325"
+  },
+  "checked_paths": 864,
+  "checked_rates": 144,
+  "searches": 4939233,
+  "training_bits": 73728,
+  "recipient_bits": 28800,
+  "solo_predictions": 691200,
+  "cpu_s": 27.480123787,
+  "elapsed_s": 27.527162863996637
+}
