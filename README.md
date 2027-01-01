@@ -4,6 +4,18 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Can experience teach a model when to add a new cause?
+
+**The transferred growth rule improved 0 of 144 home comparisons.** A model learned when to add a second latent cause from unexplained correlations in its own recent errors. After two rounds of donor experience it stopped adding causes entirely. The [16-seed study](mind/causes/README.md) missed the 2% threshold. No new native learner qualified.
+
+Searching all 4,096 rules under the actual online prediction loss saved 0.02456 bits per byte over the original fit. The [eight-panel interval](mind/causes/results/GENERALIZATION.md) included zero. Applying the same search to local history did slightly better. A simple private threshold beat both.
+
+**Why an apparent 3.71% gain vanished.** Picking the best of 608 forecasts *after* seeing each byte saved [3.70519%](mind/causes/results/TIMESCALE.md). Those winning probabilities assign too much total mass to the 256 possible answers. Requiring the ideal normalized maximum to sum to one reduces its [upper bound to 0.24866%](mind/causes/results/NORMALIZATION.md). This limit applies to that prediction method. It leaves open the possibility of learning which histories actually predict a change.
+
+![Growth and fitting comparisons across eight paired panels](mind/causes/results/transfer.png)
+
+[Registered design](mind/causes/SCREEN.md) · [All primary results](mind/causes/results/RESULTS.md) · [Reproduction and cost](mind/causes/REPRODUCE.md) · [Research ledger](mind/CONTINUE_RESEARCH.md)
+
 ### Does a transferred learning rule keep helping as evidence arrives?
 
 **The learned dependency graph helped in the first 100 bytes and gave back the gain in the last 100.** Compared with learning the same rule privately, it saved 0.0727 bits per byte in the first 25, saved 0.0428 in the next 75, then cost 0.0505 in the last 100. In a [fixed-width test](mind/edges/results/PERSISTENCE.md), only 2.73% of the gain from fitting on one fragment persisted on the next.
