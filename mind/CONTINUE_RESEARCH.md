@@ -9,12 +9,14 @@ Keep the research on `mind/living-core`. Use English, C learners inside the exis
 * [Trust](trust/README.md) — retrospective 5.97%, only 1 of 16. Past errors mattered more than disagreement.
 * [Hidden representations](lens/README.md) — retrospective 3.47%, only 1, 3 and 2 of 16. Retired all three. Do not use another variation of the same per-slot voice interpolation.
 * [Birth intervention](birth/README.md) — 1.01106% charged ceiling for static last-donor address masks. Omit this family. Both sealed panels remain unopened.
-
 * [Cross-domain synthesis](fusion/FINDINGS.md) — 3.31091% hindsight headroom, then 5.39% raw endpoint savings versus joint trust at 200 bytes. The first generation already held almost all of the benefit. Pool, agreement and residual variants reached only 0, 1 and 0 qualifying seeds. Retire this family as candidates. Keep the measured pooled control as a stronger reference.
+* [Preserving previous programs](protect/README.md) — testing every subset of prior slots with later behavior fixed gave only 0.12502% charged and 0.70721% raw headroom. Omit this intervention. No active training is required to resume either completed study. No exam data was used.
 
 ## Next mechanism to investigate
 
-Test retention of useful program combinations across generations. A small change in the pooled proposal distribution still changed about five out of seven nonconstant programs in generation 4. Measure how much protecting earlier conjunctions can save before implementing a causal consolidation rule.
+The previous pooled representation learned a useful initial bias by generation 1. Repeating the same marginal lag estimator mostly reproduced that bias. The protected-program test suggests that most of the turnover had little value. Shift from individual lag statistics to **conditional interactions learned across domains**. For instance, let a neuron discover when a pair of previously useful addresses predicts residuals that neither address predicts alone. Distill these interactions into new compact address operations and validate them in different donors. Keep a matched random-interaction control and the strongest measured pooled reference. Screen the mechanism on complete home trajectories before implementing a policy. Avoid direct reuse of fitting outcomes, unbounded programs or fixed hand-selected offsets. Cost matters because 2,048 extra program bits already exceeded the savings on 200-byte tasks.
+
+Avoid attempting to pass by changing how random seeds couple across generations. Systematic growth should result from accumulating transferable skills. If a new mechanism fails the opportunity test or its three variants fail the gate, use the measured limitation to propose and test a different mechanism.
 
 ## Rules for the next round
 

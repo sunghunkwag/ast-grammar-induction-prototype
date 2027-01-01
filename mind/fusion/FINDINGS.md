@@ -2,6 +2,8 @@
 
 **All three methods failed the transfer wall.** Pool, agree and residual produced the three required gains in 0, 1 and 0 of the same 16 seeds. The minimum was 12. Retire these implementations as breakthrough candidates. Keep them as measured references. No exam or replication kind was opened.
 
+![Learning curves and paired intervals for the pooled policy](results/learning.png)
+
 ## A transfer benefit on the six development streams
 
 At generation 4, after 200 fresh bytes, the pooled method averaged **6.55779 bits per byte**. The previous causal trust predictor needed 6.93175. The difference was 0.37396 [0.30144, 0.44649] bits per byte, a 5.39% reduction in raw prediction cost. All 16 seed means improved. The six stream means all improved, ranging from 0.10996 on sonar to 0.79886 on aviation. These are descriptive results on six public streams. The 95% intervals measure variation across seeds conditional on those streams.
