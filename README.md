@@ -4,6 +4,16 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Can a shared state predict unfamiliar changes?
+
+[Pulse](mind/pulse/README.md) learned when several parts of a bit stream tend to change together. **It added 0% charged savings in 144 visits.** It beat a private learner starting from scratch by 0.222 bits per byte in the first 25 bytes, then lost by 0.998 in the last 100. The stronger private blend won across all nine domains over the complete query.
+
+[Perfect state information](mind/pulse/results/DIAGNOSTIC.md) still left less than 1% charged room with the transferred probability tables. An apparent benefit on repeats disappeared when the [same block was compared with itself](mind/pulse/results/PAIRING.md). The judge could exceed 2% by seeing every answer even with [private methods alone](mind/pulse/results/ATTRIBUTION.md).
+
+The [16-seed screen](mind/pulse/results/RESULTS.md) used previously scored data. Neither the original [learning order](mind/pulse/results/ORDER.md) nor [retention](mind/pulse/results/RETENTION.md) passed. No native trial qualified. Both fresh pairs and the sealed tests remain reserved. [Evidence and costs](mind/pulse/REPRODUCE.md).
+
+![Pulse changes its forecasts with more training but fails to sustain gains and falls behind private replay](mind/pulse/results/transfer.png)
+
 ### When does more training stop changing what transfers?
 
 [Lift](mind/lift/README.md) learned reversible transformations of raw bit blocks. Against refitting from scratch, it saved **0.10486 bits per byte in the first 25 bytes** across nine familiar domains. The lead disappeared in the final 100 bytes. The [16-seed screen](mind/lift/results/RESULTS.md) added **0% charged savings** across 144 visits.
