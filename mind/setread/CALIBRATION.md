@@ -1,0 +1,11 @@
+# How much could perfect confidence correction recover?
+
+This is a post hoc question. We have seen the zero primary opportunity and the 0.24805 bits per byte deficit to matched Local. Register this analysis before fitting any recalibration. No data, learner or eligibility change. The [factoring experiment](BINDING.md) is separate.
+
+Take each destination and each of the eight paired Set trajectories. Give an oracle the whole query and all 1,600 outcomes. Permit any fixed nondecreasing mapping from that path's issued probability of one to a real probability in [0,1]. Keep ties together. Do this separately for Local and Kernel. The remapping must leave the stored examples, network, earlier width posterior and future uncorrected forecasts untouched. Fit on all the same answers used for scoring. This grants the map knowledge unavailable to any forward learner.
+
+Sort by code, collapse ties, pool adjacent blocks whose fitted means violate monotonicity and price each block at its empirical success fraction. Check optimality independently via the lower convex hull of cumulative counts or exact prefix conditions, including endpoints. Price with integer likelihood products and conservative high-precision log bounds. Compare the resulting unrounded lower cost bounds with the archived paths. Publish aggregate losses and block counts, no thresholds, maps, labels or per-tick observations.
+
+Compute charged savings against the original 291 Base trajectories using free whole-query fallback for each of the 144 paired visits. Also grant a free choice among all eight corrected foreign panels on each query. Report both upper estimates and every destination omission. If even the latter is below 2%, retire fixed order-preserving output recalibration of these paired Set histories. A larger number would be inconclusive. This diagnostic cannot authorize implementation.
+
+For interpretation report raw and corrected costs per home, paired Set savings against Local and Kernel with both sides recalibrated, descriptive Student 95% home and panel intervals, and the range over omissions. Differences after recalibration can reflect finite-sample optimism, ties and ordering. They need not estimate generalization or a learnable fraction. The bound leaves context-dependent calibration, updates that use the new probabilities and other trajectories open.
