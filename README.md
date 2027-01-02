@@ -4,6 +4,16 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### When does more training stop changing what transfers?
+
+[Lift](mind/lift/README.md) learned reversible transformations of raw bit blocks. Against refitting from scratch, it saved **0.10486 bits per byte in the first 25 bytes** across nine familiar domains. The lead disappeared in the final 100 bytes. The [16-seed screen](mind/lift/results/RESULTS.md) added **0% charged savings** across 144 visits.
+
+The [stability check](mind/lift/results/STABILITY.md) explains why learning stalled. By round two, every balanced training subset selected the same final transformations. None of [2,520 orders](mind/lift/results/ORDER.md) could produce three consecutive gains. Even [ideal static frequency estimates](mind/lift/results/DIAGNOSTIC.md) for the four separate coordinates left at most 0.848% charged room in the tested family. A [follow-up](mind/lift/results/SYMMETRY.md) measured how ignoring order and treating new block labels as interchangeable limits joint models.
+
+The 2% gate ruled out a native trial. Both fresh home pairs and all sealed tests remain reserved. [Evidence, costs and reproduction](mind/lift/REPRODUCE.md).
+
+![Lift’s historical choices stabilize after two rounds and the early advantage over private refitting disappears](mind/lift/results/transfer.png)
+
 ### Does recursive composition help a new domain learn?
 
 [Parse](mind/parse/README.md) transferred a grammar for combining four private predictors. Recursive splits saved **0.0203 bits per byte** over one split. Training the same grammar on the destination’s own history beat transfer in every domain. The [16-seed screen](mind/parse/results/RESULTS.md) added **0% charged savings** in 144 visits on previously scored queries. Only [3 of 2,520 orders](mind/parse/results/ORDER.md) sustained three nonshrinking gains. Both [retention checks on excluded domains](mind/parse/results/RETENTION.md) failed.
