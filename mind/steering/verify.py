@@ -145,6 +145,9 @@ if __name__ == "__main__":
     args = parser.parse_args()
     os.environ["OPENBLAS_NUM_THREADS"] = "1"
     signal.signal(signal.SIGTERM, stop)
-    with Path("local/comparison.lock").open("r") as lock:
+    with Path("local/comparison.lock").open("a+") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        lock.seek(0)
+        lock.truncate()
+        print(os.getpid(), file=lock, flush=True)
         verify(args.folder, args.variant)

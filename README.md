@@ -4,6 +4,10 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Does a better prediction imply a better improver?
+
+In a separate [three-version experiment](mind/steering/README.md), the pooled intervention cut raw loss by 11.94% against the native core. A fresh self-editing learner still beat full inheritance by 1.84 bits per 200-byte stream. Transferring only the improver saved 1.98 bits on average. All returning contexts retained identical predictions in the interference probes. Zero of 16 seeds sustained the required growth in any version. The [scores and replay checks](mind/steering/pooled/VERIFY.md) use a separate public panel.
+
 ### Does transferring uncertainty improve adaptation?
 
 The [new filter](mind/drift/README.md) beat the previous recurrent update in all nine familiar domains. **Local training still won.** With the same historical training volume, the recipient's own examples saved 0.06445 bits per byte over the transferred settings. The transfer added **0% savings in 144 visits** against the full baseline, below the 2% threshold for a native trial.
