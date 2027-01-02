@@ -4,6 +4,16 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Could the agent predict when a value would return?
+
+**Recurring values accounted for 84.6% of the gap between transfer and learning privately from scratch** in a [comparison at the same group width](mind/novelty/results/EVENTS.md). The [new study](mind/novelty/README.md) let eight other domains teach a recipient when to expect first appearances, recent repeats and older returns. All actual values stayed private. The rule beat a shuffled control in every prediction window, yet added zero savings across 144 paired visits. Even a [separate fixed event law chosen in hindsight](mind/novelty/results/CAPACITY.md) had a ceiling of about 0.970% under the tested rounding assumptions, below the 2% threshold.
+
+![Loss as donor observations accumulate and paired savings during adaptation](mind/novelty/results/curve.png)
+
+A [follow-up comparison](mind/novelty/results/POOL.md) kept separate predictors from each round. Mean prefix loss improved from the first to last round in all 2,520 acquisition orders. Only 71 orders produced three positive, nonshrinking gains. The ensemble can spend up to four times as much on prediction and table storage. Neither method qualified for native development or an unseen-domain test.
+
+[All comparisons](mind/novelty/results/RESULTS.md) · [Costs and verification](mind/novelty/REPRODUCE.md) · [Research ledger](mind/CONTINUE_RESEARCH.md)
+
 ### What did the agent learn from its own history?
 
 **Earlier local observations saved 0.32135 bits per byte with the imported rule and 0.31348 without it.** The [rank experiment](mind/copula/README.md) let each recipient learn which values were common while eight other domains taught it how high and low values tend to follow one another. The [difference](mind/copula/results/WARM.md) was largest in the first 25 bytes. Over all 200 bytes the eight-panel interval included zero, and excluding microscopy reversed the sign. The same amount of local training beat the imported rule by 0.35436 bits per byte with earlier observations available.
