@@ -122,9 +122,9 @@ def chronological(doc,a):
 def sensitivity(doc):
     p = doc["without_weather"]
     out = ["## Weather sensitivity","",
-           "The support and query start at logical bytes 16,825 and 17,025. For weather alone these "
-           "correspond to bytes 5,200 and 5,400 of the "
-           "[reserved 2016–2025 continuation](../../worlds/CONTINUATION.md). Training still uses "
+           "The support and query start at logical bytes 16,425 and 16,625. For weather alone these "
+           "correspond to bytes 4,800 and 5,000 of the "
+           "[verified 2016–2025 continuation](../../worlds/CONTINUATION.md). Training still uses "
            "the first 1,024 original bytes. This changes the period in a familiar kind. Excluding "
            "weather as a destination leaves 128 paired visits. The historical donors stay fixed.","",
            f"With that omission, free fallback saved {p['gain_bits']:.9f} of "
