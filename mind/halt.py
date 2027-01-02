@@ -29,7 +29,7 @@ def stop():
             drivers.update({b"horizon.screen", b"horizon.verify", b"horizon.order", b"horizon.report", b"horizon.diagnostic", b"horizon.dwell"})
             drivers.update({b"factor.screen", b"factor.verify", b"factor.order", b"factor.report", b"factor.diagnostic", b"factor.adaptive"})
             drivers.update({b"parse.screen", b"parse.verify", b"parse.order", b"parse.report", b"parse.diagnostic", b"parse.routing"})
-            drivers.update({b"lift.screen", b"lift.verify", b"lift.order", b"lift.report", b"lift.diagnostic"})
+            drivers.update({b"lift.screen", b"lift.verify", b"lift.order", b"lift.report", b"lift.diagnostic", b"lift.stability"})
             if ((root/"cwd").resolve()!=Path.cwd() or
                 (not drivers.intersection(args) and
                  not any(Path(os.fsdecode(a)).name in ("compare.py","lifetime.py") for a in args))):
