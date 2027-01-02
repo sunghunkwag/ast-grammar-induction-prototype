@@ -4,6 +4,16 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Can a learner tell which experiences to keep?
+
+**The transferred rule lost to immediate storage and private online learning in the last 100 bytes in all 16 paired seed means.** The [delayed consolidation study](mind/consolidation/README.md) trained a rule to keep or discard an earlier observation after testing its value on a later group. Even choosing the best of 256 rules with hindsight saved [0.01871 bits across 144 visits](mind/consolidation/results/MATCHING.md#magnitude-of-the-primary-result). All of that gain came from one seismogram query. None of [2,520 acquisition orders](mind/consolidation/results/ORDER.md) sustained three nonshrinking improvements on the primary measure.
+
+![Loss over four rounds and differences from private controls on three portions of the query](mind/consolidation/results/curve.png)
+
+An [independent replay of 36,987 decisions](mind/consolidation/results/VALIDATION.md) tested the old observation on the next group. After favorable feedback, keeping it hurt on average in all nine homes. [Matching on prior evidence, group width and assignment](mind/consolidation/results/MATCHING.md) revealed a small positive credit gap in larger profiles. This exploratory finding leaves open whether the learner assigned observations to the right profile in the first place. Even [ideal switching between the saved histories](mind/consolidation/results/BOUND.md) was bounded by 0.997% additional savings, below the 2% threshold.
+
+[All comparisons](mind/consolidation/results/RESULTS.md) · [Costs and reproducibility](mind/consolidation/REPRODUCE.md) · [Research ledger](mind/CONTINUE_RESEARCH.md)
+
 ### Can another domain teach a learner when to reuse memory?
 
 **Reusing private memory helped. The transferred rule still lost to private adaptation in all three prediction windows.** A [16-seed study](mind/regimes/README.md) let a recipient reopen earlier patterns of change. In the last 100 bytes, the transferred rule saved 0.32470 bits per byte over denying access and 0.04500 over fitting on the same volume of local history. It cost 0.02714 more than learning online from the recipient's own stream. The full comparison found **zero additional charged savings** across 144 visits.
