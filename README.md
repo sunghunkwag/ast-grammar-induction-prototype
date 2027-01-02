@@ -4,6 +4,14 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Can a learned graph speed up adaptation?
+
+[Factor](mind/factor/README.md) transferred a graph of dependencies between positions in a short block. Every prediction averaged over all values of the still-hidden bits. Compared with retraining from scratch, it saved **0.2899 bits per byte in the first 25 bytes** and cost **0.1569 more in the last 100**. Both intervals across domains include zero. The [home screen](mind/factor/results/RESULTS.md) added **0% charged savings** in 144 visits on previously scored queries.
+
+Even allowing every fixed graph in the tested class gave a [0.4134% upper bound](mind/factor/results/DIAGNOSTIC.md). A [post hoc calculation](mind/factor/results/ADAPTIVE.md) let the judge see the answers and replace the graph at every group. Its pooled ceiling of 1.99811% fell just below 2%. Five single-domain omissions were inconclusive. Only [22 of 2,520 orders](mind/factor/results/ORDER.md) sustained three nonshrinking gains and [one of three retention checks](mind/factor/results/RETENTION.md) passed. No native trial qualified. Both fresh pairs and all sealed tests remain reserved. [Evidence and reproduction](mind/factor/REPRODUCE.md).
+
+![Factor training over four rounds and changes in adaptation against eight controls](mind/factor/results/transfer.png)
+
 ### Does learning to predict farther ahead help memory?
 
 [Horizon](mind/horizon/README.md) learned a representation of eight upcoming changes. It captured **39.11%** of the historical predictive covariance in excluded domains, compared with 31.78% for one-step training. The [gain on later changes](mind/horizon/results/DIAGNOSTIC.md) was small and uncertain. Using just the four most recent changes to address memory beat Horizon by **0.1871 bits per byte** on the primary task.
