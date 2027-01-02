@@ -1,5 +1,0 @@
-# Do local timing gains survive a change of home?
-
-After the registered screen all winning phases were multiples of eight and the 2% decision failed. Use only the existing public score matrix. This is a descriptive follow-up. No change to the eligibility decision, training, new measurements from a stream or causal deployment.
-
-For every paired seed and destination home, exclude that home's support entirely. Minimize total support loss over the eight other homes, once for the reference family and once for the expanded family. Break ties in the original column order. Apply these single identities to the held-home query. Compare the latter forecast against the former, against prior native delayed AdaGrad, and against choosing on the same home's earlier support. Use the original denominator. Count splits with different selected identities. As an optimistic check on this one-rule restriction, compute the best **single identity** over all nine queries per seed, separately for each family. This last choice uses hindsight. Do not infer benefits of adaptive or compositional programs from a restricted identity comparison. The same data and seed limitations apply.

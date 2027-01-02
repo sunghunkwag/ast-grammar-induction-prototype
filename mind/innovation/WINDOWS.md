@@ -1,5 +1,0 @@
-# When does the difference appear?
-
-This is a **post hoc descriptive analysis**. The [reversible experiment's results](results/RESULTS.md) already showed a lower cumulative rate at 25 bytes with foreign filters than on unchanged input, followed by a higher rate at 200. A single endpoint hides the timing. Keep all original choices frozen on 200 bytes of earlier support. Subtract adjacent cumulative losses for bytes 1–25, 26–100 and 101–200 to recover disjoint window rates.
-
-Print raw bits saved per byte for transferred vs identity, transferred vs local and local vs identity. Also give the expanded vs reference differences in both the reversible study and the calibration follow-up. Retain all seeds and all homes. Show 95% paired intervals grouping the eight repeated training panels and dropping one home at a time. The intervals are descriptive after inspecting earlier results. Do not switch paths, fit a schedule, reuse a spent fragment for a gate or pool the two studies. Neither study's decision changes. A small initial benefit over an untransformed path does not imply faster learning than a matched local alternative.

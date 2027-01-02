@@ -1,7 +1,0 @@
-# Can quantization explain the gap?
-
-A follow-up after seeing the [ideal ceiling](results/DIAGNOSTIC.md) of 0.143605%. Use only the same nine home queries, historical fits, Base prices, omissions and charges. No new candidates or choice of parameters. The registered decision remains final.
-
-Allow arbitrary positive fixed doubly stochastic tables per representation and query, and arbitrary starting weights on the 32 resulting wire paths. Each member code can favor the observed bit by up to one wire unit relative to its own exact conditional probability. Allow the same one-unit tolerance from the exact Bayesian mean of these wire forecasts at the output. Check that tolerance at all 129,600 mixture decisions of the nine archived foreign fits per destination with exact prefix products. The bound for other hypothetical paths is conditional on these tolerances.
-
-Set δ = 1/65,536. For each group of k bits the rounded joint mass is at most (P + δ)(1 + δ)^(k−1), where P is the ideal group mass. Certify the relaxed log likelihood using the same witnesses as the ideal analysis, adding δ to every observed group mass before taking the tangent. For the final mixture use x + δ ≤ (1 + δ) x^(15/16) on [δ,1]. Include all partial groups. Allow 0.037 bits per 1,600 ticks for each of the two (1 + δ) factors and 0.001 bit for tariff arithmetic. Report the largest permitted savings with the same free fallback. If the bound reaches 2%, leave the question open. No result here authorizes a learner.

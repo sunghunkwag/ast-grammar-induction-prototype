@@ -1,7 +1,0 @@
-# Supplementary check of birth versus later rewrites
-
-The main [registered comparison](PLAN.md) is in progress. This secondary diagnostic has no influence on its gate. It is specified before reviewing main effects. Run after training on the same exposed six development targets at generation 4, all 16 seeds. It may explain mechanism failures but cannot rescue a failed decision.
-
-The original challenger competes for the first 256 bits. Every later generated challenger can first enter the coalition at the end of bit 512. Thus an effect at 25 bytes must originate in the address bank at birth. The sixth custom proposal has only 64 remaining bits on these 200-byte streams. Count actual promotions at bits 512 through 1,536 in slots 1–7, separately from proposed changes.
-
-Pair each deployed generator with an identical newborn that keeps the original local mutation scheme after birth. Use the same birth addresses and joint output predictor. In the counterfactual, compute generated trials in shadow only. Match the neuron steps and synthesis schedule. Compare full packet hashes against the main study. Require identical probabilities through bit 512. Price each branch in the external judge before every disclosure. Report birth-only savings versus joint, further savings from generated rewrites, whole savings, promotions as a share of the 35 evaluable generated challengers per visit, and paired descriptive seed intervals. Check that the decomposition adds exactly up to numerical rounding. No test, seed or decision threshold may change.

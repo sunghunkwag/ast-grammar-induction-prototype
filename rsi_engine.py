@@ -1,1 +1,0 @@
-$(cat /tmp/rsi_engine_patched.py)

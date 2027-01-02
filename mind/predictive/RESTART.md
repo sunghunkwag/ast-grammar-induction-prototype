@@ -1,9 +1,0 @@
-# Restart discrepancy before examining the opportunity result
-
-Run 379cc66 completed all 16 seeds and stopped at the restart assertion. The split continuation and its restored copy already matched byte for byte. The final snapshot from a single 200-byte call differed from the two-call path. No decision file was written. We retained the failing version in Git. The opportunity definitions, inputs, learner and seeds remain fixed.
-
-An isolated home-zero test on seed 16 reproduced the difference. The 1,600 forecast packets agreed. All differences fell in bytes 6,516,800 through 6,516,863, exactly the slot for private_rule[9] in Twin. That slot was equal to the active rule at the 81-byte boundary. In [twin_world](../trust/twin.c), reentering a world first saves the active rule before restoring it. An extra world entry during a split updates the redundant copy. Reentering both completed copies synchronized the cache and restored exact state equality without disclosing any bit.
-
-The corrected audit verifies all raw bytes of restarted versus live split histories, including the cache. For single versus split histories it also checks every forecast, the cached value against its source, all bytes outside the cache and complete serialized equality after an identical world-entry barrier. It compares the recorded observer digest against a separate unsplit copy. A snapshot before this synchronization cannot be used as a segmentation-invariant identifier.
-
-The first attempt consumed 44,236,800 trajectory steps plus 2,440,960 reconstruction steps. The diagnosis added 102,400. The failed process did not record CPU or solver counters. Its observed elapsed time was about 118 seconds. Count this work separately from the successful rerun. No search over results or sample changes followed this failure.

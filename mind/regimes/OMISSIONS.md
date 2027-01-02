@@ -1,3 +1,0 @@
-# How concentrated is the apparent memory benefit?
-
-This sensitivity was prompted by the large EEG and microscopy effects already seen in the [carryover table](results/CARRYOVER.md). Evaluate all 36 omissions of two destinations with equal weight on each remaining destination. Preserve donor fits and use no raw observations. Show the four registered last-window effects and the foreign rule against always allowing reads, private online adaptation and matched local history. Record each signed contrast in bits saved per byte. Report the number strictly positive and minimum and maximum savings. Verify the arithmetic against the original single omissions. These are descriptive sensitivities with overlapping observations. No test or eligibility decision changes.
