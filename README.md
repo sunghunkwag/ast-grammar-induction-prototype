@@ -4,6 +4,16 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Can prediction errors teach another domain?
+
+**The transferred correction helped in the first 25 bytes and lost its advantage by the last 100.** The [signed matrix study](mind/influence/README.md) let each recipient use its own past mistakes through a 512-byte rule learned in eight other domains. Against learning online from zero, it saved 0.03713 bits per byte early and cost 0.01748 more late. A matrix trained on the same amount of local history won in all three windows. The transferred rule added **zero charged savings across 144 visits** over the strongest available paths.
+
+![Loss across historical rounds and paired savings by window for error transfer](mind/influence/results/curve.png)
+
+Even allowing a [different hindsight matrix for each query](mind/influence/results/DIAGNOSTIC.md) gave a ceiling of 0.31447% with these features and radius, below the 2% threshold. Of [2,520 orders](mind/influence/results/ORDER.md), 2,340 improved the endpoint and only 55 sustained three nonshrinking gains. A [separate historical experiment](mind/influence/results/ALIGNMENT.md) showed why transferring individual updates is difficult. Of 504 cross-domain updates, 339 initially pointed in a useful direction and 117 of those overshot. The result rules out better fitting alone for this fixed representation on these nine familiar queries. No native development or sealed examination qualified.
+
+[Paired results](mind/influence/results/RESULTS.md) · [Costs and verification](mind/influence/REPRODUCE.md) · [Research ledger](mind/CONTINUE_RESEARCH.md)
+
 ### Does keeping two possible histories improve transfer?
 
 **A second explanation helped prediction. The recipient did best among the new causal methods by combining all 16 rules using its own past errors.** The [assignment experiment](mind/branching_memory/README.md) trained a four-bit rule on eight other domains. In the final 100 bytes it saved 0.06941 bits per byte against a single greedy history and cost 0.07984 more than a private online mixture. Both results held across all 16 paired seed means. None of the 144 visits gained additional charged savings under the original test.
