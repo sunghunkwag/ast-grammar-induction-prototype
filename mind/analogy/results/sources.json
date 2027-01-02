@@ -1,0 +1,109 @@
+{
+  "files": {
+    "analogy/SOURCES.md": "68998e4fc17f8a60846c9e750274215791e76a091d69dacd5dc0ac04c0579939",
+    "analogy/SCREEN.md": "83278bfa2c6204edbf140a1365bbbfbed4597d1f6774038c93a45482375d799c",
+    "analogy/sources.py": "8c3675b3281f2acaf6707134e13799e6ca98f9f59310e53f79d03afcda82bcc6",
+    "analogy/source_report.py": "343c76226a56651e4cb893e509aaad8365424de653d0fc2979301f00c3ed797c",
+    "analogy/verify.py": "0cc3f8caa6f2d50a0b65fd65983def88b0726c27c169f1c63e4a3ac2bc6d09cc",
+    "analogy/screen.py": "b803eaa578fc8b7468861e0e2d2a0de4a20283144402d572faa157b9261336b7",
+    "judge/analogy.py": "b3c3f57535341819e612a9f35a353ab269c352cf123161c3264c9f752fc75981",
+    "judge/extended.py": "9a0a901ca6e89274e871e8df21be92dddcebff4874777a73cd9bb249ccfa4b70",
+    "judge/novelty.py": "a91b5a8ebc13e021e0058202c90db64346be8e1773439b094a40bc07762b5336",
+    "judge/home.py": "e8957d95263aa079b6c8385d7e72cc04fbbb867eb17c27cf1d1a17167078f9e0",
+    "judge/referee.py": "b92fa03d9449d4ba95d21dfbc5dcb891cc71fa8ec6bed529ee05427fb8c7d9ae",
+    "interleave/mix.py": "e2c2f3d2e2758040e6fec58c0497f9beaf0a8a8a36fe64a1d4a29e19784234e8",
+    "merging/matching.py": "3d349f6107baa1411e70b5cec2a98fc9e09561277bbb435752b161175d8f649d",
+    "tests/test_analogy_sources.py": "5cedc4d8f0a13cd4abb2f3c7a79fa5cffc758181f1a44497f335b7b87cb45bca",
+    "tests/test_analogy_source_report.py": "a82cdd65b511aced44e2491afdc1638a3db91acceae12f50a4d1ac038ee5093d",
+    "analogy/results/paths.npz": "d2de1c7c9a9f4ed2158b993e86afb5c80b1a403e0e59f3a9442e524983315ff0",
+    "analogy/results/summary.json": "12453c8b3bb48753942de08eed1d5de168e3c145e69bce405838efcadbd3d644"
+  },
+  "sha256": "0ad67784d6e154ca4446bc757d1a2c7fa1563852de65040c55115af6a2b08130",
+  "numpy": "2.3.5",
+  "work": [
+    {
+      "key": [
+        "eb38212f157970c15e54766ba91bda13c35b7fd4c69af58b1254100838f98d14",
+        0
+      ],
+      "sha256": "b69c78ff25464bda5b5a50efce94f8707e127533c25520376f41338d4785ddb2",
+      "cpu_s": 4.784388986000001,
+      "elapsed_s": 4.836005047996878
+    },
+    {
+      "key": [
+        "eb38212f157970c15e54766ba91bda13c35b7fd4c69af58b1254100838f98d14",
+        1
+      ],
+      "sha256": "f8559b163f930d305f9507bf6e8f45375d8ae386c7b5886f38a1265476ea42ae",
+      "cpu_s": 5.3667328350000005,
+      "elapsed_s": 5.429806597996503
+    },
+    {
+      "key": [
+        "eb38212f157970c15e54766ba91bda13c35b7fd4c69af58b1254100838f98d14",
+        2
+      ],
+      "sha256": "ba01881356644538c424ea4a4673650be511626a93f9edba7b30697693ba3448",
+      "cpu_s": 4.879904592,
+      "elapsed_s": 4.934935097000562
+    },
+    {
+      "key": [
+        "eb38212f157970c15e54766ba91bda13c35b7fd4c69af58b1254100838f98d14",
+        3
+      ],
+      "sha256": "1e47ad7db851f7735462b2f1445798aba12bc048940a02153018bafa7b7a619d",
+      "cpu_s": 9.16470504,
+      "elapsed_s": 9.620621613998082
+    },
+    {
+      "key": [
+        "eb38212f157970c15e54766ba91bda13c35b7fd4c69af58b1254100838f98d14",
+        4
+      ],
+      "sha256": "d1067be92441b20e1d76b95cd7eb84ac0f06efe5c2cf13771619e5797b5e5592",
+      "cpu_s": 7.983003703,
+      "elapsed_s": 8.31112736200157
+    },
+    {
+      "key": [
+        "eb38212f157970c15e54766ba91bda13c35b7fd4c69af58b1254100838f98d14",
+        5
+      ],
+      "sha256": "07e10e866107fe03ddfc210028321ae32694d9ba12dfffa28fc8bae4a4a7dfab",
+      "cpu_s": 8.857847370999998,
+      "elapsed_s": 9.40408884799399
+    },
+    {
+      "key": [
+        "eb38212f157970c15e54766ba91bda13c35b7fd4c69af58b1254100838f98d14",
+        6
+      ],
+      "sha256": "d1ad6a4c6a882aaa23afa5d8c2e4a68ea65e802f8d7ac10c3289d319d61ac5ad",
+      "cpu_s": 6.032100202999999,
+      "elapsed_s": 6.126213057999848
+    },
+    {
+      "key": [
+        "eb38212f157970c15e54766ba91bda13c35b7fd4c69af58b1254100838f98d14",
+        7
+      ],
+      "sha256": "a396f7653052a35751f06601fef5698097e0830f7d491d77d66c1adadfe088de",
+      "cpu_s": 5.936294353999999,
+      "elapsed_s": 5.979716175002977
+    },
+    {
+      "key": [
+        "eb38212f157970c15e54766ba91bda13c35b7fd4c69af58b1254100838f98d14",
+        8
+      ],
+      "sha256": "cf17bae239cca8d8d2543b8c4fcee6a67b43c5adfbd2a84b5a38c82a1c5e529c",
+      "cpu_s": 5.714253887999998,
+      "elapsed_s": 5.760480291995918
+    }
+  ],
+  "reused": [],
+  "elapsed_s": 21.751140157997725,
+  "cpu_s": 59.937929159
+}
