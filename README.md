@@ -4,6 +4,16 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### When does recent experience help predict a return?
+
+The [frequency study](mind/spectrum/README.md) measured whether eight other domains could teach a recipient how to adjust its predictions as values became more familiar. **The transferred rule added zero savings across 144 home visits.** Learning privately from scratch overtook it after the first 25 bytes. Local historical training won every window.
+
+![Four rounds of frequency learning and paired savings over three prediction windows](mind/spectrum/results/curve.png)
+
+A [follow-up on the same queries](mind/spectrum/results/SHRINKAGE.md) held smoothing constant. Over the last 100 bytes the eight-group signal saved 0.072 bits per byte, while adding the 32-group signal cost 0.022. Both directions held after omitting each home. Even with hindsight, [fixed corrections could recover at most 1.152%](mind/spectrum/results/CAPACITY.md) under the stated rounding assumptions. Only [38 of 2,520 orders](mind/spectrum/results/ORDER.md) produced three sustained gains. The family missed the 2% gate. Both sealed panels remain untouched.
+
+[All 191 paths](mind/spectrum/results/RESULTS.md) · [Why perfect counts can reveal the answer](mind/spectrum/results/RESOLUTION.md) · [Reproduction](mind/spectrum/REPRODUCE.md) · [Research ledger](mind/CONTINUE_RESEARCH.md)
+
 ### Can a rule learned elsewhere predict new links between familiar values?
 
 The [private graph study](mind/links/README.md) found **an early advantage that disappeared**. Compared with learning the same rule privately from scratch, foreign training saved 0.054 bits per byte over the first 25 bytes and cost 0.148 extra over the last 100. Training on an equal amount of local history won all three windows. Adding the transferred rule to the strongest comparison saved **0%** in 144 home visits. It missed the 2% requirement for native development.
