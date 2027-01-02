@@ -4,6 +4,14 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Why did better training loss fail to transfer?
+
+The [feature learning experiment](mind/featurefit/README.md) trained a shared representation through each recipient's private updates. Training reduced average loss across 16 predictors in all nine domains. The mixture used for prediction improved in only three. Against the untrained map it cost **0.0457 more bits per byte** on average. The descriptive 95% interval across domains includes zero.
+
+The [best predictor stayed the same in 68 of 72 comparisons](mind/featurefit/results/DECOMPOSITION.md). Even choosing a predictor with perfect hindsight left the trained model behind the untrained mixture. Against the full baseline, transfer added **0% savings across 144 visits**. Only [15 of 2,520 orders](mind/featurefit/results/ORDER.md) sustained three nonshrinking gains. All three retention checks failed. The study stopped at the home screen. [Evidence and reproduction](mind/featurefit/REPRODUCE.md).
+
+![Paired savings against the untrained map for the average predictor and deployed mixture in each domain](mind/featurefit/results/reversal.png)
+
 ### Can other domains teach a learner how to fit a regression?
 
 The [regression experiment](mind/ridge/README.md) found **zero extra savings across 144 visits**. A rule trained on eight other domains beat online learning by 0.090 bits per byte over the first 25 bytes, then lost by 0.071 over the last 100. Just [79 of 2,520 training orders](mind/ridge/results/ORDER.md) produced three positive gains that never shrank. The original order failed.
