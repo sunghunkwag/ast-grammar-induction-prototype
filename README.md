@@ -4,6 +4,14 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Does learning to edit a predictor transfer?
+
+[Private program editing](mind/edits/README.md) saved 0.334 bits per byte over allowing only one edit. The rule learned from other domains still cost 0.132 more than replay from scratch. It added **0% charged savings in 144 visits** on previously scored home queries. Even letting a judge with all the answers [replace every program independently by position and block](mind/edits/results/SPECIALIZATION.md) left at most **1.0752%**, below the 2% requirement.
+
+All [three retention checks](mind/edits/results/RETENTION.md) passed. Only [7 of 2,520 acquisition orders](mind/edits/results/ORDER.md) sustained three nonshrinking gains. The [early comparison](mind/edits/results/OPENING.md) had a design error. It required a win by byte 25 when delayed edits first affect byte 33. That failure stands. The main opportunity test also failed independently. Both fresh pairs and all sealed tests remain reserved. [Reproduce the exploratory study](mind/edits/REPRODUCE.md).
+
+![Four rounds of historical fitting and comparisons with eight controls](mind/edits/results/transfer.png)
+
 ### Can another domain teach a network to use its own examples?
 
 The [neural set experiment](mind/setread/README.md) found an early advantage that **reversed as local replay learned**. The transferred model saved 0.61232 bits per byte over replay in the first 25 bytes, winning in all nine domains. It cost 0.26001 more in the last 100, losing in eight. A simple distance kernel beat the network over the full query in every domain.
