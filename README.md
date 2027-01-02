@@ -4,6 +4,18 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### How much can a learner gain by combining partial matches?
+
+The [partial-change experiment](mind/partial/README.md) trained a rule on eight domains to decide how much to trust a longer match in a ninth. It added **zero savings across 144 home visits**. Over the last 100 bytes, the rule saved 0.114 bits per byte against a fixed blend but cost 0.109 more than adapting from scratch.
+
+![Chronological learning and paired comparisons across three query windows](mind/partial/results/curve.png)
+
+The [historical retention check](mind/partial/results/RETENTION.md) found a small benefit from retaining earlier evidence. Only [24 of 2,520 orders](mind/partial/results/ORDER.md) produced three positive gains that never shrank. Even [choosing the best weight after every answer](mind/partial/results/CAPACITY.md) could save at most 1.333% under the rounding assumption. The 2% gate for building a native learner remains unmet.
+
+[Keeping every intermediate match](mind/partial/results/DEPTHS.md) raised the hindsight ceiling to 2.261%. At widths fixed before the query, 98.17% of the apparent gain came from assigning extra probability to both outcomes. Normalizing those probabilities left just 0.0033 bits per byte overall. Both sealed panels remain untouched.
+
+[All 229 paths](mind/partial/results/RESULTS.md) · [First appearances and returns](mind/partial/results/EVENTS.md) · [Reproduction and costs](mind/partial/REPRODUCE.md) · [Research ledger](mind/CONTINUE_RESEARCH.md)
+
 ### Can other domains teach a learner to recognize a useful change?
 
 The [transformation study](mind/analogy/README.md) tested whether a learner could apply earlier changes to its latest observation and predict a value it had never seen. **The transferred rule added zero savings in 144 home visits.** It beat the uncorrected private model. Over the last 100 bytes it cost 0.136 more bits per byte than learning from scratch and 0.168 more than training on the same amount of local history.
