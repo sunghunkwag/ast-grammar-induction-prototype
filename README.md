@@ -4,6 +4,14 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Does recursive composition help a new domain learn?
+
+[Parse](mind/parse/README.md) transferred a grammar for combining four private predictors. Recursive splits saved **0.0203 bits per byte** over one split. Training the same grammar on the destination’s own history beat transfer in every domain. The [16-seed screen](mind/parse/results/RESULTS.md) added **0% charged savings** in 144 visits on previously scored queries. Only [3 of 2,520 orders](mind/parse/results/ORDER.md) sustained three nonshrinking gains. Both [retention checks on excluded domains](mind/parse/results/RETENTION.md) failed.
+
+Even a judge that knew every answer and chose a predictor separately for each eight-bit span could save [at most 0.2322%](mind/parse/results/DIAGNOSTIC.md). A [follow-up](mind/parse/results/ROUTING.md) allowed the judge to optimize a shared blend for every distinct combination of forecasts on every bit. That ceiling reached 2.3841% with hindsight. The causal grammar failed the 2% requirement. No native trial qualified. Both fresh pairs and all sealed tests remain reserved. [Reproduction and costs](mind/parse/REPRODUCE.md).
+
+![Parse acquisition over four rounds and early and late savings against eight controls](mind/parse/results/transfer.png)
+
 ### Can a learned graph speed up adaptation?
 
 [Factor](mind/factor/README.md) transferred a graph of dependencies between positions in a short block. Every prediction averaged over all values of the still-hidden bits. Compared with retraining from scratch, it saved **0.2899 bits per byte in the first 25 bytes** and cost **0.1569 more in the last 100**. Both intervals across domains include zero. The [home screen](mind/factor/results/RESULTS.md) added **0% charged savings** in 144 visits on previously scored queries.
