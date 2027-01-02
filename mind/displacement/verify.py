@@ -215,7 +215,7 @@ def bounds(doc,c,h):
         check(doc["distinct_"+label]==distinct and doc["duplicate_"+label]==rows.size-distinct,
               "Changed duplicate count")
     for control in WINDOWS:
-        delta = seeds[control]-seeds["influence"]
+        delta = seeds[control]-seeds["displacement"]
         for j,n in enumerate((25,75,100)):
             values = (delta[:,:,j]-(delta[:,:,j-1] if j else 0))/n
             row = doc["windows"][control][j]

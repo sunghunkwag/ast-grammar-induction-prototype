@@ -53,3 +53,13 @@ class DisplacementVerification(unittest.TestCase):
         a["training"][0,0,0,0,1] += 1
         with self.assertRaisesRegex(ValueError,"Subset count"):
             verify.refits(a,2)
+
+    def test_window_reference_is_current_candidate(self):
+        a = blank()
+        c,h = a["costs"],a["hashes"]
+        c[:,:,1,141] -= [5.,12.,16.]
+        h[:,:,1,141] = b"f"*64
+        doc = screen.summarize(c,h)
+        verify.bounds(doc,c,h)
+        self.assertAlmostEqual(doc["windows"]["influence"][0]["seed"]["mean"],0.2)
+        self.assertAlmostEqual(doc["windows"]["influence"][2]["seed"]["mean"],0.04)
