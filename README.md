@@ -4,6 +4,18 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Can other domains teach a learner how to fit a regression?
+
+The [regression experiment](mind/ridge/README.md) found **zero extra savings across 144 visits**. A rule trained on eight other domains beat online learning by 0.090 bits per byte over the first 25 bytes, then lost by 0.071 over the last 100. Just [79 of 2,520 training orders](mind/ridge/results/ORDER.md) produced three positive gains that never shrank. The original order failed.
+
+The private baseline already mixed all 17 settings at each position. A [bound established before scoring](mind/ridge/REPLAY.md) ruled out reaching 2% through a fixed choice under the rounding assumptions. We kept the next unscored pair reserved and used the previously scored fragments to study the failure.
+
+![Hindsight savings ceiling across switch limits and the range after dropping each domain](mind/ridge/results/switches.png)
+
+Even given the answers, the [switching analysis](mind/ridge/results/SWITCHES.md) found that at least one 1,600-bit query would need 489 or more setting changes within a width for the ceiling to reach 2%. This result gives no causal rule for making those choices. No new native trial or sealed examination qualified.
+
+[Adaptation curves](mind/ridge/README.md#who-benefits-and-when) · [Historical retention](mind/ridge/results/RETENTION.md) · [Pooled local comparison](mind/ridge/results/POOLING.md) · [Reproduction and costs](mind/ridge/REPRODUCE.md) · [Research ledger](mind/CONTINUE_RESEARCH.md)
+
 ### How much can a learner gain by combining partial matches?
 
 The [partial-change experiment](mind/partial/README.md) trained a rule on eight domains to decide how much to trust a longer match in a ninth. It added **zero savings across 144 home visits**. Over the last 100 bytes, the rule saved 0.114 bits per byte against a fixed blend but cost 0.109 more than adapting from scratch.
