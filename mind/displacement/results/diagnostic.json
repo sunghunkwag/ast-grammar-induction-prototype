@@ -1,0 +1,106 @@
+{
+  "files": {
+    "displacement/SCREEN.md": "7a91f24bd0e1a9a1c9affb8bb3b0ce1eea73eea0bb6efe6555702bade7aaf5c2",
+    "displacement/diagnostic.py": "341cd007aec997bd670b9c1cd922c55ac89c01bb88b00a7299f1d457b5d46842",
+    "displacement/replay.py": "3b6caa07faf5fb25e0273c7b8042c1beaa8fcb3fcb96169af34fd313c8a3abe6",
+    "displacement/verify.py": "cab5cc14504f1de3c3210f03e37eb03682c498117d8eec39da877326571c4b76",
+    "displacement/screen.py": "e056802c3f00881782f2b240fcc56ccd29ec8e23b44d53d3f6783915d450c5ef",
+    "judge/displacement.py": "426eac7ee67ba19544b604f6d14bb98cde205d7e907c365b59ab4412a2a4a531",
+    "judge/home.py": "e8957d95263aa079b6c8385d7e72cc04fbbb867eb17c27cf1d1a17167078f9e0",
+    "tests/test_displacement_diagnostic.py": "f1f1f51815c7b234d92b8df58b8e05ca97ba53e2180ab95f2e26e5c2cffc8942",
+    "tests/test_displacement_replay.py": "986e6ad52e4bad6b7267666a91fccc077865458a9bf8a3273cd644b9d7080584",
+    "merging/matching.py": "3d349f6107baa1411e70b5cec2a98fc9e09561277bbb435752b161175d8f649d",
+    "innovation/report.py": "f10c0783ae3aaabf6b5287421112af31d4eb1b935a5b677fffbde8ac7dbe7cbd",
+    "displacement/results/paths.npz": "13dc74cb1f22257afeaa632d05848f6fc58b54c552579671716035d4e16523e8",
+    "displacement/results/summary.json": "ec54d85b52dc99e3f899115e3a76334fbbe4481bca5d1057ec9fe1618c1a16cd"
+  },
+  "sha256": "d186185a38c3da89745c26cc7b0cd5862f4524416d0f1a99b5fe2954d59e8997",
+  "bytes": 124461,
+  "numpy": "2.3.5",
+  "work": [
+    {
+      "key": [
+        "0fc68421b91f75eef34beaec0a0158a3dae9c7346e4fc67cb7f5985ee28159ae",
+        0
+      ],
+      "sha256": "368724f1ecf4ac416c6f708e7862f7dbc276827a896cd4807e5a3c0c947d8fc0",
+      "elapsed_s": 4.361359407004784,
+      "cpu_s": 4.358883162
+    },
+    {
+      "key": [
+        "0fc68421b91f75eef34beaec0a0158a3dae9c7346e4fc67cb7f5985ee28159ae",
+        1
+      ],
+      "sha256": "c106ee1be727097604545c036a6a9c73e5ea90c705b35a680bbd4927846fc45b",
+      "elapsed_s": 4.0277968540031,
+      "cpu_s": 4.023978399
+    },
+    {
+      "key": [
+        "0fc68421b91f75eef34beaec0a0158a3dae9c7346e4fc67cb7f5985ee28159ae",
+        2
+      ],
+      "sha256": "73fa69a7f12a5240f1dd1777a6e4ef40bfd7d9708ebbbfac9e6bde84849b8afb",
+      "elapsed_s": 4.276732608996099,
+      "cpu_s": 4.268379001
+    },
+    {
+      "key": [
+        "0fc68421b91f75eef34beaec0a0158a3dae9c7346e4fc67cb7f5985ee28159ae",
+        3
+      ],
+      "sha256": "6b42ef9eb2b9afe60f3000eb6332d928742976f69da95e8f339f3b2d530b7c3f",
+      "elapsed_s": 5.5970209229999455,
+      "cpu_s": 5.593160459
+    },
+    {
+      "key": [
+        "0fc68421b91f75eef34beaec0a0158a3dae9c7346e4fc67cb7f5985ee28159ae",
+        4
+      ],
+      "sha256": "97f26bc40d2068c241198170efc2f35a2c1f9f888dc0161c6ca88946ac5a292a",
+      "elapsed_s": 5.090670884004794,
+      "cpu_s": 5.085176169
+    },
+    {
+      "key": [
+        "0fc68421b91f75eef34beaec0a0158a3dae9c7346e4fc67cb7f5985ee28159ae",
+        5
+      ],
+      "sha256": "e4fce625602d154ece328a31169b114831bde2b3310e8d1a8fa28787c095d910",
+      "elapsed_s": 5.828810567007167,
+      "cpu_s": 5.823996968
+    },
+    {
+      "key": [
+        "0fc68421b91f75eef34beaec0a0158a3dae9c7346e4fc67cb7f5985ee28159ae",
+        6
+      ],
+      "sha256": "6d498b09ed4f0d5cc1467f5f85aba2e55cf47a02edb82f379667b1409724751b",
+      "elapsed_s": 4.227917334996164,
+      "cpu_s": 4.226183069999999
+    },
+    {
+      "key": [
+        "0fc68421b91f75eef34beaec0a0158a3dae9c7346e4fc67cb7f5985ee28159ae",
+        7
+      ],
+      "sha256": "b24e8203dd4244cc218269a5d6eed9e069aba9b324c0a4d779fa6f6f0b69396c",
+      "elapsed_s": 4.518394605998765,
+      "cpu_s": 4.5068155579999996
+    },
+    {
+      "key": [
+        "0fc68421b91f75eef34beaec0a0158a3dae9c7346e4fc67cb7f5985ee28159ae",
+        8
+      ],
+      "sha256": "a41803ff7a537e99895642e8962ec249aeeb8f14434d051050864cd67b2861be",
+      "elapsed_s": 3.9010094039986143,
+      "cpu_s": 3.899149743999999
+    }
+  ],
+  "reused": [],
+  "elapsed_s": 24.636748297009035,
+  "cpu_s": 52.29011846899999
+}
