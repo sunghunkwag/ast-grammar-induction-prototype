@@ -1,0 +1,21 @@
+{
+  "files": {
+    "metastep/SCREEN.md": "e6dfe9044a66f4b90d0316b995ce36465e46e99a4fccdb52cb7fe50278630707",
+    "metastep/DIRECTION.md": "fb0368ebaa58ad32229eb0259f5c54bb67e2df5010c1f587474a9d6ef20ffc72",
+    "metastep/direction.py": "10c6867cfbd61b1341f7685d6cf2f5c1cd564c09e7d49e910a04bfa87553898f",
+    "metastep/direct.py": "8e02dd0db63ac626d84ef9e1d3d928d2974659b182f2f0ab234f70d7e35d9ddc",
+    "metastep/verify.py": "b85623e685b7a63e1111b7008527aa438df4050ee89f741158a6b0ddda5df8e9",
+    "metastep/screen.py": "ae7b37ad97717d16fa6147737c799190cf53aa2f372440cebe7a7f7901731d55",
+    "featurefit/direct.py": "ae9edcbb5cee783214858e701380f87e2b1115d48d9a452628db418cfb2d846b",
+    "judge/metastep.py": "8bc2b138f5b1e498ea32e07900059c3a9855656c8112963015156ff3688c15ef",
+    "judge/featurefit.py": "56326336d3e735150b88d1cb1db3027d49b18d2093dd87ae1485ce53edcccfdd",
+    "judge/extended.py": "9a0a901ca6e89274e871e8df21be92dddcebff4874777a73cd9bb249ccfa4b70",
+    "judge/novelty.py": "a91b5a8ebc13e021e0058202c90db64346be8e1773439b094a40bc07762b5336",
+    "tests/test_metastep_direction.py": "c73c8fcb0159c39f108c9168b0ac4b29883766eb29f4b7a531dc02769a3f4ceb",
+    "metastep/results/paths.npz": "98bd30c211e8e4a06273b4e15dbeb1db66fe913e0b5965fe3a12e71aeaf5de13",
+    "metastep/results/summary.json": "6c24ffc51b5d05f97673a5ca670d489f590f8a110b1ca71eba32c03b5700b7d1"
+  },
+  "sha256": "58baf65c768b9c68e03c63688f89f7d49d81963ab545214d83d8e89c8244ff82",
+  "cpu_s": 170.59403030200002,
+  "elapsed_s": 59.83623724199424
+}
