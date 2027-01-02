@@ -25,7 +25,7 @@ def stop():
                        b"hiring.run", b"judge.foreign", b"judge.reallocate"}
             drivers.update({b"setread.screen", b"setread.verify", b"setread.order", b"setread.report", b"setread.binding", b"setread.calibration"})
             drivers.update({b"edits.screen", b"edits.verify", b"edits.report", b"edits.order", b"edits.diagnostic"})
-            drivers.update({b"align.screen", b"align.verify", b"align.report", b"align.order", b"align.intervention"})
+            drivers.update({b"align.screen", b"align.verify", b"align.report", b"align.order", b"align.intervention", b"align.feedback"})
             if ((root/"cwd").resolve()!=Path.cwd() or
                 (not drivers.intersection(args) and
                  not any(Path(os.fsdecode(a)).name in ("compare.py","lifetime.py") for a in args))):

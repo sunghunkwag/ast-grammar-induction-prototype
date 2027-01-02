@@ -1,0 +1,13 @@
+# What did yesterday's gap update do to later forecasts?
+
+Post hoc analysis on the nine spent queries after seeing the [primary results](results/RESULTS.md). Teacher saved 0.12543 bits per byte over Align and the sign held in every home. Teacher uses the same rule to issue a forecast but advances the filter with Fixed. Test whether early changes to the remembered alignment have a cost that persists beyond the very next bit. This is a diagnostic of the frozen computation. No refitting, additional query data, gate or eligible learner.
+
+## Two interventions
+
+Use each of the eight paired panels once for each home. Keep the private references, contexts, disclosed observations, quantization and issued action sequence fixed to Align. Replace selected transitions **only in the posterior update** by the Fixed transition. In each 16-bit block there are 15 consequential updates. The last has no successor before reset. Start with all 15 updates fixed, then introduce the Align update in one more position at a time. Do this first in chronological order and separately in reverse order. In each order the zero and 15 endpoints must reproduce Teacher and Align bit for bit. For each change sum the downstream loss increase (new minus preceding path) by update position and delay, including zeros. No forecast before or at that update can change. Require that the exact integer increments sum to the full endpoint difference in each order.
+
+Separate forecast choice from feedback in a second two-by-two comparison. Use either Fixed or Align to issue and independently either Fixed or Align for the update. Require exact agreement with all three published control trajectories where available. Split the Align minus Fixed loss into its two factors by averaging each marginal change over both levels of the other factor. Also report the interaction and all four raw costs, including the fair opening. Costs use the integer training price with 2⁻²⁰ bit resolution. Report differences per full query byte, 95% descriptive Student intervals across nine homes and eight panels, and ranges omitting one home at a time. Keep both orders, every position and every delay. Check the computations with a separate replay.
+
+## Falsification
+
+Call the cost persistent only if delays 2–15 account for more than half the total increase and the total increase is positive in **both** orders overall and in each single-home omission. Call update choice the dominant problem relative to Fixed only if the averaged update contribution is positive and exceeds the absolute forecast contribution in every such comparison. A local intervention cannot by itself establish a better update, transfer, causation in the external data source or generality beyond the measured streams.
