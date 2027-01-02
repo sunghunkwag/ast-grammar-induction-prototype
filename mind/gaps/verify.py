@@ -25,7 +25,7 @@ ROUND = [SUBSETS.index(m) for m in (3,15,63,255)]
 def provenance(doc,private):
     info = doc["continuation"]
     source = info["source"]
-    check(extended.START==11515 and screen.OFFSETS==(15625,15825)
+    check(extended.START==11625 and screen.OFFSETS==(15625,15825)
           and info["logical"]==[15625,15825,16025] and info["weather"]==[4000,4200,4400]
           and info["years"]==list(range(2016,2026)),"Changed continuation offsets")
     check(info["historical"]==list(continuation.MONTHS) and info["stream"]==list(continuation.STREAM)

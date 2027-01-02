@@ -79,3 +79,14 @@ class GapsVerification(unittest.TestCase):
         counts[2,0,0,150,1] += 1
         with self.assertRaisesRegex(ValueError,"exposure"):
             verify.inventory(a)
+
+    def test_registered_continuation(self):
+        from worlds import continuation
+        info = dict(source=list(continuation.SNAPSHOT),exact_snapshot=True,
+                    historical=list(continuation.MONTHS),stream=list(continuation.STREAM),
+                    years=list(range(2016,2026)),logical=[15625,15825,16025],
+                    weather=[4000,4200,4400])
+        verify.provenance(dict(continuation=info),False)
+        info["weather"][0] += 1
+        with self.assertRaisesRegex(ValueError,"continuation offsets"):
+            verify.provenance(dict(continuation=info),False)
