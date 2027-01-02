@@ -38,7 +38,7 @@ Append the following columns in order. Interventions keep the foreign action ind
 
 * 229 Isotropic uses action zero. 230 Online follows the earlier private losses. 231 Local uses destination history. 232 Uniform uses a Bayesian mixture of all 17 actions within each position, with equal starting weights and previous wire losses at that position. Mix resulting width forecasts as usual.
 * 233 Ridge uses the foreign table. 234 Displaced reads a and b at (j+1) modulo w of the same earlier words. 235 Diagonal drops coefficient covariance. 236 No prefix sets c and d to zero. 237 No past sets a and b to zero.
-* 238 No products removes all six pair products. 239 Shared pools historical action prices across positions within each width, multiplying the penalty by w. 240 No second sets b to zero. 241 No shrinkage sets m = xᵀz for prediction only.
+* 238 No products removes all five pair products (ab, cd, ac, bc and ad). 239 Shared pools historical action prices across positions within each width, multiplying the penalty by w. 240 No second sets b to zero. 241 No shrinkage sets m = xᵀz for prediction only.
 
 Compare Base, Full adding Ridge and Null adding Displaced, also removing 0–5. Preserve Previous 0–228 and Native 0–6. Choose by whole support loss alone, ties to lowest column. Report cumulative costs at bytes 25, 100 and 200, disjoint windows, duplicate paths, historical panel and seed paired descriptive 95% t intervals, all single-destination omissions and costs. Require positive last-window savings over Online, Local, Uniform and Shared for the paired and final chronological fits and all omissions.
 
