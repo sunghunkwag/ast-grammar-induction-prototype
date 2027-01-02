@@ -4,6 +4,16 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Can a rule learned elsewhere predict new links between familiar values?
+
+The [private graph study](mind/links/README.md) found **an early advantage that disappeared**. Compared with learning the same rule privately from scratch, foreign training saved 0.054 bits per byte over the first 25 bytes and cost 0.148 extra over the last 100. Training on an equal amount of local history won all three windows. Adding the transferred rule to the strongest comparison saved **0%** in 144 home visits. It missed the 2% requirement for native development.
+
+![Paired graph adaptation and the effect of accumulating donor observations](mind/links/results/curve.png)
+
+A familiar value following a predecessor for the first time accounted for most of the deficit against online learning. A [post hoc analysis](mind/links/results/FACTORS.md) traced much of the gap against local history to estimating how often that value had appeared. Even choosing the best fixed graph weights after seeing each query gave a [conservative ceiling of 0.738%](mind/links/results/CAPACITY.md) under the stated rounding assumptions. Only [36 of 2,520 acquisition orders](mind/links/results/ORDER.md) sustained three gains. These exploratory results leave generalization to unseen domains open.
+
+[All 179 paths](mind/links/results/RESULTS.md) · [Verification and costs](mind/links/REPRODUCE.md) · [Research ledger](mind/CONTINUE_RESEARCH.md)
+
 ### Could the agent predict when a value would return?
 
 **Recurring values accounted for 84.6% of the gap between transfer and learning privately from scratch** in a [comparison at the same group width](mind/novelty/results/EVENTS.md). The [new study](mind/novelty/README.md) let eight other domains teach a recipient when to expect first appearances, recent repeats and older returns. All actual values stayed private. The rule beat a shuffled control in every prediction window, yet added zero savings across 144 paired visits. Even a [separate fixed event law chosen in hindsight](mind/novelty/results/CAPACITY.md) had a ceiling of about 0.970% under the tested rounding assumptions, below the 2% threshold.
