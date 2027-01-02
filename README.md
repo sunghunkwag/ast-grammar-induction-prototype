@@ -4,6 +4,16 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Does keeping two possible histories improve transfer?
+
+**A second explanation helped prediction. The recipient did best among the new causal methods by combining all 16 rules using its own past errors.** The [assignment experiment](mind/branching_memory/README.md) trained a four-bit rule on eight other domains. In the final 100 bytes it saved 0.06941 bits per byte against a single greedy history and cost 0.07984 more than a private online mixture. Both results held across all 16 paired seed means. None of the 144 visits gained additional charged savings under the original test.
+
+![Chronological prediction loss and paired savings for the two-history study](mind/branching_memory/results/curve.png)
+
+In [43,524 isolated decisions](mind/branching_memory/results/DIAGNOSTIC.md), keeping both explanations helped most on close calls involving profiles with more prior evidence. Only [four of 2,520 orders](mind/branching_memory/results/ORDER.md) sustained three positive nonshrinking gains. A [likelihood bound](mind/branching_memory/results/ENVELOPE.md) shows why this family has little room over a private mixture that can follow every rule. Even against the earlier methods alone, [perfect choice of rule](mind/branching_memory/results/BOTTLENECK.md) could close only 11.8% of the loss gap. This home experiment missed the 2% requirement for a new native learner.
+
+[Paired evidence](mind/branching_memory/results/RESULTS.md) · [Costs and verification](mind/branching_memory/REPRODUCE.md) · [Research ledger](mind/CONTINUE_RESEARCH.md)
+
 ### Can a learner tell which experiences to keep?
 
 **The transferred rule lost to immediate storage and private online learning in the last 100 bytes in all 16 paired seed means.** The [delayed consolidation study](mind/consolidation/README.md) trained a rule to keep or discard an earlier observation after testing its value on a later group. Even choosing the best of 256 rules with hindsight saved [0.01871 bits across 144 visits](mind/consolidation/results/MATCHING.md#magnitude-of-the-primary-result). All of that gain came from one seismogram query. None of [2,520 acquisition orders](mind/consolidation/results/ORDER.md) sustained three nonshrinking improvements on the primary measure.
