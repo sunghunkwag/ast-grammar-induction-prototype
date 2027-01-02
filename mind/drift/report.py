@@ -11,6 +11,7 @@ from compare import cpu,digest,lock
 from drift import envelope, score, verify
 from drift.screen import DEST
 from hiring.controls import check
+from hiring.run import interrupt
 from innovation.report import HOMES, interval
 from metastep import retention
 from renewal.report import write

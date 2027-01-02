@@ -1,5 +1,9 @@
 """Test grouping, interval axes and disjoint price windows."""
 import unittest
+from unittest.mock import patch
+from tempfile import TemporaryDirectory
+from pathlib import Path
+from contextlib import nullcontext
 
 import numpy as np
 
@@ -47,3 +51,17 @@ class Report(unittest.TestCase):
         result = retention.analyze(costs,tags[:,:7],tags)
         self.assertEqual(result["checks"],[False,False,True])
         self.assertIn("**missed**",report.retention_report(result))
+
+    def test_both_publication_modes(self):
+        doc = dict(retention=dict(checks=[True,False,True]),files={},cpu_s=1.,elapsed_s=2.)
+        with TemporaryDirectory() as tmp, patch.object(report,"DEST",Path(tmp)), \
+                patch.object(report,"OUT",Path(tmp)/"tables.json"), \
+                patch.object(report,"calculate",return_value=(doc,{"TEST":"sample"})), \
+                patch.object(report,"lock",return_value=nullcontext()), \
+                patch.object(report.signal,"signal") as setup:
+            report.publish(True)
+            setup.assert_called_once()
+            report.publish(False)
+            self.assertEqual((Path(tmp)/"TEST.md").read_text(),"sample")
+            with self.assertRaises(ValueError):
+                report.publish(True)
