@@ -4,6 +4,16 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Why did more donor history hurt?
+
+**The transferred model grew more confident as it accumulated observations from other domains. Its predictions got worse.** In the [whole-group study](mind/displacement/README.md), all 2,520 acquisition orders ended with higher mean prefix loss. Holding the effective donor count at its first-round level [reduced the increase from 0.15924 to 0.00396 bits per byte](mind/displacement/results/CONFIDENCE.md). The remaining curve still failed the growth test.
+
+![Four rounds of increasing loss and three windows of paired prediction differences](mind/displacement/results/curve.png)
+
+A [separate ordering test](mind/displacement/results/SEQUENCE.md) found a useful signal. Knowing the size of the last change helped the foreign model by 0.23584 bits per byte beyond what its overall change frequencies explained. Private learning still won in all three prediction windows. The transferred model added **zero charged savings in 144 paired visits** and missed the 2% requirement. Even the [ideal unrounded model](mind/displacement/results/DIAGNOSTIC.md) was bounded at 0.83247% on these nine familiar queries.
+
+[All comparisons](mind/displacement/results/RESULTS.md) · [Costs and verification](mind/displacement/REPRODUCE.md) · [Research ledger](mind/CONTINUE_RESEARCH.md)
+
 ### Can prediction errors teach another domain?
 
 **The transferred correction helped in the first 25 bytes and lost its advantage by the last 100.** The [signed matrix study](mind/influence/README.md) let each recipient use its own past mistakes through a 512-byte rule learned in eight other domains. Against learning online from zero, it saved 0.03713 bits per byte early and cost 0.01748 more late. A matrix trained on the same amount of local history won in all three windows. The transferred rule added **zero charged savings across 144 visits** over the strongest available paths.
