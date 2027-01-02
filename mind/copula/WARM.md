@@ -1,0 +1,9 @@
+# Does cold-start estimation obscure a portable dependence rule?
+
+Secondary intervention registered while the main study was running, before opening prices. The original query starts with no private distribution. Its ranks can change quickly. Test whether earlier observations make a transferred dependence law more useful. Only the original training fits, support and query may be used. The result cannot change the main thresholds.
+
+For each of the 32 representations give the private value histogram every complete support group aligned backward from the query boundary. Drop only the leading incomplete support group at that width. Reset the preceding rank to uniform, restart the group clock at the first query bit and reset mixture weights. No last support value, transition count, width evidence or support-selected choice may carry over. Continue adding each completed query group to the histogram. The cold comparison uses the original empty histogram. All transitions and fit budgets are unchanged.
+
+Price Independence, Copula, Shuffle and Local in both conditions. Replay the original cold wire paths exactly and check consistency under suffix changes and reordering of the complete support groups at each width. Give all 16 seed pairs and eight historical panel means equal weight. Report 25, 100 and 200 byte prefix losses, disjoint windows, descriptive paired intervals and destination omissions. The primary interaction is the savings of Copula against Independence with the warm histogram minus those savings with the cold histogram, in raw bits per byte on the entire 200-byte query.
+
+Require a positive interaction, positive warm savings over Independence, Shuffle and Local and persistence of all four signs after each single destination omission. Otherwise report each miss. Extra work and access to support are diagnostic only. This comparison tests early private evidence, not generalization to new kinds.
