@@ -5,6 +5,12 @@
 #include <stddef.h>
 #include <string.h>
 #include <unistd.h>
+#ifdef POOLED
+#include "pool.h"
+#define VERSION 2
+#else
+#define VERSION 1
+#endif
 
 typedef struct { Trace trace; Search resident; } Local;
 typedef struct {
@@ -12,6 +18,9 @@ typedef struct {
     Mind m;
     Local local[WORLDS];
     Search publisher[LINES];
+#ifdef POOLED
+    Pool pool;
+#endif
 } Study;
 _Static_assert(sizeof(Study)+8 < 16*1024*1024, "snapshot ceiling");
 _Static_assert(sizeof(Audit)==7*8, "audit wire");
@@ -51,10 +60,22 @@ static uint64_t checksum(void)
     return x;
 }
 
+static Policy published(const Study *src, unsigned line)
+{
+    Policy p=src->publisher[line].parent;
+#ifdef POOLED
+    p=calibrate(&src->pool,p,line);
+#endif
+    return p;
+}
+
 static int valid(unsigned seed)
 {
     Mind *m=&state.m;
-    if (state.version!=1 || m->mode!=1 || !mind_valid(m,seed,WIDTH)) return 0;
+#ifdef POOLED
+    if (!pool_valid(&state.pool)) return 0;
+#endif
+    if (state.version!=VERSION || m->mode!=1 || !mind_valid(m,seed,WIDTH)) return 0;
     for (unsigned i=0;i<LINES;i++) if (!valid_search(state.publisher+i)) return 0;
     uint64_t lived=0;
     for (unsigned i=0;i<WORLDS;i++) {
@@ -78,7 +99,7 @@ static void enter(unsigned handle)
     Mind *m=&state.m;
     if (handle>=WORLDS) _exit(8);
     if (!m->world[handle].rng)
-        start_search(&state.local[handle].resident,state.publisher[LIVE].parent,schedule(m->seed));
+        start_search(&state.local[handle].resident,published(&state,LIVE),schedule(m->seed));
     if (m->current!=handle) {
         /* No half-scored candidate or book may cross a handle boundary.
            Only the incumbent programs affect decisions in the next world. */
@@ -99,6 +120,9 @@ static uint16_t predict(void)
     uint16_t base=mind_predict(m,&tick);
     features(&f,&l->trace,m->world+m->current,&tick,base);
     Input in={m,&tick,&f};
+#ifdef POOLED
+    preview(in);
+#endif
     proposals_mode(&l->resident,live,in,LIVE);
     for (unsigned i=0;i<LINES;i++) proposals_mode(state.publisher+i,live+1+i,in,i);
     return live[0].q[0];
@@ -110,6 +134,9 @@ static unsigned observe(unsigned bit)
     Local *l=state.local+m->current;
     learn(&l->resident,live,bit,LIVE);
     for (unsigned i=0;i<LINES;i++) learn(state.publisher+i,live+1+i,bit,i);
+#ifdef POOLED
+    credit(&state.pool,f.bucket,bit);
+#endif
     record(&l->trace,&f,bit);
     return mind_observe(m,&tick,bit);
 }
@@ -121,14 +148,14 @@ static void begin_target(const Study *src)
     const Mind *m=&src->m;
     if (m->lived>REPLAY_LIMIT || !replay_init(&replay,m->seed,m->lived)) _exit(10);
     memset(&test_trace,0,sizeof test_trace);
-    Policy full=src->publisher[LIVE].parent, cold=initial();
+    Policy full=published(src,LIVE), cold=initial();
     Policy p[ARMS]={0};
     p[ALL]=full;
     p[SCRATCH]=cold;
-    p[FROZEN]=src->publisher[FIXED].parent;
+    p[FROZEN]=published(src,FIXED);
     p[SWAP]=(Policy){full.skill,cold.rule};
     p[RESET]=(Policy){cold.skill,full.rule};
-    p[UNGATED]=src->publisher[OPEN].parent;
+    p[UNGATED]=published(src,OPEN);
     EACH start_search(&arms[active[i]],p[active[i]],schedule(m->seed));
 }
 
@@ -174,7 +201,7 @@ int main(void)
         if (tag!=checksum() || !valid(h[1])) _exit(5);
     } else {
         if (!mind_init(&state.m,h[1],WIDTH)) _exit(6);
-        state.version=1;
+        state.version=VERSION;
         state.m.mode=1;
         for (unsigned i=0;i<LINES;i++)
             start_search(state.publisher+i,initial(),schedule(h[1]));
@@ -216,7 +243,8 @@ int main(void)
         } else if (c=='A' && !forked) {
             SEND(state.m.lived);
             for (unsigned i=0;i<LINES;i++) {
-                SEND(state.publisher[i].parent);
+                Policy p=published(&state,i);
+                SEND(p);
                 SEND(state.publisher[i].audit);
             }
         } else _exit(12);

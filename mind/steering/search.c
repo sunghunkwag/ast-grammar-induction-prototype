@@ -86,6 +86,13 @@ static Skill edit(Skill p, Rule r, uint32_t *rng)
         if (j>=r.breadth) continue;
         int d=1+(x>>8)%r.radius;
         if ((int)(x&15)>=8+r.bias[k]) d=-d;
+#ifdef POOLED
+        /* A nonzero learned preference can aim for an absolute setting.
+           Leave a quarter of draws for exploration, even near a boundary. */
+        int gap=8+r.bias[k]-p.w[k];
+        if (r.bias[k] && gap && ((x>>4)&3))
+            d=gap>r.radius ? r.radius : (gap < -r.radius ? -r.radius : gap);
+#endif
         p.w[k]=move(p.w[k],d,0,15);
     }
     return p;

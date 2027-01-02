@@ -12,8 +12,9 @@ _AUDIT = ("rounds", "edits", "rewrites", "repairs", "rejected", "rescued", "brok
 
 
 class Client(Session):
-    def __init__(self, seed, state=b""):
-        super().__init__(Path("build/steering"), seed, 8, state)
+    def __init__(self, seed, state=b"", *, variant="first"):
+        binary = {"first": "steering", "pooled": "steering_pooled"}[variant]
+        super().__init__(Path("build") / binary, seed, 8, state)
 
     def configure(self, mode):
         raise ProtocolError("Native cross-context imports are disabled")

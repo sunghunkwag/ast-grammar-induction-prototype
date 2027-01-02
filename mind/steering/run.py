@@ -32,11 +32,11 @@ def tariff(generation, arm, prefix):
     return 2208, 16 * (2 * n + history)
 
 
-def run_seed(seed, *, output, donors, targets):
+def run_seed(seed, *, output, donors, targets, variant):
     started = perf_counter()
     visits, early, retention, rows = [], {}, {}, []
     trained = evaluated = replayed = probed = 0
-    with Client(seed) as c:
+    with Client(seed, variant=variant) as c:
         for g in report.GENERATIONS:
             start = (g - 1) * 256
             raw = []
@@ -76,7 +76,7 @@ def run_seed(seed, *, output, donors, targets):
         tail = donors[-1][1024:1088]
         reference = c.score(tail, 8, trace=True)["probs"]
         post = digest(c.snapshot())
-    with Client(seed, checkpoint.read_bytes()) as restored:
+    with Client(seed, checkpoint.read_bytes(), variant=variant) as restored:
         resumed = restored.score(tail, 8, trace=True)["probs"]
         if reference != resumed or digest(restored.snapshot()) != post:
             raise RuntimeError(f"Checkpoint wake failed at seed {seed}")
@@ -88,6 +88,8 @@ def run_seed(seed, *, output, donors, targets):
     audit = dict(seed=seed, visits=visits, retention=retention, wake=trace_hash(reference),
                  post_wake_state=post, state_bytes=len(state), native_ticks=physical,
                  native_steps=16 * sum(physical.values()))
+    if variant != "first":
+        audit["variant"] = variant
     return rows, audit, perf_counter() - started
 
 
@@ -101,11 +103,11 @@ def worker_init():
     signal.signal(signal.SIGTERM, stop)
 
 
-def run(output, jobs):
+def run(output, jobs, variant):
     started = perf_counter()
     donors, targets = panel.load()
     output.mkdir(parents=True, exist_ok=False)
-    task = partial(run_seed, output=output, donors=[d[:1088] for d in donors],
+    task = partial(run_seed, output=output, variant=variant, donors=[d[:1088] for d in donors],
                    targets=[t[:200] for t in targets])
     times = {}
     with multiprocessing.get_context("spawn").Pool(jobs, initializer=worker_init) as pool:
@@ -132,6 +134,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--jobs", type=int, choices=(1, 2), default=2)
     parser.add_argument("--output", type=Path, default=Path("local/steering"))
+    parser.add_argument("--variant", choices=("first", "pooled"), default="first")
     args = parser.parse_args()
     signal.signal(signal.SIGTERM, stop)
     os.environ["OPENBLAS_NUM_THREADS"] = "1"
@@ -141,4 +144,4 @@ if __name__ == "__main__":
         lock.seek(0)
         lock.truncate()
         print(os.getpid(), file=lock, flush=True)
-        run(args.output, args.jobs)
+        run(args.output, args.jobs, args.variant)

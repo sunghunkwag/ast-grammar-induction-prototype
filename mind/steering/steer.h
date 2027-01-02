@@ -41,6 +41,9 @@ typedef struct {
     uint32_t addr[MAPS];
     float local[MAPS], weight[MAPS], shift[MAPS];
     uint16_t base;
+#ifdef POOLED
+    unsigned bucket;
+#endif
 } Frame;
 typedef struct { uint16_t q[1+TRIALS]; } Predictions;
 typedef struct { const Mind *m; const Tick *t; const Frame *f; } Input;

@@ -16,3 +16,15 @@ steering-test: steering-build build/steering_invariants build/steering_replay_te
 	python3 -m unittest -v steering.test_report steering.test_panel steering.test_client
 steering-run: steering-test
 	OPENBLAS_NUM_THREADS=1 python3 -m steering.run --jobs 2
+
+POOLED = $(POLICY) steering/pool.c
+build/steering_pooled: $(BASE) $(POOLED) steering/pool.h steering/worker.c steering/replay.c $(STEER_HEADERS) | build
+	$(CC) $(CFLAGS) -DPOOLED $(BASE) $(POOLED) steering/worker.c steering/replay.c -lm -o $@
+build/steering_pool_test: $(BASE) $(POOLED) steering/pool.h steering/pool_test.c $(STEER_HEADERS) | build
+	$(CC) $(CFLAGS) -DPOOLED $(BASE) $(POOLED) steering/pool_test.c -lm -o $@
+.PHONY: pooled-test pooled-run
+pooled-test: steering-test build/steering_pooled build/steering_pool_test
+	python3 -c 'import subprocess as sp; sp.run(["build/steering_pool_test"],input=b"",stdout=sp.PIPE,check=True,timeout=20)'
+	python3 -m unittest -v steering.test_pooled
+pooled-run: pooled-test
+	OPENBLAS_NUM_THREADS=1 python3 -m steering.run --variant pooled --output local/steering-pooled --jobs 2
