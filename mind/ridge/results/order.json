@@ -6,7 +6,7 @@
     "ridge/verify.py": "8004b9feacddfeb073cbacc514c5a1fff5fc5ac89da4b3b9f596bdb5f90937a2",
     "ridge/report.py": "986104c8a25f4eb1cd5b94aef6aec3e27272d320510faa06346c9419276849c6",
     "ridge/screen.py": "b61de704367bc76ffb03c9c9b771c98b6e2fe8d7198cfc16519d90df360d7038",
-    "tests/test_ridge_order.py": "5b25becf79aeadc94aeee643370322752d1d3776a916c5955333958ddcf8deae",
+    "tests/test_ridge_order.py": "576e2f581dc92260279fb839bfc1d9025fdcae82c282905b4c206eece887d2b7",
     "merging/ORDER.md": "a9301c1c759b70c43ca2af679b8622d63ebc9979f904d30e9b5957b97c5edb19",
     "merging/order.py": "62107f82684d25ade19de09402b1d42b16eae00e2771e7575d00ee8f58ab7b5a",
     "merging/order_check.py": "f030ba0b335822ad3fbf2720a5e6a63a9068a14a749e31d9993843cf999ad630",
@@ -2244,6 +2244,6 @@
     "late": false,
     "robust": false
   },
-  "elapsed_s": 12.176479401998222,
-  "cpu_s": 12.153764111000001
+  "elapsed_s": 11.15876402700087,
+  "cpu_s": 11.113128884
 }
