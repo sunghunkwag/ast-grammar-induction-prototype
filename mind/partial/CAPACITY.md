@@ -1,0 +1,13 @@
+# Can more frequent revisions of the context table close the gap?
+
+Specify this secondary analysis during the [primary comparison](SCREEN.md), before inspecting scores. Use only the same queries. The registered fixed and free limits and the implementation rule stand. Test the intermediate possibility that the right amount of context changes during adaptation.
+
+For every destination and width allow the best fixed k in each of the 36 cells at hindsight. Next allow an arbitrary replacement table at each of the two internal evaluation boundaries (after bytes 25 and 100). Keep the private context histories, cells, candidate probabilities and relative clock unchanged even at a replacement boundary. Then allow a different k on each tick. Report the three maximum savings with free fallback and the original charges, plus the change under each single-home omission. If the three-table ceiling stays below 2% overall and under all omissions, reject updating at just these two boundaries as a rescue for this representation. Otherwise leave it unresolved. An oracle table never enters an actual predictor.
+
+Use the [logarithm enclosure](../spectrum/capacity.py) to bound each code's cost from below in integer units of 10⁻¹² bits. Save separate sums for each window, width, cell and k. The initial uniform word may be put in cell zero, since all its actions agree. Minimize after summing across windows for the fixed case, within windows for replacement. For free choices minimize before summation. No label-dependent action sequence is exported.
+
+For a fixed sequence of tables the likelihood under the ideal Bayesian mixture of rounded members cannot exceed the best member likelihood. This holds for each choice of tables even when selected retrospectively. Since at most 799 earlier changes are available, the smallest KT outcome code is at least 40. Convex interpolation and rounding preserve this lower limit. Any exact posterior mean x for the observed outcome lies in [2⁻¹¹,1]. Allow error δ = 1/65,536 in that mean. On this interval
+
+    x + δ ≤ (1 + δ) x^(219/220).
+
+With log x as variable the log of the left side is convex and the log of the right side is affine. Equality holds at one. At the lower endpoint use (33/32)²⁰ < 2. Thus a conservative wire floor is the ideal floor times 219/220 less 0.037 bits for 1,600 final roundings and 0.001 bit for judge arithmetic. Verify the tolerance by integer products on the nine chronological and paired query mixtures per home. Its application to hypothetical mixtures is conditional. The free, fixed and revision ceilings cover just the prescribed feature histories and 17 actions. A change to what the learner can predict needs a new registration.
