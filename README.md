@@ -4,6 +4,16 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Does transferring uncertainty improve adaptation?
+
+The [new filter](mind/drift/README.md) beat the previous recurrent update in all nine familiar domains. **Local training still won.** With the same historical training volume, the recipient's own examples saved 0.06445 bits per byte over the transferred settings. The transfer added **0% savings in 144 visits** against the full baseline, below the 2% threshold for a native trial.
+
+A [single-update experiment](mind/drift/results/IMPULSE.md) found that after a surprising observation, increasing uncertainty along its direction saved 0.000209 bits over the next two visits compared with skipping the increase. The effect was small and learning the amount to add failed its separate test. A [post hoc analysis](mind/drift/results/ATTRIBUTION.md) attributed about 78% of the local advantage to the initial uncertainty estimate. The interval across domains includes zero.
+
+![How adaptation changed as more donor history arrived and what each control contributed](mind/drift/results/dynamics.png)
+
+More history improved the 200-byte result slightly while making the first 25 bytes worse. Only [21 of 2,520 orders](mind/drift/results/ORDER.md) sustained three nonshrinking gains. [Two of three retention checks](mind/drift/results/RETENTION.md) passed. [Evidence, costs and reproduction](mind/drift/REPRODUCE.md).
+
 ### Can experience teach a better update rule?
 
 The [recurrent optimizer](mind/metastep/README.md) learned eight coefficients for adjusting predictions after each observed bit. Training loss fell on all 72 historical segments. On fresh data from nine familiar domains, the transferred rule added **0% savings in 144 visits**. Even [choosing among 135 histories after seeing each answer](mind/metastep/results/ENVELOPE.md) could not improve on the baseline. The 2% threshold for a native trial remains in place.
