@@ -4,6 +4,14 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### What happens when a prediction rule also updates memory?
+
+[Learning to follow shifted repeats](mind/align/README.md) produced **0% additional charged savings across 144 visits** on previously scored queries. Even [perfect choice among 135 historical fits](mind/align/results/CAPACITY.md) every 16 bits could recover zero. On [constructed insertions and skips](mind/align/results/INTERVENTION.md), allowing gaps helped relative to rigid copying. A simple fixed gap rule still beat the transferred rule.
+
+A [post hoc intervention](mind/align/results/FEEDBACK.md) separated forecasting from memory updates. Relative to the fixed rule, the transferred forecast saved 0.003 bits per byte on average. Its memory updates cost 0.105 extra, with a positive cost in all nine homes. Only [9 of 2,520 training orders](mind/align/results/ORDER.md) sustained three nonshrinking gains and [two of three retention checks](mind/align/results/RETENTION.md) passed. The 2% requirement remains in force. Both fresh pairs and sealed tests remain reserved. [Reproduce the study](mind/align/REPRODUCE.md).
+
+![Four rounds of learning and the alignment rule against eight controls](mind/align/results/transfer.png)
+
 ### Does learning to edit a predictor transfer?
 
 [Private program editing](mind/edits/README.md) saved 0.334 bits per byte over allowing only one edit. The rule learned from other domains still cost 0.132 more than replay from scratch. It added **0% charged savings in 144 visits** on previously scored home queries. Even letting a judge with all the answers [replace every program independently by position and block](mind/edits/results/SPECIALIZATION.md) left at most **1.0752%**, below the 2% requirement.
