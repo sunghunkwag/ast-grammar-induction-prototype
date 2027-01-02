@@ -134,7 +134,7 @@ def run():
 
 
 def render(d,units):
-    rates = units.astype(float)/(6*UNIT*SIZES)
+    rates = units.astype(float)/(float(6*UNIT)*SIZES)
     result = d["analysis"]
     def names(key):
         return ", ".join(v for v,ok in zip(NAMES,result[key],strict=True) if ok) or "None"

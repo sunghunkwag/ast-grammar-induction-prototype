@@ -40,3 +40,10 @@ class Attribution(unittest.TestCase):
         u[:,:,2,:] = 1
         u[:,:,3,:] = 1
         self.assertFalse(any(a.criteria(u)["dominant"]))
+
+    def test_display_divides_by_the_full_integer_scale(self):
+        values = np.zeros((9,8,7,4),dtype=object)
+        values[:,:,0] = [6*a.UNIT*k for k in (25,100,300,425)]
+        msg = a.render(dict(cpu_s=1.,elapsed_s=1.,analysis=a.criteria(values)),values)
+        self.assertIn("| All parameters | 1–25 | +1.0000000 |",msg)
+        self.assertIn("| All parameters | 1–200 | +2.1250000 |",msg)
