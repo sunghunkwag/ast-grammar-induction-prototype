@@ -4,13 +4,23 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Can other domains teach a learner to recognize a useful change?
+
+The [transformation study](mind/analogy/README.md) tested whether a learner could apply earlier changes to its latest observation and predict a value it had never seen. **The transferred rule added zero savings in 144 home visits.** It beat the uncorrected private model. Over the last 100 bytes it cost 0.136 more bits per byte than learning from scratch and 0.168 more than training on the same amount of local history.
+
+![Transfer compared with private learning and four successive rounds of experience](mind/analogy/results/curve.png)
+
+The [independent replay](mind/analogy/results/REACH.md) found that on first appearances, the transferred rule helped predict whether the answer was among its proposals. It gave no consistent advantage in picking the right proposal. [Choosing among all 255 donor combinations](mind/analogy/results/SOURCES.md) on earlier observations reduced the average gap to local training from 0.149 to 0.091 bits per byte. Even [fixed weights chosen with hindsight](mind/analogy/results/CAPACITY.md) could save at most 0.780% under the registered rounding assumptions. This falls below the 2% implementation threshold. Both sealed panels remain untouched.
+
+[All 216 paths](mind/analogy/results/RESULTS.md) · [2,520 acquisition orders](mind/analogy/results/ORDER.md) · [Reproduction and costs](mind/analogy/REPRODUCE.md) · [Research ledger](mind/CONTINUE_RESEARCH.md)
+
 ### Can earlier changes help predict values the learner has never seen?
 
 The [return timing study](mind/gaps/README.md) found **zero additional savings in 144 home visits**. A rule learned from eight other domains briefly beat local history. Over the last 100 bytes it cost 0.130 more bits per byte. All [2,520 acquisition orders](mind/gaps/results/ORDER.md) improved the endpoint on mean prefix loss. Only 17 produced three positive, nonshrinking gains. The registered chronological order failed.
 
 ![Loss over four rounds and adaptation relative to four controls](mind/gaps/results/curve.png)
 
-[Independent replay](mind/gaps/results/IDENTITY.md) found that first appearances accounted for 76% of the private model's cost of identifying values given their frequency. In an [exploratory follow-up](mind/gaps/results/REACH.md), applying earlier changes to the latest value covered 47.82% of first appearances, averaged equally across homes. The private model assigned those candidates 31.60% probability among unseen values. Using the latest value improved excess coverage by 5.04 percentage points over using its predecessor, with a descriptive 95% interval from −4.41 to +14.48. Whether a transferred rule can turn that coverage into better forecasts remains open.
+[Independent replay](mind/gaps/results/IDENTITY.md) found that first appearances accounted for 76% of the private model's cost of identifying values given their frequency. In an [exploratory follow-up](mind/gaps/results/REACH.md), applying earlier changes to the latest value covered 47.82% of first appearances, averaged equally across homes. The private model assigned those candidates 31.60% probability among unseen values. Using the latest value improved excess coverage by 5.04 percentage points over using its predecessor, with a descriptive 95% interval from −4.41 to +14.48. The [next study](mind/analogy/README.md) tested whether that coverage could improve forecasts on later observations.
 
 The timing rule missed the 2% threshold for building a new learner. Even [fixed timing factors chosen with hindsight](mind/gaps/results/CAPACITY.md) could save at most 1.010% under the stated rounding assumptions. Both sealed panels remain untouched.
 
