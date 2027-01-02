@@ -93,7 +93,7 @@ def verify(folder, variant):
         extra = 18432 * g
         if a in ("blend", "replay"):
             extra = extra * p // 200
-        check(row.program == 2208 and row.steps == 16 * (16*p + extra), (s, g, t, a, p, "tariff"))
+        check(row.program == (2216 if variant == "rate" else 2208) and row.steps == 16 * (16*p + extra), (s, g, t, a, p, "tariff"))
         by_seed[s][g, t, a, p] = row
     jobs = [(folder, variant, a, [d[:1088] for d in donors], targets, by_seed[a["seed"]]) for a in audits]
     with multiprocessing.get_context("spawn").Pool(2, initializer=worker_init) as pool:
@@ -141,7 +141,7 @@ def verify(folder, variant):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("folder", type=Path)
-    parser.add_argument("--variant", choices=("first", "pooled"), default="first")
+    parser.add_argument("--variant", choices=("first", "pooled", "rate"), default="first")
     args = parser.parse_args()
     os.environ["OPENBLAS_NUM_THREADS"] = "1"
     signal.signal(signal.SIGTERM, stop)

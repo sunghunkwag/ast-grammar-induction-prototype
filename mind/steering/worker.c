@@ -7,7 +7,12 @@
 #include <unistd.h>
 #ifdef POOLED
 #include "pool.h"
+#ifdef RATE
+#include "rate.h"
+#define VERSION 3
+#else
 #define VERSION 2
+#endif
 #else
 #define VERSION 1
 #endif
@@ -20,6 +25,10 @@ typedef struct {
     Search publisher[LINES];
 #ifdef POOLED
     Pool pool;
+#ifdef RATE
+    Ranking ranking;
+    Rates rates[WORLDS];
+#endif
 #endif
 } Study;
 _Static_assert(sizeof(Study)+8 < 16*1024*1024, "snapshot ceiling");
@@ -31,6 +40,9 @@ static Frame f;
 static Predictions live[1+LINES];
 static Replay replay;
 static Trace test_trace;
+#ifdef RATE
+static Rates test_rates;
+#endif
 static Search arms[ARMS];
 static Predictions trial[ARMS];
 static const unsigned active[]={ALL,SCRATCH,FROZEN,SWAP,RESET,UNGATED};
@@ -74,6 +86,10 @@ static int valid(unsigned seed)
     Mind *m=&state.m;
 #ifdef POOLED
     if (!pool_valid(&state.pool)) return 0;
+#ifdef RATE
+    if (!valid_ranking(&state.ranking)) return 0;
+    for (unsigned i=0;i<WORLDS;i++) if (!valid_rates(&state.rates[i])) return 0;
+#endif
 #endif
     if (state.version!=VERSION || m->mode!=1 || !mind_valid(m,seed,WIDTH)) return 0;
     for (unsigned i=0;i<LINES;i++) if (!valid_search(state.publisher+i)) return 0;
@@ -98,6 +114,9 @@ static void enter(unsigned handle)
 {
     Mind *m=&state.m;
     if (handle>=WORLDS) _exit(8);
+#ifdef RATE
+    if (!m->world[handle].rng) state.rates[handle].selected=state.ranking.selected;
+#endif
     if (!m->world[handle].rng)
         start_search(&state.local[handle].resident,published(&state,LIVE),schedule(m->seed));
     if (m->current!=handle) {
@@ -123,7 +142,15 @@ static uint16_t predict(void)
 #ifdef POOLED
     preview(in);
 #endif
-    proposals_mode(&l->resident,live,in,LIVE);
+    Input resident=in;
+#ifdef RATE
+    Frame alternate;
+    Rates *bank=state.rates+m->current;
+    rank_forecasts(bank,in);
+    apply_rate(&alternate,&f,bank);
+    resident.f=&alternate;
+#endif
+    proposals_mode(&l->resident,live,resident,LIVE);
     for (unsigned i=0;i<LINES;i++) proposals_mode(state.publisher+i,live+1+i,in,i);
     return live[0].q[0];
 }
@@ -137,6 +164,10 @@ static unsigned observe(unsigned bit)
 #ifdef POOLED
     credit(&state.pool,f.bucket,bit);
 #endif
+#ifdef RATE
+    rank_observe(&state.ranking,bit);
+    update_rates(state.rates+m->current,&f,bit);
+#endif
     record(&l->trace,&f,bit);
     return mind_observe(m,&tick,bit);
 }
@@ -148,6 +179,10 @@ static void begin_target(const Study *src)
     const Mind *m=&src->m;
     if (m->lived>REPLAY_LIMIT || !replay_init(&replay,m->seed,m->lived)) _exit(10);
     memset(&test_trace,0,sizeof test_trace);
+#ifdef RATE
+    memset(&test_rates,0,sizeof test_rates);
+    test_rates.selected=src->ranking.selected;
+#endif
     Policy full=published(src,LIVE), cold=initial();
     Policy p[ARMS]={0};
     p[ALL]=full;
@@ -168,8 +203,15 @@ static void target_prediction(void)
     const Mind *m=&replay.mind;
     features(&f,&test_trace,m->world+m->current,&replay.fresh_tick,q[CORE]);
     Input in={m,&replay.fresh_tick,&f};
+#ifdef RATE
+    Frame alternate;
+    apply_rate(&alternate,&f,&test_rates);
+#endif
     EACH {
         unsigned k=active[i];
+#ifdef RATE
+        in.f=modes[k]==FIXED ? &f : &alternate;
+#endif
         proposals_mode(arms+k,trial+k,in,modes[k]);
         q[k]=trial[k].q[0];
     }
@@ -182,6 +224,9 @@ static void target_observe(unsigned bit)
         unsigned k=active[i];
         learn(arms+k,trial+k,bit,modes[k]);
     }
+#ifdef RATE
+    update_rates(&test_rates,&f,bit);
+#endif
     record(&test_trace,&f,bit);
     replay_observe(&replay,bit);
     SEND(replay.spent);
@@ -247,6 +292,9 @@ int main(void)
                 SEND(p);
                 SEND(state.publisher[i].audit);
             }
+#ifdef RATE
+            SEND(state.ranking.selected);
+#endif
         } else _exit(12);
     }
 }

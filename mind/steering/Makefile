@@ -28,3 +28,15 @@ pooled-test: steering-test build/steering_pooled build/steering_pool_test
 	python3 -m unittest -v steering.test_pooled
 pooled-run: pooled-test
 	OPENBLAS_NUM_THREADS=1 python3 -m steering.run --variant pooled --output local/steering-pooled --jobs 2
+
+RATES = $(POOLED) steering/rate.c
+build/steering_rate: $(BASE) $(RATES) steering/pool.h steering/rate.h steering/worker.c steering/replay.c $(STEER_HEADERS) | build
+	$(CC) $(CFLAGS) -DPOOLED -DRATE $(BASE) $(RATES) steering/worker.c steering/replay.c -lm -o $@
+build/steering_rate_test: $(BASE) $(RATES) steering/pool.h steering/rate.h steering/rate_test.c $(STEER_HEADERS) | build
+	$(CC) $(CFLAGS) -DPOOLED -DRATE $(BASE) $(RATES) steering/rate_test.c -lm -o $@
+.PHONY: rate-test rate-run
+rate-test: pooled-test build/steering_rate build/steering_rate_test
+	python3 -c 'import subprocess as sp; sp.run(["build/steering_rate_test"],input=b"",stdout=sp.PIPE,check=True,timeout=20)'
+	python3 -m unittest -v steering.test_rate
+rate-run: rate-test
+	OPENBLAS_NUM_THREADS=1 python3 -m steering.run --variant rate --output local/steering-rate --jobs 2

@@ -48,6 +48,9 @@ void features(Frame *f, const Trace *h, const World *w, const Tick *t, uint16_t 
         const Cell *c=&h->map[k][f->addr[k]=key(w,k)];
         unsigned n=c->count[0]+c->count[1];
         float p=f->local[k]=(c->ones+.5f)/(n+1.f);
+#ifdef RATE
+        f->distance[k]=1;
+#endif
         if (n<2) continue;
         /* Abstain far from the anchor. A contrast needs evidence for BOTH
            outcomes. The local bit estimate can act without a contrast. */
@@ -58,6 +61,10 @@ void features(Frame *f, const Trace *h, const World *w, const Tick *t, uint16_t 
         if (d>9.f) continue;
         float support=n/(n+4.f);
         float overlap=(win/(win+2.f))*(fail/(fail+2.f));
+#ifdef RATE
+        f->support[k]=support;
+        f->distance[k]=1.f+.25f*d;
+#endif
         f->weight[k]=support*expf(h->trust[k])/(1.f+.25f*d);
         f->delta[k]=(c->mean[1]-c->mean[0])*overlap;
         /* Inverse of the core's bounded readout, with finite evidence. */
@@ -65,15 +72,22 @@ void features(Frame *f, const Trace *h, const World *w, const Tick *t, uint16_t 
         f->shift[k]=clamp(z/(1.f-fabsf(z)),-10,10);
     }
 #ifdef POOLED
+    bucketize(f);
+#endif
+}
+
+#ifdef POOLED
+void bucketize(Frame *f)
+{
     float sum=0, support=0, forecast=0;
     for (unsigned k=0;k<MAPS;k++) {
         forecast+=f->weight[k]*f->shift[k];
         sum+=f->weight[k];
         if (f->weight[k]>support) support=f->weight[k];
     }
-    f->bucket=((forecast>=0)==(q>=32768)) + 2*(fabsf(forecast)>=sum) + 4*(support>=3);
-#endif
+    f->bucket=((forecast>=0)==(f->base>=32768)) + 2*(fabsf(forecast)>=sum) + 4*(support>=3);
 }
+#endif
 
 void record(Trace *h, const Frame *f, unsigned bit)
 {

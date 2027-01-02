@@ -43,8 +43,14 @@ typedef struct {
     uint16_t base;
 #ifdef POOLED
     unsigned bucket;
+#ifdef RATE
+    float support[MAPS], distance[MAPS];
+#endif
 #endif
 } Frame;
+#ifdef POOLED
+void bucketize(Frame *f);
+#endif
 typedef struct { uint16_t q[1+TRIALS]; } Predictions;
 typedef struct { const Mind *m; const Tick *t; const Frame *f; } Input;
 

@@ -24,12 +24,12 @@ def trace_hash(q):
     return digest(pack("<512H", *q))
 
 
-def tariff(generation, arm, prefix):
+def tariff(generation, arm, prefix, variant="first"):
     n = 8 * prefix
     history = generation * 9 * 256 * 8
     if arm in ("replay", "blend"):
         history = history * n // 1600
-    return 2208, 16 * (2 * n + history)
+    return 2208 + 8 * (variant == "rate"), 16 * (2 * n + history)
 
 
 def run_seed(seed, *, output, donors, targets, variant):
@@ -66,7 +66,7 @@ def run_seed(seed, *, output, donors, targets, variant):
                 replayed += trained
                 for arm in report.ARMS:
                     for p in report.PREFIXES:
-                        rows.append((seed, g, name, arm, p, losses[arm, p], *tariff(g, arm, p)))
+                        rows.append((seed, g, name, arm, p, losses[arm, p], *tariff(g, arm, p, variant)))
             if c.snapshot() != state:
                 raise RuntimeError(f"Donor state changed during evaluation at seed {seed}, generation {g}")
 
@@ -134,7 +134,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--jobs", type=int, choices=(1, 2), default=2)
     parser.add_argument("--output", type=Path, default=Path("local/steering"))
-    parser.add_argument("--variant", choices=("first", "pooled"), default="first")
+    parser.add_argument("--variant", choices=("first", "pooled", "rate"), default="first")
     args = parser.parse_args()
     signal.signal(signal.SIGTERM, stop)
     os.environ["OPENBLAS_NUM_THREADS"] = "1"

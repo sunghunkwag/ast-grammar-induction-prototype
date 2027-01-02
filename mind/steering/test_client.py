@@ -8,6 +8,8 @@ from .report import ARMS
 
 
 class SandboxTests(unittest.TestCase):
+    shared_prefix = 128
+
     def test_counterfactual_replay_and_no_retention_damage(self):
         history = bytes(range(109))
         tail = b"an untouched suffix from the original handle"
@@ -53,7 +55,7 @@ class SandboxTests(unittest.TestCase):
             self.assertEqual(c.snapshot(), before)
             for pair in [("full", "swap"), ("reset", "scratch")]:
                 i, j = map(ARMS.index, pair)
-                self.assertTrue(all(q[i] == q[j] for q in trace[:128]))
+                self.assertTrue(all(q[i] == q[j] for q in trace[:self.shared_prefix]))
             loss = c.target(stream)
             for j, arm in enumerate(ARMS):
                 bits = (int(d) for x in stream for d in format(x, "08b"))

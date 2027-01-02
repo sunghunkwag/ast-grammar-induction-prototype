@@ -13,7 +13,9 @@ _AUDIT = ("rounds", "edits", "rewrites", "repairs", "rejected", "rescued", "brok
 
 class Client(Session):
     def __init__(self, seed, state=b"", *, variant="first"):
-        binary = {"first": "steering", "pooled": "steering_pooled"}[variant]
+        binary = {"first": "steering", "pooled": "steering_pooled",
+                  "rate": "steering_rate"}[variant]
+        self.variant = variant
         super().__init__(Path("build") / binary, seed, 8, state)
 
     def configure(self, mode):
@@ -28,6 +30,8 @@ class Client(Session):
             fields = _STAT.unpack(self._read(_STAT.size))
             stats[name] = dict(task=fields[:8], rule=fields[8:20],
                                **dict(zip(_AUDIT, fields[20:], strict=True)))
+        if self.variant == "rate":
+            stats["law"], = _U32.unpack(self._read(4))
         return stats
 
     def probe(self, data, world):
