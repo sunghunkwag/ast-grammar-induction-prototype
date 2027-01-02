@@ -1,0 +1,31 @@
+{
+  "files": {
+    "influence/ALIGNMENT.md": "e1d5f737ff62e4f2a59b2ae10a93b477497f2a0f94636cbb7a213b5af0689f59",
+    "influence/alignment.py": "92910300369c51df05dedcd91b1b0db295e18bbaf2f45ec0f293f60b85f05f74",
+    "tests/test_influence_alignment.py": "49c01a3e6ee38d628bd91f0c6c16bf7e51b3e5dbc6752dcdca1cdd4cc1b092a0",
+    "influence/screen.py": "959d94ace9213104937edb1d38a075c0d4d6a8c23260a273eb3817d1a2ace951",
+    "judge/influence.py": "f9d4683e7abc0a4c4369b4b15de531c4de70fdc1e1cf230314c24a198f4b960e",
+    "influence/results/paths.npz": "f983ae5f968236483d7f99078822a90d17039c67d2709d8e017ea6d23af8f0b4",
+    "influence/results/summary.json": "accfe6d57cee835a1d455ad32c9787c28a715db4e09dda37530db0ce13cf02b4",
+    "merging/veto.py": "f61508a635812312e8b12a11334703b3732e86d51a00914b9252e3b7bad568f8",
+    "pooling/tables.py": "6de1aa11287164c05d427fecaae83c288bd6d956a00cda8ac468c590795436cd",
+    "innovation/report.py": "f10c0783ae3aaabf6b5287421112af31d4eb1b935a5b677fffbde8ac7dbe7cbd",
+    "predictive/screen.py": "e612dbc4474a7c7cdda6077e815894b8719612f9a1a8b5bf04258f7be0257171"
+  },
+  "sha256": "7dfbd680bc332dc6e24ef8b12c29b4de2a4850f3b9d7f3bcb09784e69eedf948",
+  "bytes": 290744,
+  "rows": [
+    "0f8d4f1c18626ba46aa5f1b0be9debc5f2dba507f91113398aa1405a23d0a27d",
+    "2018166737b8bdb6359174f6c3bec0b9d3bc727090c8d07d5e0ffbf3081977c3",
+    "1c2dd521d9a062e12af5c78c0d8418302e7f0ebd869a5821593855fca4190b88",
+    "945e86aae50ab4780e71715fac4647cc8b5b7ba7c747e107b5f12b345f15e329",
+    "a68dba30c1f9dd792ee797042eb978349195e9487e0f1ee3090dc997c0b8d2d4",
+    "5b97eef1c2efb5fcce21dbad71ae6a29e7abdc05574c08fd3023bc3a43b28200",
+    "33701d5f8b2ffa9637e6b5ddb0cde2aa7bd86e01b158a019a6f5cab4315dd180",
+    "5fff1d279a0de1fde5878b7eaf6bead6eef04e95c60c0df248d151385f3b0f23",
+    "62d0d500d99b0877334880232f7d7802a13f34c0c21cadd6549dc35989769114"
+  ],
+  "numpy": "2.3.5",
+  "cpu_s": 4.911582131,
+  "elapsed_s": 4.948588929997641
+}
