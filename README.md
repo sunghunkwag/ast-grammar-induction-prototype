@@ -4,6 +4,16 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### What did the agent learn from its own history?
+
+**Earlier local observations saved 0.32135 bits per byte with the imported rule and 0.31348 without it.** The [rank experiment](mind/copula/README.md) let each recipient learn which values were common while eight other domains taught it how high and low values tend to follow one another. The [difference](mind/copula/results/WARM.md) was largest in the first 25 bytes. Over all 200 bytes the eight-panel interval included zero, and excluding microscopy reversed the sign. The same amount of local training beat the imported rule by 0.35436 bits per byte with earlier observations available.
+
+![Four rounds of rank learning and paired prediction differences](mind/copula/results/curve.png)
+
+In the primary test, the transferred rule improved **zero of 144 visits** over the available alternatives, even with free fallback. Only 25 of [2,520 orders](mind/copula/results/ORDER.md) produced three positive, nonshrinking gains. The original order ended with higher loss. A [follow-up calculation](mind/copula/results/WIRE.md) bounded additional savings at about 0.593% under the tested rounding limits, below the 2% threshold even with a separate table chosen in hindsight for every query. No native development or sealed evaluation qualified.
+
+[Paired results](mind/copula/results/RESULTS.md) · [Costs and verification](mind/copula/REPRODUCE.md) · [Research ledger](mind/CONTINUE_RESEARCH.md)
+
 ### Why did more donor history hurt?
 
 **The transferred model grew more confident as it accumulated observations from other domains. Its predictions got worse.** In the [whole-group study](mind/displacement/README.md), all 2,520 acquisition orders ended with higher mean prefix loss. Holding the effective donor count at its first-round level [reduced the increase from 0.15924 to 0.00396 bits per byte](mind/displacement/results/CONFIDENCE.md). The remaining curve still failed the growth test.
