@@ -4,6 +4,14 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Can experience teach a better update rule?
+
+The [recurrent optimizer](mind/metastep/README.md) learned eight coefficients for adjusting predictions after each observed bit. Training loss fell on all 72 historical segments. On fresh data from nine familiar domains, the transferred rule added **0% savings in 144 visits**. Even [choosing among 135 histories after seeing each answer](mind/metastep/results/ENVELOPE.md) could not improve on the baseline. The 2% threshold for a native trial remains in place.
+
+Remembering how surprising earlier bits were helped in eight domains. Scrambling stored gradient directions also helped in seven. The original order showed three increasing gains on the mean of three prefix rates, but only [20 of 2,520 orders](mind/metastep/results/ORDER.md) sustained that pattern. Full-query performance deteriorated after round two. The [retention checks](mind/metastep/results/RETENTION.md) passed on early donor material and failed both comparisons on excluded domains. [Costs, restart and reproduction](mind/metastep/REPRODUCE.md).
+
+![Effect of changing the optimizer's private memory in nine domains](mind/metastep/results/effects.png)
+
 ### Why did better training loss fail to transfer?
 
 The [feature learning experiment](mind/featurefit/README.md) trained a shared representation through each recipient's private updates. Training reduced average loss across 16 predictors in all nine domains. The mixture used for prediction improved in only three. Against the untrained map it cost **0.0457 more bits per byte** on average. The descriptive 95% interval across domains includes zero.
