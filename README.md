@@ -4,6 +4,14 @@ The [mind experiment](mind/README.md) trains a network of locally learning C neu
 
 The sandboxed learner receives each bit only after the external judge has scored its probability. This is a development implementation. No sealed exam has been opened.
 
+### Does learning to predict farther ahead help memory?
+
+[Horizon](mind/horizon/README.md) learned a representation of eight upcoming changes. It captured **39.11%** of the historical predictive covariance in excluded domains, compared with 31.78% for one-step training. The [gain on later changes](mind/horizon/results/DIAGNOSTIC.md) was small and uncertain. Using just the four most recent changes to address memory beat Horizon by **0.1871 bits per byte** on the primary task.
+
+Horizon added **0% charged savings in 144 visits** on previously scored queries. Even [perfect selection with the answers](mind/horizon/results/DWELL.md) fell short of 2% when switches had to be six or more bits apart. Only [19 of 2,520 training orders](mind/horizon/results/ORDER.md) sustained three nonshrinking gains, and all [three retention checks](mind/horizon/results/RETENTION.md) failed. The opportunity gate ruled out a new native trial. Both fresh pairs and all sealed tests remain reserved. [Reproduction and costs](mind/horizon/REPRODUCE.md).
+
+![Horizon’s four training rounds and savings against eight controls during adaptation](mind/horizon/results/transfer.png)
+
 ### What happens when a prediction rule also updates memory?
 
 [Learning to follow shifted repeats](mind/align/README.md) produced **0% additional charged savings across 144 visits** on previously scored queries. Even [perfect choice among 135 historical fits](mind/align/results/CAPACITY.md) every 16 bits could recover zero. On [constructed insertions and skips](mind/align/results/INTERVENTION.md), allowing gaps helped relative to rigid copying. A simple fixed gap rule still beat the transferred rule.
